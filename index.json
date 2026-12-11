@@ -11,7 +11,8 @@
       "category": "arabic",
       "type": "book",
       "path": "arabic/mabda-ul-qiroat/1/book.json",
-      "base_dir": "arabic/mabda-ul-qiroat/1"
+      "base_dir": "arabic/mabda-ul-qiroat/1",
+      "unitsCount": 52
     },
     {
       "id": "51fba97d-23eb-4087-a22a-2ed2491fd945",
@@ -23,7 +24,8 @@
       "category": "book",
       "type": "book",
       "path": "english/essential-english-100/book.json",
-      "base_dir": "english/essential-english-100"
+      "base_dir": "english/essential-english-100",
+      "unitsCount": 1
     },
     {
       "id": "93709666-12ea-45e9-b0d9-1596f069f06c",
@@ -35,19 +37,8 @@
       "category": "book",
       "type": "book",
       "path": "russian/boshlangich/book.json",
-      "base_dir": "russian/boshlangich"
-    },
-    {
-      "id": "a6db1373-70cc-4f8f-92e1-a43b935b94b8",
-      "title": "Arab tili: Madina kursi",
-      "description": "Madina kursidagi birinchi darslar lug'ati",
-      "cover_url": "https://images.unsplash.com/photo-1584281723351-9549f4561021",
-      "target_lang": "ar",
-      "base_lang": "uz",
-      "category": "book",
-      "type": "book",
-      "path": "arabic/madina-kursi/book.json",
-      "base_dir": "arabic/madina-kursi"
+      "base_dir": "russian/boshlangich",
+      "unitsCount": 1
     },
     {
       "id": "english-categories",
@@ -59,7 +50,8 @@
       "category": "thematic",
       "type": "categories",
       "path": "english/categories/index.json",
-      "base_dir": "english/categories"
+      "base_dir": "english/categories",
+      "unitsCount": 24
     },
     {
       "id": "russian-categories",
@@ -71,7 +63,8 @@
       "category": "thematic",
       "type": "categories",
       "path": "russian/categories/index.json",
-      "base_dir": "russian/categories"
+      "base_dir": "russian/categories",
+      "unitsCount": 24
     },
     {
       "id": "arabic-categories",
@@ -83,7 +76,8 @@
       "category": "thematic",
       "type": "categories",
       "path": "arabic/categories/index.json",
-      "base_dir": "arabic/categories"
+      "base_dir": "arabic/categories",
+      "unitsCount": 24
     },
     {
       "id": "german-categories",
@@ -95,7 +89,8 @@
       "category": "thematic",
       "type": "categories",
       "path": "german/categories/index.json",
-      "base_dir": "german/categories"
+      "base_dir": "german/categories",
+      "unitsCount": 24
     },
     {
       "id": "korean-categories",
@@ -107,7 +102,8 @@
       "category": "thematic",
       "type": "categories",
       "path": "korean/categories/index.json",
-      "base_dir": "korean/categories"
+      "base_dir": "korean/categories",
+      "unitsCount": 24
     }
   ]
 }
