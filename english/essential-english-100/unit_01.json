@@ -1,0 +1,17 @@
+{
+  "id": "beaee566-bf9e-4d50-8ad2-54041e13a545",
+  "index": 1,
+  "title": "1-Unit: Greetings",
+  "words": [
+    {
+      "id": "83941c77-0336-437b-97f5-11b04b604587",
+      "original": "Hello",
+      "translation": "Salom"
+    },
+    {
+      "id": "3a87591d-ac60-443d-93ee-52973154bdb9",
+      "original": "Success",
+      "translation": "Muvaffaqiyat"
+    }
+  ]
+}

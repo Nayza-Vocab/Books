@@ -1,0 +1,18 @@
+{
+  "id": "93709666-12ea-45e9-b0d9-1596f069f06c",
+  "title": "Rus tili: Boshlang'ich",
+  "description": "Rus tili grammatikasi va bazaviy so'zlar",
+  "cover_url": "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+  "target_lang": "ru",
+  "base_lang": "uz",
+  "category": "book",
+  "units": [
+    {
+      "id": "5fc14bf1-8091-4a91-8d03-e913f67f211f",
+      "index": 1,
+      "title": "1-Unit: Tanishuv",
+      "wordCount": 2,
+      "file": "unit_01.json"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "51fba97d-23eb-4087-a22a-2ed2491fd945",
+  "title": "Essential English 100",
+  "description": "Eng ko'p ishlatiladigan 100 ta inglizcha so'z",
+  "cover_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c",
+  "target_lang": "en",
+  "base_lang": "uz",
+  "category": "book",
+  "units": [
+    {
+      "id": "beaee566-bf9e-4d50-8ad2-54041e13a545",
+      "index": 1,
+      "title": "1-Unit: Greetings",
+      "wordCount": 2,
+      "file": "unit_01.json"
+    }
+  ]
+}

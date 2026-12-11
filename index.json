@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "f9d7f44d-08da-482a-ad51-a86313949922",
+      "title": "Mabdaul Qiroat",
+      "description": "Boshlang'ich arab tili darsligi\r\n1-qism",
+      "cover_url": "https://images.uzum.uz/clphj2tenntcj8aar4mg/original.jpg",
+      "target_lang": "ar",
+      "base_lang": "uz",
+      "category": "arabic",
+      "type": "book",
+      "path": "arabic/mabda-ul-qiroat/1/book.json",
+      "base_dir": "arabic/mabda-ul-qiroat/1"
+    },
+    {
+      "id": "51fba97d-23eb-4087-a22a-2ed2491fd945",
+      "title": "Essential English 100",
+      "description": "Eng ko'p ishlatiladigan 100 ta inglizcha so'z",
+      "cover_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c",
+      "target_lang": "en",
+      "base_lang": "uz",
+      "category": "book",
+      "type": "book",
+      "path": "english/essential-english-100/book.json",
+      "base_dir": "english/essential-english-100"
+    },
+    {
+      "id": "93709666-12ea-45e9-b0d9-1596f069f06c",
+      "title": "Rus tili: Boshlang'ich",
+      "description": "Rus tili grammatikasi va bazaviy so'zlar",
+      "cover_url": "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+      "target_lang": "ru",
+      "base_lang": "uz",
+      "category": "book",
+      "type": "book",
+      "path": "russian/boshlangich/book.json",
+      "base_dir": "russian/boshlangich"
+    },
+    {
+      "id": "a6db1373-70cc-4f8f-92e1-a43b935b94b8",
+      "title": "Arab tili: Madina kursi",
+      "description": "Madina kursidagi birinchi darslar lug'ati",
+      "cover_url": "https://images.unsplash.com/photo-1584281723351-9549f4561021",
+      "target_lang": "ar",
+      "base_lang": "uz",
+      "category": "book",
+      "type": "book",
+      "path": "arabic/madina-kursi/book.json",
+      "base_dir": "arabic/madina-kursi"
+    },
+    {
+      "id": "english-categories",
+      "title": "Ingliz tili: Mavzuli lug'at",
+      "description": "24 ta mavzu, 480 ta so'z",
+      "cover_url": "",
+      "target_lang": "en",
+      "base_lang": "uz",
+      "category": "thematic",
+      "type": "categories",
+      "path": "english/categories/index.json",
+      "base_dir": "english/categories"
+    },
+    {
+      "id": "russian-categories",
+      "title": "Rus tili: Mavzuli lug'at",
+      "description": "24 ta mavzu, 480 ta so'z",
+      "cover_url": "",
+      "target_lang": "ru",
+      "base_lang": "uz",
+      "category": "thematic",
+      "type": "categories",
+      "path": "russian/categories/index.json",
+      "base_dir": "russian/categories"
+    },
+    {
+      "id": "arabic-categories",
+      "title": "Arab tili: Mavzuli lug'at",
+      "description": "24 ta mavzu, 480 ta so'z",
+      "cover_url": "",
+      "target_lang": "ar",
+      "base_lang": "uz",
+      "category": "thematic",
+      "type": "categories",
+      "path": "arabic/categories/index.json",
+      "base_dir": "arabic/categories"
+    },
+    {
+      "id": "german-categories",
+      "title": "Nemis tili: Mavzuli lug'at",
+      "description": "24 ta mavzu, 480 ta so'z",
+      "cover_url": "",
+      "target_lang": "de",
+      "base_lang": "uz",
+      "category": "thematic",
+      "type": "categories",
+      "path": "german/categories/index.json",
+      "base_dir": "german/categories"
+    },
+    {
+      "id": "korean-categories",
+      "title": "Koreys tili: Mavzuli lug'at",
+      "description": "24 ta mavzu, 480 ta so'z",
+      "cover_url": "",
+      "target_lang": "ko",
+      "base_lang": "uz",
+      "category": "thematic",
+      "type": "categories",
+      "path": "korean/categories/index.json",
+      "base_dir": "korean/categories"
+    }
+  ]
+}
