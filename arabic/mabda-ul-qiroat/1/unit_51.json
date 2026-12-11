@@ -1,0 +1,77 @@
+{
+  "id": "3228a3aa-5ed3-48ea-9dd4-9bd457ae7fd8",
+  "index": 51,
+  "title": "51-dars",
+  "words": [
+    {
+      "id": "79722a67-ddb4-42fe-98f5-bf261808ee44",
+      "original": "أَخَذَ يَفْعَلُ",
+      "translation": "қилмоққа бошлади"
+    },
+    {
+      "id": "5a9e20b1-daf0-4842-b761-916bbcab8a1e",
+      "original": "أَطَاعَ، يُطِيعُ، أَطِعْ، إِطَاعَةٌ",
+      "translation": "итоат қилмоқ (гапига кирмоқ)"
+    },
+    {
+      "id": "9d9af085-abe8-455c-906c-7ce69a6320af",
+      "original": "قِرَاءَةٌ",
+      "translation": "ўқиш"
+    },
+    {
+      "id": "c8cf9e2c-d2bf-487a-9dd1-c3d2a9bf6cda",
+      "original": "كِتَابَةٌ",
+      "translation": "ёзиш"
+    },
+    {
+      "id": "9202a60d-74ad-43c0-b026-208e7a1723e0",
+      "original": "حِسَابٌ",
+      "translation": "ҳисоблаш"
+    },
+    {
+      "id": "f6e886a8-db7b-4eff-a5a7-8c60d18487f5",
+      "original": "رَسْمٌ",
+      "translation": "расм чизиш"
+    },
+    {
+      "id": "d1c93aac-9650-4740-9ae0-2d3a029bfc36",
+      "original": "حَفِيدٌ، (أَحْفَادٌ)",
+      "translation": "невара"
+    },
+    {
+      "id": "12370064-23f8-491a-8ed8-fbc06e47d0ee",
+      "original": "يَا بُنَيَّ",
+      "translation": "эй ўғилчам"
+    },
+    {
+      "id": "90850449-54d9-4dfe-8d11-5c4283d01600",
+      "original": "إِذَنْ",
+      "translation": "ундай бўлса"
+    },
+    {
+      "id": "c1e93bb4-54ac-4657-9375-b7a46bd10ba8",
+      "original": "أَزْعَجَ، يُزْعِجُ، أَزْعِجْ، إِزْعَاجٌ",
+      "translation": "безовта қилмоқ"
+    },
+    {
+      "id": "701e7d81-347e-4dad-94c5-346ab74da584",
+      "original": "بَاضَ، يَبِيضُ، بِضْ، بَيْضٌ",
+      "translation": "тухум қўймоқ"
+    },
+    {
+      "id": "4a1cd39f-fd63-4cc9-87b9-1cc482c95038",
+      "original": "عَلَفٌ، (أَعْلَافٌ)",
+      "translation": "ем, озуқа"
+    },
+    {
+      "id": "b1bf0573-8523-4a95-b370-76cfeb7b337f",
+      "original": "كَثَّرَ، يُكَثِّرُ، كَثِّرْ، تَكْثِيرٌ",
+      "translation": "кўпайтирмоқ"
+    },
+    {
+      "id": "aab59bf0-be17-4409-9f1e-4c9d3b6e27a9",
+      "original": "مَاتَ، يَمُوتُ، مُتْ، مَوْتٌ",
+      "translation": "ўлмоқ"
+    }
+  ]
+}

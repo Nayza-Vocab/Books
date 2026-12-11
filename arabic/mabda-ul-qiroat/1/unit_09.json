@@ -1,0 +1,82 @@
+{
+  "id": "186b6852-60d9-41fe-a4fa-78d095b8c51d",
+  "index": 9,
+  "title": "9-dars",
+  "words": [
+    {
+      "id": "8e8be5ba-091d-485b-b3bc-3d12a7ffae7d",
+      "original": "حِمَارٌ، (حَمِيرٌ)",
+      "translation": "эшак"
+    },
+    {
+      "id": "453d8f4b-fcd4-4bc8-aff1-4c38c8d06ed8",
+      "original": "حِصَانٌ، (حُصُنٌ)",
+      "translation": "айғир от"
+    },
+    {
+      "id": "e057e2dc-5b56-47ad-b950-bc4c94232806",
+      "original": "ذِئْبٌ، (ذِئَابٌ)",
+      "translation": "бўри"
+    },
+    {
+      "id": "f04791e3-e4ec-4ccf-a7de-daf3125e515d",
+      "original": "دُبٌّ، (دِبَبَةٌ)",
+      "translation": "айиқ"
+    },
+    {
+      "id": "311ce530-f71d-4a61-aa6e-d7849d9e45f2",
+      "original": "حَدِيقَةٌ، (حَدَائِقُ)",
+      "translation": "боғ"
+    },
+    {
+      "id": "1f9fb196-eb95-4437-abe1-c3e50114c98e",
+      "original": "غَابَةٌ، (غَابَاتٌ)",
+      "translation": "ўрмон"
+    },
+    {
+      "id": "db6a80f0-6995-4139-8899-79a289e0573e",
+      "original": "إِلَى",
+      "translation": "...га"
+    },
+    {
+      "id": "a3aaacd5-dfcf-4702-8739-b4a0f94f6456",
+      "original": "مَكْتُوبٌ، (مَكَاتِيبُ)",
+      "translation": "мактуб, хат"
+    },
+    {
+      "id": "e358d363-4f22-47da-9070-e2d8f2cee7dd",
+      "original": "فَتَحَ، يَفْتَحُ، اِفْتَحْ، فَتْحٌ",
+      "translation": "очмоқ"
+    },
+    {
+      "id": "dde3c060-756b-4bb3-8b50-e03344b448d2",
+      "original": "هِرٌّ، (هِرَارٌ)",
+      "translation": "мушук"
+    },
+    {
+      "id": "860c53a1-281d-4d99-9790-f79218a30efa",
+      "original": "يُوجَدُ",
+      "translation": "бор, топилади"
+    },
+    {
+      "id": "79cfba0b-79b5-4d58-ad9d-c853ae6bc5f8",
+      "original": "فَأْرٌ، (فِئْرَانٌ)",
+      "translation": "сичқон"
+    },
+    {
+      "id": "b84b17c0-7a29-4222-98a4-a9d941ae7024",
+      "original": "قِطٌّ، (قِطَطٌ)",
+      "translation": "мушук"
+    },
+    {
+      "id": "123ba9d6-49e2-4b73-9bb2-167dd0577010",
+      "original": "ذَهَبَ، يَذْهَبُ، اِذْهَبْ، ذَهَابٌ",
+      "translation": "кетмоқ"
+    },
+    {
+      "id": "3c40943a-b28d-45d8-9a3d-8dcaa9ca0995",
+      "original": "رَكِبَ، يَرْكَبُ، اِرْكَبْ، رُكُوبٌ",
+      "translation": "минмоқ"
+    }
+  ]
+}

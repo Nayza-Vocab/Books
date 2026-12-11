@@ -1,0 +1,57 @@
+{
+  "id": "892927a1-62d1-4726-beba-29c1412a8dcf",
+  "index": 21,
+  "title": "21-dars",
+  "words": [
+    {
+      "id": "12ade3f4-561c-4bb8-a429-d4a14a207e0e",
+      "original": "وَاحِدٌ",
+      "translation": "бир"
+    },
+    {
+      "id": "c23170a8-373a-416c-854b-831d761cd2f9",
+      "original": "اِثْنَانِ",
+      "translation": "икки"
+    },
+    {
+      "id": "78d031b6-6570-4cf9-87fe-d30306bcbad3",
+      "original": "ثَلَاثَةٌ",
+      "translation": "уч"
+    },
+    {
+      "id": "e73d748c-7ffe-4efc-afce-323ec9689195",
+      "original": "أَرْبَعَةٌ",
+      "translation": "тўрт"
+    },
+    {
+      "id": "2d6b024a-19cf-471c-8a06-2cbdd2357f1f",
+      "original": "خَمْسَةٌ",
+      "translation": "беш"
+    },
+    {
+      "id": "4966b998-718a-492f-9001-938979bc84fd",
+      "original": "سِتَّةٌ",
+      "translation": "олти"
+    },
+    {
+      "id": "ea3e2fb1-e829-4b44-9799-b5072f10b8ed",
+      "original": "سَبْعَةٌ",
+      "translation": "етти"
+    },
+    {
+      "id": "4e359612-d967-46c8-a538-728bd7cfb6a6",
+      "original": "ثَمَانِيَةٌ",
+      "translation": "саккиз"
+    },
+    {
+      "id": "dc1201dd-fd53-4846-8c26-00b38bd2b882",
+      "original": "تِسْعَةٌ",
+      "translation": "тўққиз"
+    },
+    {
+      "id": "235f56f7-d392-4260-b4e3-de35bb6214c0",
+      "original": "عَشْرَةٌ",
+      "translation": "ўн"
+    }
+  ]
+}

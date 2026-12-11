@@ -1,0 +1,82 @@
+{
+  "id": "537d574e-a78a-4fef-844c-3c8e0f16f271",
+  "index": 17,
+  "title": "17-dars",
+  "words": [
+    {
+      "id": "fc9852b8-a31c-467b-bd75-9fc16e2dce71",
+      "original": "رَأْسٌ، (رُؤُوسٌ)",
+      "translation": "бош"
+    },
+    {
+      "id": "69d356db-5781-4a47-a0e4-4d701e78ad81",
+      "original": "شَعْرٌ، (أَشْعَارٌ)",
+      "translation": "соч"
+    },
+    {
+      "id": "0fcf72f0-586b-4f57-bd96-591f8e0a31d8",
+      "original": "عَيْنٌ، (عُيُونٌ)",
+      "translation": "кўз"
+    },
+    {
+      "id": "b5c6b972-4d68-4b78-a72e-e63ce22f9b48",
+      "original": "أُذُنٌ، (آذَانٌ)",
+      "translation": "қулоқ"
+    },
+    {
+      "id": "63b6afc5-3c6b-4d5a-b29c-7f9c3f289b7f",
+      "original": "أَنْفٌ، (آنَافٌ)",
+      "translation": "бурун"
+    },
+    {
+      "id": "85ad6045-11c5-48a2-ba1d-c2450d302d71",
+      "original": "فَمٌ، (أَفْوَاهٌ)",
+      "translation": "оғиз"
+    },
+    {
+      "id": "844f0312-0e5d-432f-9ea8-636705a67d9b",
+      "original": "سِنٌّ، (أَسْنَانٌ)",
+      "translation": "тиш"
+    },
+    {
+      "id": "5b90c0a6-09c0-415a-9b9c-8ec135816aaa",
+      "original": "لِسَانٌ، (أَلْسِنَةٌ)",
+      "translation": "тил"
+    },
+    {
+      "id": "fb65dc26-86e8-4fc3-a418-1afb9f79acf9",
+      "original": "وَجْهٌ، (وُجُوهٌ)",
+      "translation": "юз"
+    },
+    {
+      "id": "00efcc9e-dd40-4129-900c-655847cca23b",
+      "original": "يَدٌ، (أَيْدٍ)",
+      "translation": "қўл"
+    },
+    {
+      "id": "ed7d09a9-ae83-4ee0-9ea8-7c6f03d78be4",
+      "original": "رِجْلٌ، (أَرْجُلٌ)",
+      "translation": "оёқ"
+    },
+    {
+      "id": "c733b113-94a8-4288-8e74-2996cded0bde",
+      "original": "بَطْنٌ، (بُطُونٌ)",
+      "translation": "қорин"
+    },
+    {
+      "id": "b0f9074f-3736-4ea0-8062-714c06ba0ca3",
+      "original": "ظَهْرٌ، (ظُهُورٌ)",
+      "translation": "орқа, курак"
+    },
+    {
+      "id": "d3b5b487-79ad-4acb-a6ed-cb306978b60c",
+      "original": "صَدْرٌ، (صُدُورٌ)",
+      "translation": "кўкрак"
+    },
+    {
+      "id": "785fc321-d490-48e4-b53c-f6a417c7c956",
+      "original": "قَلْبٌ، (قُلُوبٌ)",
+      "translation": "юрак"
+    }
+  ]
+}

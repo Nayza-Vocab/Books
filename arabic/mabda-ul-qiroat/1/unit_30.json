@@ -1,0 +1,62 @@
+{
+  "id": "f6984953-b19a-4c2b-be3c-421dab8e5655",
+  "index": 30,
+  "title": "30-dars",
+  "words": [
+    {
+      "id": "806199ac-cb6a-4b1f-ab92-b183ae5edcf1",
+      "original": "سُوقٌ، (أَسْوَاقٌ)",
+      "translation": "бозор"
+    },
+    {
+      "id": "20c6c76b-861d-4df8-ab5f-ba928d7749b1",
+      "original": "دُكَّانٌ، (دَكَاكِينُ)",
+      "translation": "дўкон"
+    },
+    {
+      "id": "0c989d35-9267-4258-b3fb-ffc3bc52d7c7",
+      "original": "بَائِعٌ، (بَاعَةٌ)",
+      "translation": "сотувчи"
+    },
+    {
+      "id": "c76df828-f07e-4593-bc8b-dbe2ea95409e",
+      "original": "مُشْتَرٍ، (مُشْتَرُونَ)",
+      "translation": "харидор"
+    },
+    {
+      "id": "3ecb0703-6761-4911-b4d4-ef2a275568dc",
+      "original": "بِضَاعَةٌ، (بَضَائِعُ)",
+      "translation": "мол, товар"
+    },
+    {
+      "id": "41ed841a-4d9b-460a-8fcd-c672d1770cc1",
+      "original": "رَخِيصٌ",
+      "translation": "арзон"
+    },
+    {
+      "id": "51786393-25ba-453f-80f5-aec7965491e9",
+      "original": "غَالٍ",
+      "translation": "қиммат"
+    },
+    {
+      "id": "733ad3d7-a5b5-446b-90f2-1d03fba4b0e6",
+      "original": "وَزَنَ، يَزِنُ، زِنْ، وَزْنٌ",
+      "translation": "ўлчамоқ, тортмоқ"
+    },
+    {
+      "id": "4f401ffb-43e3-4e9d-8bce-8efffeab6f56",
+      "original": "كَالَ، يَكِيلُ، كِلْ، كَيْلٌ",
+      "translation": "ўлчамоқ (ҳажмни)"
+    },
+    {
+      "id": "0698c744-82ed-48ab-992a-db1ad25a26ab",
+      "original": "صُنْدُوقٌ، (صَنَادِيقُ)",
+      "translation": "сандиқ, қути"
+    },
+    {
+      "id": "813998c1-2277-4488-9da1-cf22535f7d79",
+      "original": "كِيسٌ، (أَكْيَاسٌ)",
+      "translation": "халта"
+    }
+  ]
+}

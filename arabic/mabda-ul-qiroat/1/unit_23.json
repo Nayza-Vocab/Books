@@ -1,0 +1,102 @@
+{
+  "id": "1024aa3c-4e14-40c3-8957-43f7579eaed8",
+  "index": 23,
+  "title": "23-dars",
+  "words": [
+    {
+      "id": "48797bee-90a9-42af-9ce1-6a7943e1c9ae",
+      "original": "شَهْرٌ، (شُهُورٌ)",
+      "translation": "ой"
+    },
+    {
+      "id": "eafe7e25-c6e2-4f64-8e25-7654c149d6ed",
+      "original": "سَنَةٌ، (سَنَوَاتٌ)",
+      "translation": "йил"
+    },
+    {
+      "id": "1d0b7f45-1e7b-47d0-8317-deb741c5977e",
+      "original": "يَوْمٌ، (أَيَّامٌ)",
+      "translation": "кун"
+    },
+    {
+      "id": "9bd3508e-b38c-42bb-b409-1bbac14860f9",
+      "original": "أُسْبُوعٌ، (أَسَابِيعُ)",
+      "translation": "ҳафта"
+    },
+    {
+      "id": "05f69a7a-942a-4365-a8ed-e57151488cc2",
+      "original": "نَهَارٌ، (نُهُرٌ)",
+      "translation": "кундузи"
+    },
+    {
+      "id": "306195fb-a2bd-49aa-8370-a3a51d7b6df1",
+      "original": "لَيْلٌ، (لَيَالٍ)",
+      "translation": "тун"
+    },
+    {
+      "id": "638255df-486e-4205-97ab-379e089982fe",
+      "original": "ثَانِيَةٌ، (ثَوَانٍ)",
+      "translation": "секунд"
+    },
+    {
+      "id": "d3eee611-dc0d-4854-931a-7e4be9eb77ac",
+      "original": "دَقِيقَةٌ، (دَقَائِقُ)",
+      "translation": "минут"
+    },
+    {
+      "id": "89161c9a-c0e2-43ef-84b1-b5206123ba4f",
+      "original": "مِئَةٌ وَخَمْسَةَ عَشَرَ",
+      "translation": "бир юз ўн беш"
+    },
+    {
+      "id": "5c3e2ff4-f58d-4ecd-8524-650a0e08d920",
+      "original": "فَصْلٌ، (فُصُولٌ)",
+      "translation": "фасл"
+    },
+    {
+      "id": "b1c5bfd8-788a-4548-b687-603bf3961dde",
+      "original": "رَبِيعٌ",
+      "translation": "баҳор"
+    },
+    {
+      "id": "11b86b33-96c9-40c8-9437-3cd71949dc5c",
+      "original": "صَيْفٌ",
+      "translation": "ёз"
+    },
+    {
+      "id": "ec58aa54-b15e-478c-967f-fdc46693b511",
+      "original": "خَرِيفٌ",
+      "translation": "куз"
+    },
+    {
+      "id": "e4fda155-3ea4-42a2-a8af-fc10e13a6875",
+      "original": "شِتَاءٌ",
+      "translation": "қиш"
+    },
+    {
+      "id": "9b563b3a-9bd6-495f-a8c3-5181716e9150",
+      "original": "ثَلَاثَةٌ وَعِشْرُونَ",
+      "translation": "йигирма уч"
+    },
+    {
+      "id": "b85e490a-df0b-4a05-9a63-9a32cbd4f883",
+      "original": "خَمْسَةَ عَشَرَ",
+      "translation": "ўн беш"
+    },
+    {
+      "id": "ed065f18-2d6e-412c-aec1-346e2956f9a8",
+      "original": "أَلْفٌ",
+      "translation": "минг"
+    },
+    {
+      "id": "657ecb40-a671-4e91-be28-2ecb2278c200",
+      "original": "مِئَةٌ",
+      "translation": "юз"
+    },
+    {
+      "id": "05764f90-f99a-4e75-bfa2-9c2feea91ad3",
+      "original": "عِيدٌ، (أَعْيَادٌ)",
+      "translation": "ҳайит, байрам"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ad23b495-799e-4dc3-a848-65c1cde98321",
+  "index": 19,
+  "title": "19-dars",
+  "words": [
+    {
+      "id": "8db8aa9e-b2ab-4df9-92f4-727c073dd0c9",
+      "original": "شَمْسٌ، (شُمُوسٌ)",
+      "translation": "қуёш"
+    },
+    {
+      "id": "5d00495a-f53b-4ce3-b69f-f0478bb4b534",
+      "original": "قَمَرٌ، (أَقْمَارٌ)",
+      "translation": "ой"
+    },
+    {
+      "id": "44cab1f6-65eb-4c40-9e34-b481f09d56d5",
+      "original": "نَجْمٌ، (نُجُومٌ)",
+      "translation": "юлдуз"
+    },
+    {
+      "id": "08cd161d-6793-4f6a-892d-e8c8901a9aa8",
+      "original": "سَمَاءٌ، (سَمَوَاتٌ)",
+      "translation": "осмон"
+    },
+    {
+      "id": "481572ee-447e-4df8-a5d5-86ba924deb39",
+      "original": "أَرْضٌ، (أَرَاضٍ)",
+      "translation": "ер"
+    },
+    {
+      "id": "971af470-5306-420e-a2f7-b172f082f9fd",
+      "original": "مَطَرٌ، (أَمْطَارٌ)",
+      "translation": "ёмғир"
+    },
+    {
+      "id": "7a48e0d9-9f16-42a3-8237-4d972a350905",
+      "original": "ثَلْجٌ، (ثُلُوجٌ)",
+      "translation": "қор"
+    },
+    {
+      "id": "578b61d6-c5f5-433e-b011-6eb501c6b8ee",
+      "original": "نَزَلَ، يَنْزِلُ، اِنْزِلْ، نُزُولٌ",
+      "translation": "тушмоқ (ёғмоқ)"
+    },
+    {
+      "id": "4c997a96-038c-4a54-a590-ceb4ce8f83a6",
+      "original": "بَرْدٌ",
+      "translation": "совуқ"
+    },
+    {
+      "id": "0c39d013-0f7a-4d7e-a9bc-b79f306e4d25",
+      "original": "حَرٌّ",
+      "translation": "иссиқ"
+    },
+    {
+      "id": "8c855f59-3fc9-42fb-b6bd-29240382699b",
+      "original": "هَوَاءٌ، (أَهْوِيَةٌ)",
+      "translation": "ҳаво"
+    },
+    {
+      "id": "64d1c17d-a450-4d85-9f55-1ebb90e77140",
+      "original": "سَحَابٌ، (سُحُبٌ)",
+      "translation": "булут"
+    }
+  ]
+}

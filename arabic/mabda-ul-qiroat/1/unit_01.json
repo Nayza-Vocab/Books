@@ -1,0 +1,102 @@
+{
+  "id": "e45f9422-da60-41ff-a51e-c77daceec485",
+  "index": 1,
+  "title": "1-dars",
+  "words": [
+    {
+      "id": "99175e27-894d-460d-a525-b1f4c2a9b6f2",
+      "original": "مِحْبَرَةٌ، (مَحَابِرُ)",
+      "translation": "сиёҳдон"
+    },
+    {
+      "id": "01d258c4-cae5-4a1e-8e5a-c5b8fb7bd0e1",
+      "original": "كِتَابٌ، (كُتُبٌ)",
+      "translation": "китоб"
+    },
+    {
+      "id": "196a8571-9139-49cd-bf71-ebb6d3e21ffc",
+      "original": "سُبُّورَةٌ، (سُبُّورَاتٌ)",
+      "translation": "доска"
+    },
+    {
+      "id": "9fc05011-af58-4f58-b9e7-ac0beacaf06e",
+      "original": "لَوْحٌ، (أَلْوَاحٌ)",
+      "translation": "тахтача"
+    },
+    {
+      "id": "fe05a037-5b52-4e7d-8d87-4f6c3f67ae89",
+      "original": "دَفْتَرٌ، (دَفَائِرُ) = كُرَّاسَةٌ",
+      "translation": "дафтар"
+    },
+    {
+      "id": "aefeda12-d80a-4293-8500-635bd5746958",
+      "original": "قَلَمٌ، (أَقْلَامٌ)",
+      "translation": "қалам"
+    },
+    {
+      "id": "d12488a0-5d11-4769-b5e5-066d254c0816",
+      "original": "وَرَقٌ، (أَوْرَاقٌ)",
+      "translation": "қоғоз"
+    },
+    {
+      "id": "9aa0c499-b247-4e21-b236-7ecc72d9c24c",
+      "original": "مِسْطَرَةٌ، (مَسَاطِرُ)",
+      "translation": "чизғич"
+    },
+    {
+      "id": "2e1ef951-6868-4bbf-bacb-220e0ca345c3",
+      "original": "هَذِهِ",
+      "translation": "бу (муаннас)"
+    },
+    {
+      "id": "f80dba16-7095-4edd-a93a-0959afb7c83f",
+      "original": "هَذَا، (هُؤُلاءِ)",
+      "translation": "бу (музаккар)"
+    },
+    {
+      "id": "2320c3ad-7c84-4c48-9808-0a42df97cb8c",
+      "original": "حِبْرٌ، (حُبُورٌ)",
+      "translation": "сиёҳ"
+    },
+    {
+      "id": "478b9a66-f4bd-489a-a5b8-1016682b2cf1",
+      "original": "أَيْنَ؟",
+      "translation": "қаерда?"
+    },
+    {
+      "id": "0504df90-09e7-4975-88de-b45864cfecda",
+      "original": "أَخَذَ، يَأْخُذُ، خُذْ، أَخْذٌ",
+      "translation": "олмоқ"
+    },
+    {
+      "id": "b3f49cc6-ed24-4d7e-a1ab-b2654060a34d",
+      "original": "مَا؟",
+      "translation": "нима?"
+    },
+    {
+      "id": "e2e9ee8d-bd41-4169-81ad-c6a73e696ba2",
+      "original": "الرِّيْشَةُ",
+      "translation": "пат, перо"
+    },
+    {
+      "id": "08baa43c-3fae-4baa-af94-3ff2eb46efc1",
+      "original": "هَاتِ",
+      "translation": "бер, келтир"
+    },
+    {
+      "id": "bbb91a65-daf8-451f-a522-ee7edbfc71bc",
+      "original": "قَلَمُ الرَّصَاصِ",
+      "translation": "оддий, қўрғошин қалам"
+    },
+    {
+      "id": "fd38917c-78a0-409e-9d7c-e42176349f62",
+      "original": "قَلَمُ الْحِبْرِ",
+      "translation": "сиёҳ ручка"
+    },
+    {
+      "id": "adbcbabd-bfdd-4c1b-bad2-1cd388a7574e",
+      "original": "مَسْكَةٌ = مَا سِكَةٌ، نَشَّافَةُ الحِبْرِ",
+      "translation": "шимдиргич, босма (эшик ушлагичи)"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "852b45b7-d139-40fd-a907-e77c7ac7cadc",
+  "index": 10,
+  "title": "10-dars",
+  "words": [
+    {
+      "id": "f95c6ffd-65be-4378-8f83-aca20e7c143c",
+      "original": "شَوْكَةٌ، (شَوْكَاتٌ)",
+      "translation": "санчқи (вилка)"
+    },
+    {
+      "id": "b279543e-34b3-4230-b0b5-afc3a77a8e92",
+      "original": "مَرْكَبٌ، (مَرَاكِبُ)",
+      "translation": "улов, юриш воситаси"
+    },
+    {
+      "id": "3d09c088-508e-4c44-881a-e83a848c66f5",
+      "original": "ضَحِكَ، يَضْحَكُ، اِضْحَكْ، ضَحِكٌ",
+      "translation": "кулмоқ"
+    },
+    {
+      "id": "d9d3c8cf-211f-4e2a-b300-dcfaced35254",
+      "original": "طَبَقٌ، (أَطْبَاقٌ)",
+      "translation": "лаган, товоқ"
+    },
+    {
+      "id": "93d7e61d-7c10-42bd-817f-af5eef73a844",
+      "original": "سَكَتَ، يَسْكُتُ، اُسْكُتْ، سُكُوتٌ",
+      "translation": "жим турмоқ"
+    },
+    {
+      "id": "5e5515dc-23be-4bef-98cb-d747e291fcf5",
+      "original": "بَكَى، يَبْكِي، اِبْكِ، بُكَاءٌ",
+      "translation": "йиғламоқ"
+    },
+    {
+      "id": "fe5653cf-5d36-4e60-97b2-9906d84d1514",
+      "original": "قُمْتُ",
+      "translation": "турдим"
+    },
+    {
+      "id": "ebf0f52b-1784-4dad-b631-0ddf59b4682f",
+      "original": "لِمَ؟ (=لِمَاذَا؟)",
+      "translation": "нега?"
+    },
+    {
+      "id": "850c0e5e-5b7b-4903-8d6b-493894057692",
+      "original": "جُنَيْنَةٌ",
+      "translation": "боғча"
+    },
+    {
+      "id": "1c96ec02-db22-4e57-b440-01ccec137a92",
+      "original": "مِلْحٌ، (أَمْلَاحٌ)",
+      "translation": "туз"
+    },
+    {
+      "id": "c295d080-a460-4da1-892f-dba16ddd5594",
+      "original": "مِمْلَحَةٌ",
+      "translation": "туздон"
+    },
+    {
+      "id": "2262d38c-1d29-46b7-b8a1-7b20028bff77",
+      "original": "فَوْقَ",
+      "translation": "устида"
+    },
+    {
+      "id": "4e71d6bb-603e-4d4e-9fae-16b8a2a42eb9",
+      "original": "تَحْتَ",
+      "translation": "остида, тагида"
+    },
+    {
+      "id": "0b823ee4-7703-4556-a147-9477163eb16e",
+      "original": "طَعَامٌ، (أَطْعِمَةٌ)",
+      "translation": "овқат"
+    },
+    {
+      "id": "ebc44aa7-f9b9-4c79-b67b-888074b5b9e0",
+      "original": "مِلْعَقَةٌ، (مَلَاعِقُ)",
+      "translation": "қошиқ"
+    }
+  ]
+}

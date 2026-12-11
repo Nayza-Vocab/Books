@@ -1,0 +1,67 @@
+{
+  "id": "850f2ba6-672b-4cf1-b039-0b7e0a34abad",
+  "index": 11,
+  "title": "11-dars",
+  "words": [
+    {
+      "id": "82372201-bf69-4541-b901-e15fb31c74d9",
+      "original": "قَطَعَ، يَقْطَعُ، اِقْطَعْ، قَطْعٌ",
+      "translation": "кесмоқ"
+    },
+    {
+      "id": "fe5520cb-00f0-40e0-925e-edb47ad8a599",
+      "original": "مِقَصٌّ، (مَقَاصُّ)",
+      "translation": "қайчи"
+    },
+    {
+      "id": "c8ad5d4e-15f3-4b82-aff0-1d9e55e14193",
+      "original": "عَطِشَ، يَعْطَشُ، اِعْطَشْ، عَطَشٌ",
+      "translation": "чанқамоқ"
+    },
+    {
+      "id": "2d715d34-ace4-4402-89c8-0257c76a57ff",
+      "original": "قَدَحٌ، (أَقْدَاحٌ)",
+      "translation": "қадаҳ, стакан"
+    },
+    {
+      "id": "05f72934-61c7-4572-829d-b3f0f181f031",
+      "original": "كَثِيرٌ",
+      "translation": "кўп"
+    },
+    {
+      "id": "3ffad62c-ac38-4021-bc86-a5da3980228a",
+      "original": "قَلِيلٌ",
+      "translation": "оз"
+    },
+    {
+      "id": "c637db50-92a3-467c-aacc-19eecbe4e911",
+      "original": "فَقِيرٌ، (فُقَرَاءُ)",
+      "translation": "камбағал"
+    },
+    {
+      "id": "ed330ff5-c02f-4e5f-8c23-c28ff5c9b4bc",
+      "original": "غَنِيٌّ، (أَغْنِيَاءُ)",
+      "translation": "бой"
+    },
+    {
+      "id": "f1ac1285-0c26-4b3e-a8c8-31bbc252afd7",
+      "original": "رَجُلٌ، (رِجَالٌ)",
+      "translation": "киши, эркак"
+    },
+    {
+      "id": "5caa8151-05c1-4d10-9100-3b64775c17d8",
+      "original": "ذَلِكَ",
+      "translation": "анави (у)"
+    },
+    {
+      "id": "d86fc02c-3dbe-4587-b86f-58e903707b00",
+      "original": "أَمَامَ",
+      "translation": "олдида"
+    },
+    {
+      "id": "d8a997b9-ecef-4d87-8d9b-c5c6fb6b5d02",
+      "original": "وَرَاءَ = (خَلْفَ)",
+      "translation": "орқасида"
+    }
+  ]
+}

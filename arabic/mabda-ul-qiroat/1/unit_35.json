@@ -1,0 +1,87 @@
+{
+  "id": "756c5360-8f7b-47f2-8f47-aa5d95695be1",
+  "index": 35,
+  "title": "35-dars",
+  "words": [
+    {
+      "id": "1be91c45-5ac4-4f20-bd10-3231dae7fcea",
+      "original": "حَدِيدٌ",
+      "translation": "темир"
+    },
+    {
+      "id": "c5092853-b6ac-4323-ae16-a9ce5b7b6dfb",
+      "original": "حَدِيدٌ مَصْبُوبٌ",
+      "translation": "қуйма темир, чўян"
+    },
+    {
+      "id": "f8d90297-d5fd-4d10-b445-9b217d5dae0a",
+      "original": "نُحَاسٌ",
+      "translation": "мис"
+    },
+    {
+      "id": "0835cb80-067e-4af8-b674-7c3b31e2303b",
+      "original": "شَبَهٌ = (نُحَاسٌ أَصْفَرُ)",
+      "translation": "сариқ мис"
+    },
+    {
+      "id": "3cf8143c-f749-4cbf-ae17-aaac6ab3f718",
+      "original": "فُولَاذٌ",
+      "translation": "пўлат"
+    },
+    {
+      "id": "f0827430-c93c-4b28-ac28-24e5d445d415",
+      "original": "بَرْمِيلٌ، (بَرَامِيلُ)",
+      "translation": "бочка"
+    },
+    {
+      "id": "5adba677-7ea2-4f7a-af7a-ef28213a9ab1",
+      "original": "سَرْجٌ، (سُرُوجٌ)",
+      "translation": "эгар"
+    },
+    {
+      "id": "0b4c0477-1551-4495-8887-b48cc551e13e",
+      "original": "لِجَامٌ، (لُجُمٌ)",
+      "translation": "юган"
+    },
+    {
+      "id": "8436dc27-ff15-47ad-813a-7cdbb34a834d",
+      "original": "كَمَّاشَةٌ",
+      "translation": "омбир"
+    },
+    {
+      "id": "48d9e2d2-4e9d-404e-b97f-133b5fa351a0",
+      "original": "مُوسَى، (مَوَاسٍ)",
+      "translation": "писка (устара)"
+    },
+    {
+      "id": "5e3c1a0c-c111-478a-a6cc-d2e710a3c14e",
+      "original": "قِدْرٌ، (قُدُورٌ)",
+      "translation": "қозон"
+    },
+    {
+      "id": "40df9e7b-b78c-484e-9760-fc1e24241faf",
+      "original": "آلَةٌ، (آلَاتٌ)",
+      "translation": "асбоб, ускуна"
+    },
+    {
+      "id": "36fa9f65-e6f0-4c56-940c-2e1beb5bf69c",
+      "original": "أَسْرَجَ، يُسْرِجُ، أَسْرِجْ، إِسْرَاجٌ",
+      "translation": "эгарламоқ"
+    },
+    {
+      "id": "7080c98b-1cc5-437d-b7bc-d07d247a4b43",
+      "original": "أَلْجَمَ، يُلْجِمُ، أَلْجِمْ، إِلْجَامٌ",
+      "translation": "юганламоқ"
+    },
+    {
+      "id": "9afa0244-b00e-40f9-b9bb-67e8fb205713",
+      "original": "صَنَعَ، يَصْنَعُ، اِصْنَعْ، صُنْعٌ",
+      "translation": "ясамоқ"
+    },
+    {
+      "id": "b35a7931-a81a-4d7a-a6fe-c1c7471e3a35",
+      "original": "مِبْرَدٌ، (مَبَارِدُ)",
+      "translation": "эгов"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "4e2406dd-97ff-4144-beeb-1760b68f99a5",
+  "index": 16,
+  "title": "16-dars",
+  "words": [
+    {
+      "id": "bedc4a8c-3f5b-4103-8494-0ef92b7272bb",
+      "original": "خَادِمٌ، (خَدَمٌ)",
+      "translation": "хизматкор"
+    },
+    {
+      "id": "4f7cadba-8ea3-416e-9db7-ef8e2214b086",
+      "original": "طَبَّاخٌ، (طَبَّاخُونَ)",
+      "translation": "ошпаз"
+    },
+    {
+      "id": "ed0fe9d5-e72c-4599-bd76-ec430928733d",
+      "original": "صَانِعٌ، (صُنَّاعٌ)",
+      "translation": "ишчи, ҳунарманд"
+    },
+    {
+      "id": "f69aa611-1faa-42af-95f4-5532d9ba18cf",
+      "original": "نَجَّارٌ، (نَجَّارُونَ)",
+      "translation": "дурадгор"
+    },
+    {
+      "id": "372a0593-55c7-4034-8d01-5de5a668fee9",
+      "original": "خَيَّاطٌ، (خَيَّاطُونَ)",
+      "translation": "тикувчи"
+    },
+    {
+      "id": "bd84b1e8-cded-4983-8ac5-240ffcf9fbab",
+      "original": "فَلَّاحٌ، (فَلَّاحُونَ)",
+      "translation": "деҳқон"
+    },
+    {
+      "id": "516a62b4-e036-4503-a3fd-61fbba23e7e2",
+      "original": "حَارِسٌ، (حُرَّاسٌ)",
+      "translation": "қоровул"
+    },
+    {
+      "id": "6e5488a8-0088-4de6-a7f8-ac48fe81959b",
+      "original": "خَبَّازٌ، (خَبَّازُونَ)",
+      "translation": "новвой"
+    },
+    {
+      "id": "ee2fdd8b-f4dd-49fc-a0f6-0af1e1f12b92",
+      "original": "كَنَّاسٌ، (كَنَّاسُونَ)",
+      "translation": "фаррош"
+    },
+    {
+      "id": "108afba1-f892-4f07-9fc2-56151076663d",
+      "original": "يَطْبُخُ",
+      "translation": "пиширяпти"
+    },
+    {
+      "id": "d726dcf7-76a6-40c9-84ca-3d5e6475d482",
+      "original": "يَصْنَعُ",
+      "translation": "ясаяпти"
+    },
+    {
+      "id": "a0dda945-ba06-4146-900d-a38b65934168",
+      "original": "يَخِيطُ",
+      "translation": "тикяпти"
+    },
+    {
+      "id": "b535854a-dadc-449f-b24a-120b9cee8f87",
+      "original": "يَحْرُثُ",
+      "translation": "ер ҳайдаяпти"
+    },
+    {
+      "id": "bb68b1ba-8696-42d5-a146-4453c75c5e08",
+      "original": "يَحْرُسُ",
+      "translation": "қўриқлаяпти"
+    },
+    {
+      "id": "4609ac8d-3336-4929-ae4e-0173262de825",
+      "original": "يَخْبِزُ",
+      "translation": "нон ёпяпти"
+    },
+    {
+      "id": "d8d1dc31-841f-48a7-b81f-5138431be7d3",
+      "original": "يَكْنُسُ",
+      "translation": "супуряпти"
+    }
+  ]
+}

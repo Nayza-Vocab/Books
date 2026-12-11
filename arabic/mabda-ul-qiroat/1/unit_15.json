@@ -1,0 +1,77 @@
+{
+  "id": "b419ad3d-4be1-484c-b736-0c74054e2db7",
+  "index": 15,
+  "title": "15-dars",
+  "words": [
+    {
+      "id": "f936324b-1fbd-426e-96ed-db5e3a73b115",
+      "original": "اِشْتَرَى، يَشْتَرِي، اِشْتَرِ، اِشْتِرَاءٌ",
+      "translation": "сотиб олмоқ"
+    },
+    {
+      "id": "49f5f170-4cd3-4235-b7c3-c1ec7f28ce9e",
+      "original": "مُعَلِّمٌ، (مُعَلِّمُونَ)",
+      "translation": "ўқитувчи"
+    },
+    {
+      "id": "70b22865-04b5-4c8b-9db2-5013143d9c38",
+      "original": "فَقَطْ",
+      "translation": "фақат"
+    },
+    {
+      "id": "36e8631e-8915-490c-b9f1-eabd990e9c19",
+      "original": "بَاعَ، يَبِيعُ، بِعْ، بَيْعٌ",
+      "translation": "сотмоқ"
+    },
+    {
+      "id": "57e059f4-e5dd-4caf-8a81-f3af457aecb2",
+      "original": "رَأَى، يَرَى، رَ، رُؤْيَةٌ",
+      "translation": "кўрмоқ"
+    },
+    {
+      "id": "7fb346e8-9a7f-4d39-95b2-be704884acb3",
+      "original": "اَلْآنَ",
+      "translation": "ҳозир"
+    },
+    {
+      "id": "8db4d1dd-c783-4a8e-ad02-e84816fcafdd",
+      "original": "مَعَ",
+      "translation": "бирга"
+    },
+    {
+      "id": "835153b9-c792-4244-b645-465153787c59",
+      "original": "مِصْبَاحٌ، (مَصَابِيحُ)",
+      "translation": "чироқ, ёритқич"
+    },
+    {
+      "id": "7633771f-6d8b-4150-93ff-829827c9ae62",
+      "original": "قَرَأْتُمْ",
+      "translation": "ўқидинглар (музаккар)"
+    },
+    {
+      "id": "2d35b1f1-a1c0-4300-a49b-5a571671ac7f",
+      "original": "صَاحِبٌ، (أَصْحَابٌ)",
+      "translation": "ўртоқ, дўст"
+    },
+    {
+      "id": "2ed997a0-b27d-4d63-9d34-e6245041ceba",
+      "original": "ثُمَّ",
+      "translation": "сўнгра"
+    },
+    {
+      "id": "7b661a05-96d4-44a8-8721-08e12cbd9f62",
+      "original": "كَتَبْنَا",
+      "translation": "ёздик"
+    },
+    {
+      "id": "f155f0e9-172e-4ec0-a773-2cfdd4e6a5b7",
+      "original": "ذَهَبْنَ",
+      "translation": "кетдилар (муаннас)"
+    },
+    {
+      "id": "ea2fb157-9848-441f-b454-d96a7ca8be0c",
+      "original": "ذَهَبُوا",
+      "translation": "кетдилар (музаккар)"
+    }
+  ]
+}

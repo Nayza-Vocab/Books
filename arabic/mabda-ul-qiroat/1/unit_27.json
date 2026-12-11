@@ -1,0 +1,77 @@
+{
+  "id": "71159e6c-9a13-4901-97f1-5befd006dcb7",
+  "index": 27,
+  "title": "27-dars",
+  "words": [
+    {
+      "id": "e26e1410-c2bb-4041-9985-f5c0b112942b",
+      "original": "يَوْمُ الْأَحَدِ",
+      "translation": "якшанба"
+    },
+    {
+      "id": "d1b0d853-3ab1-44a8-b736-476a50d02932",
+      "original": "يَوْمُ الِاثْنَيْنِ",
+      "translation": "душанба"
+    },
+    {
+      "id": "f0a5be29-21fe-47d4-8013-e8eb4613b3b7",
+      "original": "يَوْمُ الثُّلَاثَاءِ",
+      "translation": "сешанба"
+    },
+    {
+      "id": "9b4b5111-ae08-47cb-86a4-8c454bdaf0d0",
+      "original": "يَوْمُ الْأَرْبِعَاءِ",
+      "translation": "чоршанба"
+    },
+    {
+      "id": "f73417ca-c2d0-4116-8a48-a30ed81c4e77",
+      "original": "يَوْمُ الْخَمِيسِ",
+      "translation": "пайшанба"
+    },
+    {
+      "id": "f41241ed-cf9c-4fb8-b3f3-9ddc7cfc63d4",
+      "original": "يَوْمُ الْجُمُعَةِ",
+      "translation": "жума"
+    },
+    {
+      "id": "d885ee35-7f6c-40b6-9c59-1c67e4e92974",
+      "original": "يَوْمُ السَّبْتِ",
+      "translation": "шанба"
+    },
+    {
+      "id": "4dc57e7e-0e05-4749-bccc-4d6159a4cb7d",
+      "original": "أَمْسِ",
+      "translation": "кеча"
+    },
+    {
+      "id": "638de966-2964-4717-bc71-bfd20fe10348",
+      "original": "الْيَوْمَ",
+      "translation": "бугун"
+    },
+    {
+      "id": "ac6463b8-c456-4410-808b-aab2964579dc",
+      "original": "غَدًا",
+      "translation": "эртага"
+    },
+    {
+      "id": "092f20e9-8eb1-417b-ae13-f936a8dc4e32",
+      "original": "أَبَدًا",
+      "translation": "ҳеч қачон (келажакда)"
+    },
+    {
+      "id": "a177b5c0-cd6e-4daa-a9e7-b37a30298e3d",
+      "original": "قَطُّ",
+      "translation": "ҳеч қачон (ўтмишда)"
+    },
+    {
+      "id": "997c9fd8-d5ba-4b73-af6b-4837fc8eb81d",
+      "original": "دَائِمًا",
+      "translation": "доимо"
+    },
+    {
+      "id": "9e157bfb-945e-4ebc-b887-5c7f6abd6a17",
+      "original": "تَارَةً",
+      "translation": "баъзан"
+    }
+  ]
+}

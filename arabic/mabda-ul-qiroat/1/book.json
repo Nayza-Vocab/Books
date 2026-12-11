@@ -1,0 +1,376 @@
+{
+  "id": "f9d7f44d-08da-482a-ad51-a86313949922",
+  "title": "Mabdaul Qiroat",
+  "description": "Boshlang'ich arab tili darsligi\r\n1-qism",
+  "cover_url": "https://images.uzum.uz/clphj2tenntcj8aar4mg/original.jpg",
+  "target_lang": "ar",
+  "base_lang": "uz",
+  "category": "arabic",
+  "part": 1,
+  "units": [
+    {
+      "id": "e45f9422-da60-41ff-a51e-c77daceec485",
+      "index": 1,
+      "title": "1-dars",
+      "wordCount": 19,
+      "file": "unit_01.json"
+    },
+    {
+      "id": "69b48132-d939-4917-86b9-543afea9508a",
+      "index": 2,
+      "title": "2-dars",
+      "wordCount": 16,
+      "file": "unit_02.json"
+    },
+    {
+      "id": "d3a31907-b064-4e38-bde3-f8d151d14f74",
+      "index": 3,
+      "title": "3-dars",
+      "wordCount": 15,
+      "file": "unit_03.json"
+    },
+    {
+      "id": "66857517-21da-4b58-a271-16b37e8f489f",
+      "index": 4,
+      "title": "4-dars",
+      "wordCount": 15,
+      "file": "unit_04.json"
+    },
+    {
+      "id": "210a6a50-3a99-43c2-a442-137442399100",
+      "index": 5,
+      "title": "5-dars",
+      "wordCount": 10,
+      "file": "unit_05.json"
+    },
+    {
+      "id": "31079176-c307-4711-b98b-94ac8906e3fd",
+      "index": 6,
+      "title": "6-dars",
+      "wordCount": 16,
+      "file": "unit_06.json"
+    },
+    {
+      "id": "a85e1576-c859-49ae-a53e-6f34e7278c36",
+      "index": 7,
+      "title": "7-dars",
+      "wordCount": 14,
+      "file": "unit_07.json"
+    },
+    {
+      "id": "330bb91f-162e-4282-b612-4e6433740ffb",
+      "index": 8,
+      "title": "8-dars",
+      "wordCount": 11,
+      "file": "unit_08.json"
+    },
+    {
+      "id": "186b6852-60d9-41fe-a4fa-78d095b8c51d",
+      "index": 9,
+      "title": "9-dars",
+      "wordCount": 15,
+      "file": "unit_09.json"
+    },
+    {
+      "id": "852b45b7-d139-40fd-a907-e77c7ac7cadc",
+      "index": 10,
+      "title": "10-dars",
+      "wordCount": 15,
+      "file": "unit_10.json"
+    },
+    {
+      "id": "850f2ba6-672b-4cf1-b039-0b7e0a34abad",
+      "index": 11,
+      "title": "11-dars",
+      "wordCount": 12,
+      "file": "unit_11.json"
+    },
+    {
+      "id": "723aeb17-f62d-4fec-bc73-c90b1963f3fe",
+      "index": 12,
+      "title": "12-dars",
+      "wordCount": 21,
+      "file": "unit_12.json"
+    },
+    {
+      "id": "b24b5b77-f232-485f-9d2a-5856ce6c0b6d",
+      "index": 13,
+      "title": "13-dars",
+      "wordCount": 26,
+      "file": "unit_13.json"
+    },
+    {
+      "id": "7d7470b6-f56e-401b-a755-4f9c338fa5c9",
+      "index": 14,
+      "title": "14-dars",
+      "wordCount": 12,
+      "file": "unit_14.json"
+    },
+    {
+      "id": "b419ad3d-4be1-484c-b736-0c74054e2db7",
+      "index": 15,
+      "title": "15-dars",
+      "wordCount": 14,
+      "file": "unit_15.json"
+    },
+    {
+      "id": "4e2406dd-97ff-4144-beeb-1760b68f99a5",
+      "index": 16,
+      "title": "16-dars",
+      "wordCount": 16,
+      "file": "unit_16.json"
+    },
+    {
+      "id": "537d574e-a78a-4fef-844c-3c8e0f16f271",
+      "index": 17,
+      "title": "17-dars",
+      "wordCount": 15,
+      "file": "unit_17.json"
+    },
+    {
+      "id": "ce77ad6c-aa56-46dc-a9d6-0835e50adfaa",
+      "index": 18,
+      "title": "18-dars",
+      "wordCount": 14,
+      "file": "unit_18.json"
+    },
+    {
+      "id": "ad23b495-799e-4dc3-a848-65c1cde98321",
+      "index": 19,
+      "title": "19-dars",
+      "wordCount": 12,
+      "file": "unit_19.json"
+    },
+    {
+      "id": "8adb9025-2e90-4c00-bb69-16c98732b28d",
+      "index": 20,
+      "title": "20-dars",
+      "wordCount": 14,
+      "file": "unit_20.json"
+    },
+    {
+      "id": "892927a1-62d1-4726-beba-29c1412a8dcf",
+      "index": 21,
+      "title": "21-dars",
+      "wordCount": 10,
+      "file": "unit_21.json"
+    },
+    {
+      "id": "57555053-0c4e-4afa-9bf8-c749ba07cb99",
+      "index": 22,
+      "title": "22-dars",
+      "wordCount": 22,
+      "file": "unit_22.json"
+    },
+    {
+      "id": "1024aa3c-4e14-40c3-8957-43f7579eaed8",
+      "index": 23,
+      "title": "23-dars",
+      "wordCount": 19,
+      "file": "unit_23.json"
+    },
+    {
+      "id": "f34ce28a-672e-4861-bcd3-6e606775be40",
+      "index": 24,
+      "title": "24-dars",
+      "wordCount": 17,
+      "file": "unit_24.json"
+    },
+    {
+      "id": "8d7a0b2e-49f2-4089-a95f-1bef7a05cec8",
+      "index": 25,
+      "title": "25-dars",
+      "wordCount": 25,
+      "file": "unit_25.json"
+    },
+    {
+      "id": "f228d261-425a-41fc-9196-63c64d00cccf",
+      "index": 26,
+      "title": "26-dars",
+      "wordCount": 12,
+      "file": "unit_26.json"
+    },
+    {
+      "id": "71159e6c-9a13-4901-97f1-5befd006dcb7",
+      "index": 27,
+      "title": "27-dars",
+      "wordCount": 14,
+      "file": "unit_27.json"
+    },
+    {
+      "id": "113e92da-2d56-457c-89cb-575f172c9bb9",
+      "index": 28,
+      "title": "28-dars",
+      "wordCount": 11,
+      "file": "unit_28.json"
+    },
+    {
+      "id": "75c0d8de-9828-4c73-a02c-a47ea2e37b50",
+      "index": 29,
+      "title": "29-dars",
+      "wordCount": 12,
+      "file": "unit_29.json"
+    },
+    {
+      "id": "f6984953-b19a-4c2b-be3c-421dab8e5655",
+      "index": 30,
+      "title": "30-dars",
+      "wordCount": 11,
+      "file": "unit_30.json"
+    },
+    {
+      "id": "7f2234ae-d30c-4185-884a-9bbfcd1f8744",
+      "index": 31,
+      "title": "31-dars",
+      "wordCount": 10,
+      "file": "unit_31.json"
+    },
+    {
+      "id": "a294046f-bcff-475d-870d-f1c1caeb8fa5",
+      "index": 32,
+      "title": "32-dars",
+      "wordCount": 8,
+      "file": "unit_32.json"
+    },
+    {
+      "id": "15f9e5a6-ecdc-4375-a897-f9d9fc978a21",
+      "index": 33,
+      "title": "33-dars",
+      "wordCount": 7,
+      "file": "unit_33.json"
+    },
+    {
+      "id": "a9fdd6ee-5fca-4811-a06d-9e5661e064a1",
+      "index": 34,
+      "title": "34-dars",
+      "wordCount": 14,
+      "file": "unit_34.json"
+    },
+    {
+      "id": "756c5360-8f7b-47f2-8f47-aa5d95695be1",
+      "index": 35,
+      "title": "35-dars",
+      "wordCount": 16,
+      "file": "unit_35.json"
+    },
+    {
+      "id": "60c44524-b725-4d2a-981f-b0b1cfdcc1f4",
+      "index": 36,
+      "title": "36-dars",
+      "wordCount": 22,
+      "file": "unit_36.json"
+    },
+    {
+      "id": "920763b8-c975-4446-a20c-37763b913865",
+      "index": 37,
+      "title": "37-dars",
+      "wordCount": 20,
+      "file": "unit_37.json"
+    },
+    {
+      "id": "0ddda192-0b12-4f22-a368-2e12b5d04a3d",
+      "index": 38,
+      "title": "38-dars",
+      "wordCount": 15,
+      "file": "unit_38.json"
+    },
+    {
+      "id": "77dac946-3ade-4239-9ac3-64be6df88216",
+      "index": 39,
+      "title": "39-dars",
+      "wordCount": 16,
+      "file": "unit_39.json"
+    },
+    {
+      "id": "6b17879c-540b-41d3-9525-8c21a1fb4bb9",
+      "index": 40,
+      "title": "40-dars",
+      "wordCount": 22,
+      "file": "unit_40.json"
+    },
+    {
+      "id": "9e0507c7-6d83-448d-9a18-71ce3ea31d38",
+      "index": 41,
+      "title": "41-dars",
+      "wordCount": 16,
+      "file": "unit_41.json"
+    },
+    {
+      "id": "51bc8233-8e5f-4d5a-a7eb-a3a6d4ad20a3",
+      "index": 42,
+      "title": "42-dars",
+      "wordCount": 18,
+      "file": "unit_42.json"
+    },
+    {
+      "id": "8ebffbec-5bee-42c9-9562-29a73611f78e",
+      "index": 43,
+      "title": "43-dars",
+      "wordCount": 11,
+      "file": "unit_43.json"
+    },
+    {
+      "id": "ad29f276-5479-4d0b-baef-1badb5bdca46",
+      "index": 44,
+      "title": "44-dars",
+      "wordCount": 12,
+      "file": "unit_44.json"
+    },
+    {
+      "id": "fb5f2a7d-a99e-43f3-808e-eef0d1d0e78d",
+      "index": 45,
+      "title": "45-dars",
+      "wordCount": 15,
+      "file": "unit_45.json"
+    },
+    {
+      "id": "71116228-f647-4ed3-881d-da3749679c1a",
+      "index": 46,
+      "title": "46-dars",
+      "wordCount": 18,
+      "file": "unit_46.json"
+    },
+    {
+      "id": "fb183744-873e-46c7-88b4-0f88a9dea328",
+      "index": 47,
+      "title": "47-dars",
+      "wordCount": 19,
+      "file": "unit_47.json"
+    },
+    {
+      "id": "83c7dc43-c856-4769-b12a-0151d5fd5235",
+      "index": 48,
+      "title": "48-dars",
+      "wordCount": 10,
+      "file": "unit_48.json"
+    },
+    {
+      "id": "90192641-2dba-4358-82fb-27056b72aa7a",
+      "index": 49,
+      "title": "49-dars",
+      "wordCount": 27,
+      "file": "unit_49.json"
+    },
+    {
+      "id": "96f3519e-0ff2-4e9d-a4e6-c3f3de092f83",
+      "index": 50,
+      "title": "50-dars",
+      "wordCount": 19,
+      "file": "unit_50.json"
+    },
+    {
+      "id": "3228a3aa-5ed3-48ea-9dd4-9bd457ae7fd8",
+      "index": 51,
+      "title": "51-dars",
+      "wordCount": 14,
+      "file": "unit_51.json"
+    },
+    {
+      "id": "779f8412-dba0-4cd2-9ea9-8856627258eb",
+      "index": 52,
+      "title": "52-dars",
+      "wordCount": 17,
+      "file": "unit_52.json"
+    }
+  ]
+}

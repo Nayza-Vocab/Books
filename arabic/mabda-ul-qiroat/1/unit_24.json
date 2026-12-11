@@ -1,0 +1,92 @@
+{
+  "id": "f34ce28a-672e-4861-bcd3-6e606775be40",
+  "index": 24,
+  "title": "24-dars",
+  "words": [
+    {
+      "id": "00eda07d-1b3c-4979-9f40-07e4dcbc585b",
+      "original": "إِبْرِيقٌ، (أَبَارِيقُ)",
+      "translation": "чойнак, кўза"
+    },
+    {
+      "id": "fac3be4d-d87e-44fc-8968-7ba6badc4891",
+      "original": "فُرْشَةٌ، (فُرَشٌ)",
+      "translation": "чўтка"
+    },
+    {
+      "id": "8ca0fd4d-fb1c-411b-8d37-b217728571f0",
+      "original": "صَابُونٌ",
+      "translation": "совун"
+    },
+    {
+      "id": "cb32bc35-a976-41e0-9f13-d54589658280",
+      "original": "مِنْشَفَةٌ، (مَنَاشِفُ)",
+      "translation": "сочиқ"
+    },
+    {
+      "id": "ac64a8df-4cf5-40e1-9750-8611b254e11d",
+      "original": "صَلَّى، يُصَلِّي، صَلِّ",
+      "translation": "намоз ўқимоқ"
+    },
+    {
+      "id": "a3545a3e-5a2b-4878-ae1a-eb5b45d2d730",
+      "original": "تَوَضَّأَ، يَتَوَضَّأُ، تَوَضَّأْ، تَوَضُّؤٌ",
+      "translation": "таҳорат олмоқ"
+    },
+    {
+      "id": "814224e1-f709-4ee3-83c3-fe8f182074c1",
+      "original": "نَشَّفَ، يُنَشِّفُ، نَشِّفْ، تَنْشِيفٌ",
+      "translation": "қуритмоқ, артинмоқ"
+    },
+    {
+      "id": "cd67af41-5348-45a4-aca3-54896c1117eb",
+      "original": "غَسَلَ، يَغْسِلُ، اِغْسِلْ، غُسْلٌ",
+      "translation": "ювмоқ"
+    },
+    {
+      "id": "ece57598-52b3-441d-8de5-1ccb2677374b",
+      "original": "فَجْرٌ",
+      "translation": "бомдод"
+    },
+    {
+      "id": "a030e218-91cd-4382-8912-877a94d419db",
+      "original": "ظُهْرٌ",
+      "translation": "пешин"
+    },
+    {
+      "id": "f9389fa7-80e6-49aa-9246-59d2513839df",
+      "original": "عَصْرٌ",
+      "translation": "аср"
+    },
+    {
+      "id": "1d9f9102-c422-4764-947d-2057ec3e98d2",
+      "original": "مَغْرِبٌ",
+      "translation": "шом"
+    },
+    {
+      "id": "34d371bf-e57a-4fb6-b1fa-a81d9236be88",
+      "original": "عِشَاءٌ",
+      "translation": "хуфтон"
+    },
+    {
+      "id": "e11b6f78-4ddf-4c69-aa06-8277b35b8b3a",
+      "original": "وَجْهٌ، (وُجُوهٌ)",
+      "translation": "юз"
+    },
+    {
+      "id": "371244b6-55bd-42c7-81c3-00185b2f79ae",
+      "original": "مَسْجِدُ حَضْرَةِ الْإِمَامِ",
+      "translation": "Ҳасти имом масжиди"
+    },
+    {
+      "id": "504bccbe-21f6-4f7d-b45f-f085751621e8",
+      "original": "صَلَاةٌ، (صَلَوَاتٌ)",
+      "translation": "намоз"
+    },
+    {
+      "id": "60cc91ae-0cdc-464b-9bf8-d10805064ebb",
+      "original": "طَسْتٌ، (طُسُوتٌ)",
+      "translation": "тоғора"
+    }
+  ]
+}

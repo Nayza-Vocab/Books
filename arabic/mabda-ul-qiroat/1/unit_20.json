@@ -1,0 +1,77 @@
+{
+  "id": "8adb9025-2e90-4c00-bb69-16c98732b28d",
+  "index": 20,
+  "title": "20-dars",
+  "words": [
+    {
+      "id": "8e247f39-97b3-4055-b25b-d68c88890f29",
+      "original": "لَوْنٌ، (أَلْوَانٌ)",
+      "translation": "ранг"
+    },
+    {
+      "id": "b7300764-f1d3-4e73-a8f6-6f134aa0cbd5",
+      "original": "أَبْيَضُ / بَيْضَاءُ",
+      "translation": "оқ"
+    },
+    {
+      "id": "62064075-92ef-4a1f-809e-16e0c0dee568",
+      "original": "أَسْوَدُ / سَوْدَاءُ",
+      "translation": "қора"
+    },
+    {
+      "id": "72ff4815-aa4f-4570-ac36-3cf60b46577d",
+      "original": "أَحْمَرُ / حَمْرَاءُ",
+      "translation": "қизил"
+    },
+    {
+      "id": "651df710-2231-4364-8b85-ca0b185193a8",
+      "original": "أَخْضَرُ / خَضْرَاءُ",
+      "translation": "яшил"
+    },
+    {
+      "id": "0fdc814b-4acd-4e4c-84d0-1c6a274016b8",
+      "original": "أَصْفَرُ / صَفْرَاءُ",
+      "translation": "сариқ"
+    },
+    {
+      "id": "ca6642df-93cb-4ca4-bc92-ef121da2c44e",
+      "original": "أَزْرَقُ / زَرْقَاءُ",
+      "translation": "кўк"
+    },
+    {
+      "id": "bce9aea8-7570-4e0e-8b2c-af58c46137e1",
+      "original": "قَمِيصٌ، (قُمْصَانٌ)",
+      "translation": "кўйлак"
+    },
+    {
+      "id": "b0b1da6d-2ff5-4ff4-a07e-2bf767439064",
+      "original": "سِرْوَالٌ، (سَرَاوِيلُ)",
+      "translation": "иштон, шим"
+    },
+    {
+      "id": "8dcc87e5-1419-44ed-9eed-d52b439a1642",
+      "original": "ثَوْبٌ، (ثِيَابٌ)",
+      "translation": "кийим"
+    },
+    {
+      "id": "0561b92a-e4b3-47ed-8400-03702c319a63",
+      "original": "لَبِسَ، يَلْبَسُ، اِلْبَسْ، لُبْسٌ",
+      "translation": "киймоқ"
+    },
+    {
+      "id": "a33c2c7d-70a9-49d0-a41c-71b9bf46eacc",
+      "original": "خَلَعَ، يَخْلَعُ، اِخْلَعْ، خَلْعٌ",
+      "translation": "ечмоқ"
+    },
+    {
+      "id": "52a5702f-ca8e-4eeb-8921-fe6c3a289cca",
+      "original": "نَظِيفٌ",
+      "translation": "тоза"
+    },
+    {
+      "id": "3a81fa20-fdba-4418-9101-18da7d71a9c7",
+      "original": "وَسِخٌ",
+      "translation": "ифлос"
+    }
+  ]
+}

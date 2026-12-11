@@ -1,0 +1,57 @@
+{
+  "id": "210a6a50-3a99-43c2-a442-137442399100",
+  "index": 5,
+  "title": "5-dars",
+  "words": [
+    {
+      "id": "1bea16f3-0952-40dd-a9ed-2d9f06263839",
+      "original": "سَرِيرٌ، (سُرُرٌ)",
+      "translation": "каравот"
+    },
+    {
+      "id": "55b745b1-2ec2-43ce-9bfb-9dadb5c66f49",
+      "original": "خِزَانَةٌ، (خَزَائِنُ)",
+      "translation": "шкаф, жавон"
+    },
+    {
+      "id": "7e923d14-7bb0-4bc0-bfc0-d52062afb584",
+      "original": "مِسْوَاكُ، (مَسَاوِيكُ)",
+      "translation": "мисвок"
+    },
+    {
+      "id": "0db60843-91fd-4006-b75b-bf6e6f32bfcf",
+      "original": "نَامَ، يَنَامُ، نَمْ، نَوْمٌ",
+      "translation": "ухламоқ"
+    },
+    {
+      "id": "91560960-c408-4297-ba1e-630e596ea734",
+      "original": "رَدْهَةٌ",
+      "translation": "зал, даҳлиз"
+    },
+    {
+      "id": "14f22684-c093-49d0-bc0d-29e449c6bf9b",
+      "original": "مُصَلَّى، (مُصَلَّيَاتُ)",
+      "translation": "жойнамоз"
+    },
+    {
+      "id": "92b6d154-32d1-47a5-8228-88e2c8fe3b49",
+      "original": "خُبْزٌ",
+      "translation": "нон"
+    },
+    {
+      "id": "95f23f9b-28f3-4076-a813-bdfa95db53d3",
+      "original": "لَحْمٌ، (لُحُومٌ)",
+      "translation": "гўшт"
+    },
+    {
+      "id": "c5b54f94-f96f-44f7-882f-e1d3c7cfdb83",
+      "original": "بَابٌ، (أَبْوَابٌ)",
+      "translation": "эшик"
+    },
+    {
+      "id": "69847b7e-da35-4ab4-b8a1-2bbbd204cd63",
+      "original": "تَعَالَ",
+      "translation": "бу ерга кел"
+    }
+  ]
+}

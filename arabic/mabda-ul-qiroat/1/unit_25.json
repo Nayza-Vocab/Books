@@ -1,0 +1,132 @@
+{
+  "id": "8d7a0b2e-49f2-4089-a95f-1bef7a05cec8",
+  "index": 25,
+  "title": "25-dars",
+  "words": [
+    {
+      "id": "b9034a91-7b34-4886-abc9-0857c2ac8c0a",
+      "original": "عَيْنٌ، (عُيُونٌ)",
+      "translation": "кўз"
+    },
+    {
+      "id": "81a244f8-77d5-4f44-b148-c7754d47290a",
+      "original": "شَعْرٌ، (شُعُورٌ)",
+      "translation": "соч"
+    },
+    {
+      "id": "1fcbc250-1d98-4693-9f26-162a5c4ede84",
+      "original": "حَاجِبٌ، (حَوَاجِبُ)",
+      "translation": "қош"
+    },
+    {
+      "id": "a654ff3e-9928-4dfc-92dc-466e81d40d72",
+      "original": "أُذُنٌ، (آذَانٌ)",
+      "translation": "қулоқ"
+    },
+    {
+      "id": "cdb6c7af-ee0d-4ee9-b391-0a12c0ab3c00",
+      "original": "رَأْسٌ، (رُؤُوسٌ)",
+      "translation": "бош"
+    },
+    {
+      "id": "2c27c3c8-0751-4409-9de5-bc2421ce1d48",
+      "original": "جَبْهَةٌ، (جِبَاهٌ)",
+      "translation": "пешона"
+    },
+    {
+      "id": "a4e7e08b-3753-4c92-921a-6e7004522e76",
+      "original": "فَمٌ، (أَفْمَامٌ)",
+      "translation": "оғиз"
+    },
+    {
+      "id": "0fe1bfa5-c8d4-4366-9aa4-ed3e62f35537",
+      "original": "أَنْفٌ، (أُنُوفٌ)",
+      "translation": "бурун"
+    },
+    {
+      "id": "9d9427f2-0b80-4513-bea6-4bbd53832073",
+      "original": "يَدٌ، (أَيْدٍ)",
+      "translation": "қўл"
+    },
+    {
+      "id": "991e6823-a145-4b0a-9b0d-172cb3f1d7cc",
+      "original": "لِسَانٌ، (أَلْسِنَةٌ)",
+      "translation": "тил"
+    },
+    {
+      "id": "47d18673-a7bb-4779-80a3-0acc1b275565",
+      "original": "شَفَةٌ، (شِفَاهٌ)",
+      "translation": "лаб"
+    },
+    {
+      "id": "5b68aa4d-c014-49a5-8123-2cf5c1120b09",
+      "original": "إِصْبَعٌ، (أَصَابِعُ)",
+      "translation": "бармоқ"
+    },
+    {
+      "id": "482fb15e-b5bb-4295-a31a-f019e1d692cc",
+      "original": "أَمْسَكَ، يُمْسِكُ، أَمْسِكْ، إِمْسَاكٌ",
+      "translation": "ушламоқ"
+    },
+    {
+      "id": "5ee7d42b-aef4-4bf8-8cee-624f54c3a1e6",
+      "original": "كَذِبٌ",
+      "translation": "ёлғон"
+    },
+    {
+      "id": "d7f768b4-23b8-4e97-8b11-6c80eee9d8b5",
+      "original": "بَعْضٌ",
+      "translation": "баъзиси"
+    },
+    {
+      "id": "df1b8ed2-0fd2-4a18-8347-a4aa189f4a57",
+      "original": "كُلٌّ",
+      "translation": "барчаси"
+    },
+    {
+      "id": "b861a5b8-0f86-46c0-9a9a-db15bd0d31de",
+      "original": "إِنْسَانٌ، (نَاسٌ)",
+      "translation": "инсон"
+    },
+    {
+      "id": "737dc17e-f9a2-4c24-b83f-38d647935908",
+      "original": "حَفِظَ، يَحْفَظُ، اِحْفَظْ، حِفْظٌ",
+      "translation": "сақламоқ (ёдламоқ)"
+    },
+    {
+      "id": "ce7ef263-6fd5-4248-b773-f5a739bdfca1",
+      "original": "لَكَ",
+      "translation": "сеники"
+    },
+    {
+      "id": "1befe066-ee7b-4b88-a62d-83f839b73a5d",
+      "original": "لِي",
+      "translation": "меники"
+    },
+    {
+      "id": "ed339ffc-43c7-42da-948d-f6986009d8f0",
+      "original": "سَبَّابَةٌ",
+      "translation": "кўрсатгич бармоқ"
+    },
+    {
+      "id": "fd59b2a6-c613-453c-9651-31dc7f1bf431",
+      "original": "إِبْهَامٌ، (أَبَاهِيمُ)",
+      "translation": "бош бармоқ"
+    },
+    {
+      "id": "6fd6b414-0d2c-491f-b2e6-d7a45cd186e0",
+      "original": "بِنْصِرٌ، (بَنَاصِرُ)",
+      "translation": "сўфи (тўртинчи) бармоқ"
+    },
+    {
+      "id": "0854bac2-79e6-4e2c-8d75-aaa963f8546d",
+      "original": "وُسْطَى",
+      "translation": "ўрта бармоқ"
+    },
+    {
+      "id": "80c7a59e-b164-4e28-b9f1-db1fc64b3315",
+      "original": "خِنْصِرٌ، (خَنَاصِرُ)",
+      "translation": "оврупоча жимжилоқ"
+    }
+  ]
+}

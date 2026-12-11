@@ -1,0 +1,117 @@
+{
+  "id": "6b17879c-540b-41d3-9525-8c21a1fb4bb9",
+  "index": 40,
+  "title": "40-dars",
+  "words": [
+    {
+      "id": "740b5202-b296-47bf-8758-0f8d87109233",
+      "original": "أَرْضُ، أَرَاضٍ()",
+      "translation": "ер"
+    },
+    {
+      "id": "46ea89ba-d779-4d17-bef8-b72607a749c7",
+      "original": "سَمَاءُ، (سَمَاوَاتٌ)",
+      "translation": "осмон"
+    },
+    {
+      "id": "d3e925eb-f7a1-430d-a908-d9240e490563",
+      "original": "مَطَر",
+      "translation": "ёмғир"
+    },
+    {
+      "id": "f44079bf-ea9b-4ace-b748-59b9400f8f68",
+      "original": "شَمْس",
+      "translation": "қуёш"
+    },
+    {
+      "id": "53991e7c-6916-48b8-a1dd-50868eda1e1c",
+      "original": "كَوْكَبٌ، (كَوَاكِبُ)",
+      "translation": "юлдуз"
+    },
+    {
+      "id": "c06a0d8b-5945-42e4-994e-08ec39addd8a",
+      "original": "ثَلْجٌ، (ثُلُوجٌ)",
+      "translation": "муз, қор"
+    },
+    {
+      "id": "a6c7dbe0-36fe-4719-9f4c-cdaf30ad5bcf",
+      "original": "قَمَرٌ، أَقْمَارٌ()",
+      "translation": "ой"
+    },
+    {
+      "id": "d6b372e1-325d-4b10-b067-9e932b8a1a3a",
+      "original": "جَبَلٌ، (جِبَالٌ)",
+      "translation": "тоғ"
+    },
+    {
+      "id": "4750c5e0-c8a3-4696-80dd-e12799dfb7d1",
+      "original": "بُحَيْرَة",
+      "translation": "кўл"
+    },
+    {
+      "id": "3f99ea1a-6feb-4870-92ea-cdef661ee465",
+      "original": "بَحْرٌ، (بِحَارٌ)",
+      "translation": "денгиз"
+    },
+    {
+      "id": "6c70e897-0eb5-4f3e-a395-f1e55c246c90",
+      "original": "طَلَعَ، يَطْلَعُ، إِطْلَعْ، طُلُوعٌ",
+      "translation": "чиқмоқ, кўринмоқ (қуёш ҳақида)"
+    },
+    {
+      "id": "224b12fe-0ef8-4205-8362-3bf82f9d88d6",
+      "original": "نَزَلَ، يَنْزِلُ، إِنْزِلْ، نُزُولٌ",
+      "translation": "тушмоқ, ёғмоқ"
+    },
+    {
+      "id": "c7fdf5c8-6799-480d-8320-042a34e3340e",
+      "original": "يَوْمٌ مُمْطِرٌ",
+      "translation": "ёмғирли кун"
+    },
+    {
+      "id": "b97be681-dfd5-40be-a4ca-9085dbe79bab",
+      "original": "نَضِجَ، يَنْضَجُ، إِنْضَجْ، نَضْجُ",
+      "translation": "пишмоқ"
+    },
+    {
+      "id": "008a12d3-bc4a-4d72-892c-baa917d12ec9",
+      "original": "نَهْرٌ، (أَنْهَارُ)",
+      "translation": "дарё, анҳор"
+    },
+    {
+      "id": "59bb55ea-44d2-432f-9e54-781e6d2063b9",
+      "original": "غَرَبَ، يَغْرُبُ، أَغْرُبُ، غُرُوبٌ",
+      "translation": "ботмоқ, кўздан яширинмоқ"
+    },
+    {
+      "id": "b8492034-8a91-4aba-8daa-6286db8ddb32",
+      "original": "صَعِدَ، يَصْعَدُ، اِصْعَدُ، صُعُودُ",
+      "translation": "кўтарилмоқ"
+    },
+    {
+      "id": "bb1f2c7f-c6f6-4cec-871a-4e248351fe81",
+      "original": "يَوْمٌ مُصْحٍ",
+      "translation": "очиқ кун"
+    },
+    {
+      "id": "9f0d4ee6-9d01-4066-8a9f-d8923c228945",
+      "original": "شَدِيدٌ",
+      "translation": "қаттиқ"
+    },
+    {
+      "id": "ee335b9e-49ea-438a-954a-a1bec967bc72",
+      "original": "جَمَدَ، يَجْمُدُ، أَجْمُدْ، جُمُودٌ",
+      "translation": "музламоқ"
+    },
+    {
+      "id": "4fe24cc3-b520-492a-a167-139894190b5a",
+      "original": "حَرٌّ",
+      "translation": "иссиқ"
+    },
+    {
+      "id": "b68e76a7-62a1-42eb-995c-b66691512fb0",
+      "original": "بَرْد",
+      "translation": "совуқ"
+    }
+  ]
+}

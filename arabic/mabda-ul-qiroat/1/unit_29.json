@@ -1,0 +1,67 @@
+{
+  "id": "75c0d8de-9828-4c73-a02c-a47ea2e37b50",
+  "index": 29,
+  "title": "29-dars",
+  "words": [
+    {
+      "id": "f2566fab-f59b-4eb0-81c8-3e6910ee26dc",
+      "original": "بَحْرٌ، (بِحَارٌ)",
+      "translation": "денгиз"
+    },
+    {
+      "id": "e91a2eec-6012-48c2-b667-634978378f3c",
+      "original": "نَهْرٌ، (أَنْهَارٌ)",
+      "translation": "дарё"
+    },
+    {
+      "id": "89a3a419-32ee-4513-82c2-d257b758c343",
+      "original": "جَبَلٌ، (جِبَالٌ)",
+      "translation": "тоғ"
+    },
+    {
+      "id": "705c264d-f11f-47ec-bd1b-7fcf1f21a8bb",
+      "original": "بُسْتَانٌ، (بَسَاتِينُ)",
+      "translation": "боғ"
+    },
+    {
+      "id": "4e789d56-bff9-4ead-a9da-2b3aa1663978",
+      "original": "حَقْلٌ، (حُقُولٌ)",
+      "translation": "дала"
+    },
+    {
+      "id": "d5084457-7dd2-43b5-9b43-01974694f9a9",
+      "original": "تُرَابٌ، (أَتْرِبَةٌ)",
+      "translation": "тупроқ"
+    },
+    {
+      "id": "8ac509db-4178-450c-9bf4-aea2324f427b",
+      "original": "رَمْلٌ، (رِمَالٌ)",
+      "translation": "қум"
+    },
+    {
+      "id": "a6ab670f-de04-4214-b43a-e4f55fa5a935",
+      "original": "حَجَرٌ، (أَحْجَارٌ)",
+      "translation": "тош"
+    },
+    {
+      "id": "dd686c39-a10d-4b3e-8772-8e3dc55bec81",
+      "original": "نَبَاتٌ، (نَبَاتَاتٌ)",
+      "translation": "ўсимлик"
+    },
+    {
+      "id": "ebc3ee50-332d-447a-bbfe-5f7693e3fa44",
+      "original": "زَهْرَةٌ، (أَزْهَارٌ)",
+      "translation": "гул"
+    },
+    {
+      "id": "0bf80d33-b815-4296-9fbd-92c6a2863a97",
+      "original": "وَرْدَةٌ، (وَرَدَاتٌ)",
+      "translation": "атиргул"
+    },
+    {
+      "id": "5372cf67-34a4-4c51-87d7-f6dd1ea797f6",
+      "original": "قَطَفَ، يَقْطِفُ، اِقْطِفْ، قَطْفٌ",
+      "translation": "узмоқ"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ad29f276-5479-4d0b-baef-1badb5bdca46",
+  "index": 44,
+  "title": "44-dars",
+  "words": [
+    {
+      "id": "c07e3c92-1605-478a-aa5e-5e21ab6dfba1",
+      "original": "شُجَاعٌ، (شُجْعَانٌ)",
+      "translation": "ботир, жасур"
+    },
+    {
+      "id": "26f770c6-a826-4ab2-9219-6e4fc92a49da",
+      "original": "جَبَانٌ، (جُبَنَاءُ)",
+      "translation": "қўрқоқ"
+    },
+    {
+      "id": "f63e19b5-bb4f-461a-a4b4-d1888ec201ba",
+      "original": "شَيْخٌ، (شُيُوخٌ)",
+      "translation": "қария, чол"
+    },
+    {
+      "id": "d199adf9-2d4a-4fc1-b5be-fb447bcd81e5",
+      "original": "عَجُوزٌ، (عَجَائِزُ)",
+      "translation": "кампир"
+    },
+    {
+      "id": "805b0755-0f36-47e1-9d53-4f2b69a565a1",
+      "original": "عَدُوٌّ، (أَعْدَاءٌ)",
+      "translation": "душман"
+    },
+    {
+      "id": "edf2e2e4-2978-45ef-b603-d7f51eeab37b",
+      "original": "صَدِيقٌ، (أَصْدِقَاءُ)",
+      "translation": "дўст"
+    },
+    {
+      "id": "1ee75e0c-b9d4-4118-a08f-13fa9d8e0e8f",
+      "original": "فَتًى، (فِتْيَانٌ)",
+      "translation": "йигит"
+    },
+    {
+      "id": "e9a5b0f4-40df-4fdb-8b9c-cf776db9385f",
+      "original": "فَتَاةٌ، (فَتَيَاتٌ)",
+      "translation": "қиз"
+    },
+    {
+      "id": "6ddfeb79-ad3d-41f2-8673-588c700a6bbf",
+      "original": "لَيْسَ",
+      "translation": "эмас (музаккар)"
+    },
+    {
+      "id": "bebffe0c-102c-4ec8-bcd2-bb6e42cc8744",
+      "original": "لَيْسَتْ",
+      "translation": "эмас (муаннас)"
+    },
+    {
+      "id": "dc8aafac-fa17-4370-a607-eb5fce6b308d",
+      "original": "لَسْتُ",
+      "translation": "эмасман"
+    },
+    {
+      "id": "e8c3af80-7374-445f-853e-a7022bcefa2d",
+      "original": "لَسْتَ",
+      "translation": "эмассан"
+    }
+  ]
+}

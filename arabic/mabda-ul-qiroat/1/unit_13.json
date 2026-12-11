@@ -1,0 +1,137 @@
+{
+  "id": "b24b5b77-f232-485f-9d2a-5856ce6c0b6d",
+  "index": 13,
+  "title": "13-dars",
+  "words": [
+    {
+      "id": "1d004fc4-ded6-4014-9ab1-0dbb2b3315a3",
+      "original": "جَدَّةٌ، (جَدَّاتٌ)",
+      "translation": "буви"
+    },
+    {
+      "id": "38acd604-b869-41c3-8cf3-4944a68d82a5",
+      "original": "جَدٌّ، (أَجْدَادٌ)",
+      "translation": "бува"
+    },
+    {
+      "id": "61577cb1-2b01-4414-a088-3ae566dfe778",
+      "original": "أُمٌّ، (أُمَّهَاتٌ)",
+      "translation": "она"
+    },
+    {
+      "id": "7636cf45-66da-439f-871a-1cb03f750c43",
+      "original": "أُخْتٌ، (أَخَوَاتٌ)",
+      "translation": "опа-сингил"
+    },
+    {
+      "id": "d9344947-7c43-420b-a714-442f031580be",
+      "original": "بِنْتٌ، (بَنَاتٌ)",
+      "translation": "қиз"
+    },
+    {
+      "id": "0a2bd3ae-566d-4aa5-8ea7-251e0b0a0f87",
+      "original": "أَبٌ، (آبَاءٌ)",
+      "translation": "ота"
+    },
+    {
+      "id": "a420325f-333c-4382-87e5-172eeac8abd4",
+      "original": "أَخٌ، (إِخْوَةٌ)",
+      "translation": "ака-ука"
+    },
+    {
+      "id": "5e820417-e4ca-4ccb-a039-9e438560e99d",
+      "original": "ابْنٌ، (أَبْنَاءٌ)",
+      "translation": "ўғил"
+    },
+    {
+      "id": "1c536b20-63da-47a1-98d6-476f07efbddf",
+      "original": "طِفْلٌ، (أَطْفَالٌ)",
+      "translation": "гўдак"
+    },
+    {
+      "id": "fc6d7e7a-8334-408d-aec9-44004a5f746d",
+      "original": "وَلَدٌ، (أَوْلَادٌ)",
+      "translation": "бола"
+    },
+    {
+      "id": "f899ca21-b34d-4c05-bd14-d08675dbc23c",
+      "original": "يُطِيعُونَ",
+      "translation": "итоат қиладилар"
+    },
+    {
+      "id": "a837a794-6752-4736-aa15-99a87dc787aa",
+      "original": "أُحِبُّ",
+      "translation": "яхши кўраман"
+    },
+    {
+      "id": "76b1c65d-89da-438d-a19f-1603633ddb87",
+      "original": "مَدِينَةٌ، (مُدُنٌ)",
+      "translation": "шаҳар"
+    },
+    {
+      "id": "04d64a11-8768-4a53-a255-ff4a0dc2accd",
+      "original": "بَلْدَةٌ",
+      "translation": "шаҳар, ўлка"
+    },
+    {
+      "id": "e3858169-10c9-4d4a-9848-90a94898a765",
+      "original": "مَدْرَسَةٌ، (مَدَارِسُ)",
+      "translation": "мактаб, мадраса"
+    },
+    {
+      "id": "6f5a7a47-4520-4bef-a8a8-fc33342b426c",
+      "original": "وَرَقٌ، (أَوْرَاقٌ)",
+      "translation": "варақ, қоғоз"
+    },
+    {
+      "id": "c45e2df2-9c6a-4a22-8cd9-bba94923124f",
+      "original": "شُبَّاكٌ، (شَبَابِيكُ)",
+      "translation": "дераза"
+    },
+    {
+      "id": "7250a5d7-410d-4239-a75d-9f8ed35f187d",
+      "original": "فَصْلٌ، (فُصُولٌ)",
+      "translation": "синф"
+    },
+    {
+      "id": "d2c36494-bea8-481c-b428-b406ae2698dc",
+      "original": "أَيَّتُهَا",
+      "translation": "эй (муаннас)"
+    },
+    {
+      "id": "e7217c0d-1de3-4145-bbef-63e180b8f47f",
+      "original": "أَيُّهَا",
+      "translation": "эй (музаккар)"
+    },
+    {
+      "id": "568b7e11-f92c-445d-bf69-d8fac8278f0e",
+      "original": "هُنَّ",
+      "translation": "улар (муаннас)"
+    },
+    {
+      "id": "3e01b8aa-7278-4198-9d4f-2ca821d67ef4",
+      "original": "هُمْ",
+      "translation": "улар (музаккар)"
+    },
+    {
+      "id": "b5776705-08a2-4d2e-9544-53dc8f5967db",
+      "original": "ـكُمْ",
+      "translation": "сизларнинг"
+    },
+    {
+      "id": "0d6e4ae3-f515-4661-a6cb-ca618c99ece7",
+      "original": "ـنَا",
+      "translation": "бизнинг"
+    },
+    {
+      "id": "b6b50e05-8b89-4d3c-8704-c043bebe17de",
+      "original": "أُولَئِكَ",
+      "translation": "анавилар"
+    },
+    {
+      "id": "cf9a04ce-e5b7-4e6d-b8cf-45af7583b3b5",
+      "original": "هَؤُلَاءِ",
+      "translation": "булар"
+    }
+  ]
+}

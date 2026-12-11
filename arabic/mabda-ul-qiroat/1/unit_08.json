@@ -1,0 +1,62 @@
+{
+  "id": "330bb91f-162e-4282-b612-4e6433740ffb",
+  "index": 8,
+  "title": "8-dars",
+  "words": [
+    {
+      "id": "6dbe583f-8c59-44ea-8ead-5d9254601826",
+      "original": "بِنْتٌ، (بَنَاتٌ)",
+      "translation": "қиз"
+    },
+    {
+      "id": "d6773d76-10c4-4244-adad-ea207a5710a7",
+      "original": "اِبْنٌ، (أَبْنَاءٌ)",
+      "translation": "ўғил"
+    },
+    {
+      "id": "e9c844d0-7cb1-43b7-9bd7-ec2939be9eb0",
+      "original": "أُمٌّ، (أُمَّهَاتٌ)",
+      "translation": "она"
+    },
+    {
+      "id": "e7e59ad9-38c2-49c9-a904-91f074110929",
+      "original": "أُخْتٌ، (أَخَوَاتٌ)",
+      "translation": "опа-сингил"
+    },
+    {
+      "id": "48184bb7-fc02-46a6-8c7a-78e00dc222db",
+      "original": "أَبٌ، (آبَاءٌ)",
+      "translation": "ота"
+    },
+    {
+      "id": "0db61064-7b30-49fa-8b90-2937d4a7ec3a",
+      "original": "أَخٌ، (إِخْوَةٌ)",
+      "translation": "ака-ука"
+    },
+    {
+      "id": "977e0342-b5b8-48e2-b2c9-eb05379ba0b6",
+      "original": "قَلَمُ مَحْمُودٍ",
+      "translation": "Маҳмуднинг қалами"
+    },
+    {
+      "id": "b22e479e-9faa-405c-82d4-70f2de5dcc00",
+      "original": "ي",
+      "translation": "менинг"
+    },
+    {
+      "id": "f2e93c3b-2d18-4340-aae4-c9067b99166b",
+      "original": "كَ",
+      "translation": "сенинг"
+    },
+    {
+      "id": "f0b79bab-8f3b-4ac7-8c88-ba229dd698fe",
+      "original": "أَطَاعَ، يُطِيعُ، أَطِعْ، إِطَاعَةٌ",
+      "translation": "итоат қилмоқ"
+    },
+    {
+      "id": "4ae0510f-d863-49ac-b18c-867f109c8f90",
+      "original": "أَحَبَّ، يُحِبُّ، أَحْبِبْ، إِحْبَابٌ",
+      "translation": "яхши кўрмоқ"
+    }
+  ]
+}
