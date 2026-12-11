@@ -1,0 +1,109 @@
+{
+  "category": "school_education",
+  "title": "Maktab va ta'lim",
+  "title_uz": "Maktab va ta'lim",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "школа",
+      "translation": "maktab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "университет",
+      "translation": "universitet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "колледж",
+      "translation": "kollej",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "класс",
+      "translation": "sinf xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "учитель",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "студент; ученик",
+      "translation": "o‘quvchi; talaba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ученик",
+      "translation": "o‘quvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "урок",
+      "translation": "dars",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "предмет",
+      "translation": "fan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "учебник",
+      "translation": "darslik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "тетрадь",
+      "translation": "daftar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "словарь",
+      "translation": "lug‘at",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ручка",
+      "translation": "ruchka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "карандаш",
+      "translation": "qalam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ластик",
+      "translation": "o‘chirg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "линейка",
+      "translation": "chizg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "экзамен",
+      "translation": "imtihon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "домашнее задание",
+      "translation": "uy vazifasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "библиотека",
+      "translation": "kutubxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "знание",
+      "translation": "bilim",
+      "part_of_speech": "noun"
+    }
+  ]
+}

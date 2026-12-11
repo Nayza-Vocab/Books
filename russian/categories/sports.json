@@ -1,0 +1,109 @@
+{
+  "category": "sports",
+  "title": "Sport turlari",
+  "title_uz": "Sport turlari",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "футбол",
+      "translation": "futbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "баскетбол",
+      "translation": "basketbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "волейбол",
+      "translation": "voleybol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "теннис",
+      "translation": "tennis",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "настольный теннис",
+      "translation": "stol tennisi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "бадминтон",
+      "translation": "badminton",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "плавание",
+      "translation": "suzish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "бег",
+      "translation": "yugurish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "велоспорт",
+      "translation": "velosiped haydash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "бокс",
+      "translation": "boks",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "борьба",
+      "translation": "kurash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дзюдо",
+      "translation": "dzyudo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "карате",
+      "translation": "karate",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "гимнастика",
+      "translation": "gimnastika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лыжный спорт",
+      "translation": "chang‘ida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "фигурное катание",
+      "translation": "konkida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "шахматы",
+      "translation": "shaxmat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лёгкая атлетика",
+      "translation": "yengil atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "тяжёлая атлетика",
+      "translation": "og‘ir atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "крикет",
+      "translation": "kriket",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "health_diseases",
+  "title": "Sog‘liq va kasalliklar",
+  "title_uz": "Sog‘liq va kasalliklar",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "صِحَّة",
+      "translation": "sog‘liq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَرَض",
+      "translation": "kasallik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عِلَّة؛ مَرَض",
+      "translation": "betoblik; kasallik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حُمَّى",
+      "translation": "isitma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زُكَام",
+      "translation": "shamollash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "إِنْفِلُوَنْزَا",
+      "translation": "gripp",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سُعَال",
+      "translation": "yo‘tal",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "صُدَاع",
+      "translation": "bosh og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَلَم الأَسْنَان",
+      "translation": "tish og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "الْتِهَاب الحَلْق",
+      "translation": "tomoq og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَسَاسِيَّة",
+      "translation": "allergiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَدْوَى",
+      "translation": "infeksiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَلَم",
+      "translation": "og‘riq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جُرْح",
+      "translation": "yara",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَرْق",
+      "translation": "kuyish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كَسْر",
+      "translation": "suyak sinishi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "السُّكَّرِيّ",
+      "translation": "qandli diabet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رَبْو",
+      "translation": "astma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَوَاء",
+      "translation": "dori",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَبِيب",
+      "translation": "shifokor",
+      "part_of_speech": "noun"
+    }
+  ]
+}

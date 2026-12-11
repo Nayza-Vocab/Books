@@ -1,0 +1,109 @@
+{
+  "category": "colors_shapes",
+  "title": "Colors & Shapes",
+  "title_uz": "Ranglar va shakllar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "빨간색",
+      "translation": "qizil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "파란색",
+      "translation": "ko‘k",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "초록색",
+      "translation": "yashil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "노란색",
+      "translation": "sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "검은색",
+      "translation": "qora",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "하얀색",
+      "translation": "oq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "주황색",
+      "translation": "to‘q sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "보라색",
+      "translation": "binafsha rang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "분홍색",
+      "translation": "pushti",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "갈색",
+      "translation": "jigarrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "회색",
+      "translation": "kulrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "금색",
+      "translation": "oltin rang",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "원",
+      "translation": "doira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "정사각형",
+      "translation": "kvadrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "삼각형",
+      "translation": "uchburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "직사각형",
+      "translation": "to‘g‘ri to‘rtburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "타원",
+      "translation": "oval",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "선",
+      "translation": "chiziq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "정육면체",
+      "translation": "kub",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "구",
+      "translation": "shar",
+      "part_of_speech": "noun"
+    }
+  ]
+}

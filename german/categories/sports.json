@@ -1,0 +1,109 @@
+{
+  "category": "sports",
+  "title": "Sport turlari",
+  "title_uz": "Sport turlari",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Fußball",
+      "translation": "futbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Basketball",
+      "translation": "basketbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Volleyball",
+      "translation": "voleybol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tennis",
+      "translation": "tennis",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tischtennis",
+      "translation": "stol tennisi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Badminton",
+      "translation": "badminton",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schwimmen",
+      "translation": "suzish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Laufen",
+      "translation": "yugurish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Radfahren",
+      "translation": "velosiped haydash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Boxen",
+      "translation": "boks",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ringen",
+      "translation": "kurash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Judo",
+      "translation": "dzyudo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Karate",
+      "translation": "karate",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Turnen",
+      "translation": "gimnastika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Skifahren",
+      "translation": "chang‘ida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Eislaufen",
+      "translation": "konkida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schach",
+      "translation": "shaxmat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Leichtathletik",
+      "translation": "yengil atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Gewichtheben",
+      "translation": "og‘ir atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Cricket",
+      "translation": "kriket",
+      "part_of_speech": "noun"
+    }
+  ]
+}

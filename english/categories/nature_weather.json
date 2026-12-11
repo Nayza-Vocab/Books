@@ -1,0 +1,109 @@
+{
+  "category": "nature_weather",
+  "title": "Tabiat va ob-havo",
+  "title_uz": "Tabiat va ob-havo",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "sun",
+      "translation": "quyosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "moon",
+      "translation": "oy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "star",
+      "translation": "yulduz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sky",
+      "translation": "osmon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cloud",
+      "translation": "bulut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rain",
+      "translation": "yomg‘ir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "snow",
+      "translation": "qor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "wind",
+      "translation": "shamol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "storm",
+      "translation": "bo‘ron",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "thunder",
+      "translation": "momaqaldiroq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "lightning",
+      "translation": "chaqmoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fog",
+      "translation": "tuman",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rainbow",
+      "translation": "kamalak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "river",
+      "translation": "daryo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "lake",
+      "translation": "ko‘l",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sea",
+      "translation": "dengiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ocean",
+      "translation": "okean",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "mountain",
+      "translation": "tog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "forest",
+      "translation": "o‘rmon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "desert",
+      "translation": "cho‘l",
+      "part_of_speech": "noun"
+    }
+  ]
+}

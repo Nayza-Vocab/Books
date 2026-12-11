@@ -1,0 +1,109 @@
+{
+  "category": "emotions",
+  "title": "His-tuyg‘ular",
+  "title_uz": "His-tuyg‘ular",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "행복",
+      "translation": "baxt; xursandlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "슬픔",
+      "translation": "xafalik; qayg‘u",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "화",
+      "translation": "g‘azab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "두려움",
+      "translation": "qo‘rquv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "놀람",
+      "translation": "hayrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "사랑",
+      "translation": "sevgi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "미움",
+      "translation": "nafrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "기쁨",
+      "translation": "quvonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "희망",
+      "translation": "umid",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "질투",
+      "translation": "rashk; hasad",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "자부심",
+      "translation": "faxr; g‘urur",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "부끄러움",
+      "translation": "uyat; sharmandalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "걱정",
+      "translation": "tashvish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "스트레스",
+      "translation": "stress; zo‘riqish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "흥분",
+      "translation": "hayajon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "외로움",
+      "translation": "yolg‘izlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "자신감",
+      "translation": "o‘ziga ishonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "실망",
+      "translation": "hafsalasi pir bo‘lish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "평온",
+      "translation": "xotirjamlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "부러움",
+      "translation": "hasad",
+      "part_of_speech": "noun"
+    }
+  ]
+}

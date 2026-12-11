@@ -1,0 +1,109 @@
+{
+  "category": "wild_animals",
+  "title": "Yovvoyi hayvonlar",
+  "title_uz": "Yovvoyi hayvonlar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "사자",
+      "translation": "sher",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "호랑이",
+      "translation": "yo‘lbars",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "코끼리",
+      "translation": "fil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "기린",
+      "translation": "jirafa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "얼룩말",
+      "translation": "zebra",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "곰",
+      "translation": "ayiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "늑대",
+      "translation": "bo‘ri",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "여우",
+      "translation": "tulki",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "사슴",
+      "translation": "bug‘u",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "원숭이",
+      "translation": "maymun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "고릴라",
+      "translation": "gorilla",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "코뿔소",
+      "translation": "karkidon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "하마",
+      "translation": "begemot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "악어",
+      "translation": "timsoh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "뱀",
+      "translation": "ilon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "표범",
+      "translation": "qoplon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "치타",
+      "translation": "gepard",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "캥거루",
+      "translation": "kenguru",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "낙타",
+      "translation": "tuya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "판다",
+      "translation": "panda",
+      "part_of_speech": "noun"
+    }
+  ]
+}

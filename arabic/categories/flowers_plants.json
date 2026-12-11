@@ -1,0 +1,109 @@
+{
+  "category": "flowers_plants",
+  "title": "Gullar va o‘simliklar",
+  "title_uz": "Gullar va o‘simliklar",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "وَرْدَة",
+      "translation": "atirgul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تُولِيب",
+      "translation": "lola",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَبَّاد الشَّمْس",
+      "translation": "kungaboqar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أُقْحُوَان",
+      "translation": "moychechak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زَنْبَق",
+      "translation": "nilufar; liliya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أُورْكِيد",
+      "translation": "orxideya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "يَاسَمِين",
+      "translation": "yasmin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خُزَامَى",
+      "translation": "lavanda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَنَفْسَج",
+      "translation": "binafsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَرَنْفُل",
+      "translation": "chinnigul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَجَرَة",
+      "translation": "daraxt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زَهْرَة",
+      "translation": "gul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "وَرَقَة",
+      "translation": "barg",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَذْر",
+      "translation": "ildiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَاق",
+      "translation": "poya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غُصْن",
+      "translation": "shox",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَذْرَة",
+      "translation": "urug‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عُشْب",
+      "translation": "o‘t",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شُجَيْرَة",
+      "translation": "buta",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "صَبَّار",
+      "translation": "kaktus",
+      "part_of_speech": "noun"
+    }
+  ]
+}

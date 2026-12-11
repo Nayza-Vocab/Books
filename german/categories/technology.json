@@ -1,0 +1,109 @@
+{
+  "category": "technology",
+  "title": "Texnologiya",
+  "title_uz": "Texnologiya",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Computer",
+      "translation": "kompyuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Laptop",
+      "translation": "noutbuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Smartphone",
+      "translation": "smartfon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tablet",
+      "translation": "planshet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tastatur",
+      "translation": "klaviatura",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Computermaus",
+      "translation": "sichqoncha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bildschirm",
+      "translation": "ekran",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Monitor",
+      "translation": "monitor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Drucker",
+      "translation": "printer",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Lautsprecher",
+      "translation": "karnay; kolonka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kopfhörer",
+      "translation": "quloqchin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ladegerät",
+      "translation": "quvvatlagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Batterie",
+      "translation": "batareya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kamera",
+      "translation": "kamera",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Mikrofon",
+      "translation": "mikrofon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Software",
+      "translation": "dasturiy ta'minot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hardware",
+      "translation": "apparat ta'minoti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Webseite",
+      "translation": "veb-sayt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Passwort",
+      "translation": "parol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Internet",
+      "translation": "internet",
+      "part_of_speech": "noun"
+    }
+  ]
+}

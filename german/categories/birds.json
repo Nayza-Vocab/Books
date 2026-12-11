@@ -1,0 +1,109 @@
+{
+  "category": "birds",
+  "title": "Qushlar",
+  "title_uz": "Qushlar",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Adler",
+      "translation": "burgut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Eule",
+      "translation": "boyo‘g‘li",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Spatz",
+      "translation": "chumchuq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Taube",
+      "translation": "kabutar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Krähe",
+      "translation": "qarg‘a",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Rabe",
+      "translation": "quzg‘un",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Papagei",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Pfau",
+      "translation": "tovus",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Flamingo",
+      "translation": "flamingo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schwan",
+      "translation": "oqqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ente",
+      "translation": "o‘rdak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Gans",
+      "translation": "g‘oz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Henne",
+      "translation": "tovuq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hahn",
+      "translation": "xo‘roz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Küken",
+      "translation": "jo‘ja",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Specht",
+      "translation": "qizilishton",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Storch",
+      "translation": "laylak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Möwe",
+      "translation": "chayka; dengiz chag‘alayi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Falke",
+      "translation": "lochin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Pinguin",
+      "translation": "pingvin",
+      "part_of_speech": "noun"
+    }
+  ]
+}

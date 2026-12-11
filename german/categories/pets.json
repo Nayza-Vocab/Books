@@ -1,0 +1,109 @@
+{
+  "category": "pets",
+  "title": "Uy hayvonlari",
+  "title_uz": "Uy hayvonlari",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Hund",
+      "translation": "it",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Katze",
+      "translation": "mushuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Welpe",
+      "translation": "kuchukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kätzchen",
+      "translation": "mushukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kaninchen",
+      "translation": "quyon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hamster",
+      "translation": "xomyak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Meerschweinchen",
+      "translation": "dengiz cho‘chqachasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Papagei",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Goldfisch",
+      "translation": "oltin baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schildkröte",
+      "translation": "toshbaqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Maus",
+      "translation": "sichqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ratte",
+      "translation": "kalamush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wellensittich",
+      "translation": "to‘lqinli to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kanarienvogel",
+      "translation": "kanareyka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Pony",
+      "translation": "mitti ot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Haustier",
+      "translation": "uy hayvoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Halsband",
+      "translation": "bo‘yinbog‘ (hayvon uchun)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Leine",
+      "translation": "it yetaklagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Käfig",
+      "translation": "qafas",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "füttern",
+      "translation": "ovqatlantirmoq",
+      "part_of_speech": "verb"
+    }
+  ]
+}

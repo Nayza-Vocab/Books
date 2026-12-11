@@ -1,0 +1,109 @@
+{
+  "category": "colors_shapes",
+  "title": "Colors & Shapes",
+  "title_uz": "Ranglar va shakllar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "red",
+      "translation": "qizil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "blue",
+      "translation": "ko‘k",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "green",
+      "translation": "yashil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "yellow",
+      "translation": "sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "black",
+      "translation": "qora",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "white",
+      "translation": "oq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "orange",
+      "translation": "to‘q sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "purple",
+      "translation": "binafsha rang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "pink",
+      "translation": "pushti",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "brown",
+      "translation": "jigarrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "grey",
+      "translation": "kulrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "gold",
+      "translation": "oltin rang",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "circle",
+      "translation": "doira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "square",
+      "translation": "kvadrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "triangle",
+      "translation": "uchburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rectangle",
+      "translation": "to‘g‘ri to‘rtburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "oval",
+      "translation": "oval",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "line",
+      "translation": "chiziq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cube",
+      "translation": "kub",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sphere",
+      "translation": "shar",
+      "part_of_speech": "noun"
+    }
+  ]
+}

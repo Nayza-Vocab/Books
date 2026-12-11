@@ -1,0 +1,109 @@
+{
+  "category": "emotions",
+  "title": "His-tuyg‘ular",
+  "title_uz": "His-tuyg‘ular",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "happiness",
+      "translation": "baxt; xursandlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sadness",
+      "translation": "xafalik; qayg‘u",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "anger",
+      "translation": "g‘azab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fear",
+      "translation": "qo‘rquv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "surprise",
+      "translation": "hayrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "love",
+      "translation": "sevgi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hate",
+      "translation": "nafrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "joy",
+      "translation": "quvonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hope",
+      "translation": "umid",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "jealousy",
+      "translation": "rashk; hasad",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pride",
+      "translation": "faxr; g‘urur",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "shame",
+      "translation": "uyat; sharmandalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "worry",
+      "translation": "tashvish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "stress",
+      "translation": "stress; zo‘riqish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "excitement",
+      "translation": "hayajon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "loneliness",
+      "translation": "yolg‘izlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "confidence",
+      "translation": "o‘ziga ishonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "disappointment",
+      "translation": "hafsalasi pir bo‘lish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "calm",
+      "translation": "xotirjamlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "envy",
+      "translation": "hasad",
+      "part_of_speech": "noun"
+    }
+  ]
+}

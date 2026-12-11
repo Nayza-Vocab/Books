@@ -1,0 +1,2598 @@
+{
+  "version": 1,
+  "source_note": "Manually curated starter vocabulary; translations may vary by context. Review before production use.",
+  "categories": [
+    {
+      "category": "family",
+      "title": "Oila",
+      "title_uz": "Oila",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "father",
+          "translation": "ota",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mother",
+          "translation": "ona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "parent",
+          "translation": "ota yoki ona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "son",
+          "translation": "o‘g‘il",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "daughter",
+          "translation": "qiz farzand",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "brother",
+          "translation": "aka yoki uka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sister",
+          "translation": "opa yoki singil",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sibling",
+          "translation": "aka-uka yoki opa-singil",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "husband",
+          "translation": "er",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wife",
+          "translation": "xotin; turmush o‘rtoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "grandfather",
+          "translation": "bobo",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "grandmother",
+          "translation": "buvi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "grandson",
+          "translation": "nevara o‘g‘il",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "granddaughter",
+          "translation": "nevara qiz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "relative",
+          "translation": "qarindosh",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "uncle",
+          "translation": "amaki yoki tog‘a",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "aunt",
+          "translation": "amma, xola yoki yanga",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cousin",
+          "translation": "amakivachcha, xolavachcha va boshqalar",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "nephew",
+          "translation": "jiyan (o‘g‘il)",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "niece",
+          "translation": "jiyan (qiz)",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "furniture",
+      "title": "Mebel",
+      "title_uz": "Mebel",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "table",
+          "translation": "stol",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "chair",
+          "translation": "stul",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sofa",
+          "translation": "divan",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "armchair",
+          "translation": "kreslo",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bed",
+          "translation": "karavot",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wardrobe",
+          "translation": "kiyim shkafi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cupboard",
+          "translation": "idish yoki buyum shkafi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bookshelf",
+          "translation": "kitob javoni",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "desk",
+          "translation": "yozuv stoli",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "drawer",
+          "translation": "tortma",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "shelf",
+          "translation": "tokcha",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mirror",
+          "translation": "ko‘zgu",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "coffee table",
+          "translation": "jurnal stoli",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "dining table",
+          "translation": "ovqatlanish stoli",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "stool",
+          "translation": "taburetka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mattress",
+          "translation": "to‘shak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pillow",
+          "translation": "yostiq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "blanket",
+          "translation": "adyol",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "curtain",
+          "translation": "parda",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "carpet",
+          "translation": "gilam",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "rooms_house",
+      "title": "Xonalar va uy",
+      "title_uz": "Xonalar va uy",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "house",
+          "translation": "uy",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "apartment",
+          "translation": "kvartira",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "room",
+          "translation": "xona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "living room",
+          "translation": "mehmonxona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bedroom",
+          "translation": "yotoqxona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bathroom",
+          "translation": "hammom; vanna xonasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "toilet",
+          "translation": "hojatxona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hallway",
+          "translation": "yo‘lak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "balcony",
+          "translation": "balkon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "basement",
+          "translation": "yerto‘la",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "attic",
+          "translation": "chordoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "roof",
+          "translation": "tom",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wall",
+          "translation": "devor",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "floor",
+          "translation": "pol; qavat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ceiling",
+          "translation": "shift",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "door",
+          "translation": "eshik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "window",
+          "translation": "deraza",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "stairs",
+          "translation": "zinapoya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "garden",
+          "translation": "bog‘",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "garage",
+          "translation": "garaj",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "title": "Oshxona",
+      "title_uz": "Oshxona",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "kitchen",
+          "translation": "oshxona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "stove",
+          "translation": "gaz plitasi; pech",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "oven",
+          "translation": "duхovka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "microwave",
+          "translation": "mikroto‘lqinli pech",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "refrigerator",
+          "translation": "muzlatkich",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "freezer",
+          "translation": "muzxona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sink",
+          "translation": "rakovina",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tap",
+          "translation": "jo‘mrak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "kettle",
+          "translation": "choynak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pot",
+          "translation": "qozon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pan",
+          "translation": "tova",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "plate",
+          "translation": "likopcha",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bowl",
+          "translation": "kosa",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cup",
+          "translation": "piyola; finjon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "glass",
+          "translation": "stakan",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fork",
+          "translation": "sanchqi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "knife",
+          "translation": "pichoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "spoon",
+          "translation": "qoshiq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cutting board",
+          "translation": "kesish taxtasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "dishwasher",
+          "translation": "idish yuvish mashinasi",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "food_drinks",
+      "title": "Oziq-ovqat va ichimliklar",
+      "title_uz": "Oziq-ovqat va ichimliklar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "bread",
+          "translation": "non",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rice",
+          "translation": "guruch",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "meat",
+          "translation": "go‘sht",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "chicken",
+          "translation": "tovuq go‘shti",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fish",
+          "translation": "baliq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "egg",
+          "translation": "tuxum",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cheese",
+          "translation": "pishloq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "milk",
+          "translation": "sut",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "butter",
+          "translation": "sariyog‘",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "yogurt",
+          "translation": "qatiq; yogurt",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "soup",
+          "translation": "sho‘rva",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "salad",
+          "translation": "salat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sandwich",
+          "translation": "sendvich",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sugar",
+          "translation": "shakar",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "salt",
+          "translation": "tuz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "water",
+          "translation": "suv",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tea",
+          "translation": "choy",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "coffee",
+          "translation": "qahva",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "juice",
+          "translation": "sharbat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "honey",
+          "translation": "asal",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "fruits_vegetables",
+      "title": "Meva va sabzavotlar",
+      "title_uz": "Meva va sabzavotlar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "apple",
+          "translation": "olma",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "banana",
+          "translation": "banan",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "orange",
+          "translation": "apelsin",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "grape",
+          "translation": "uzum",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pear",
+          "translation": "nok",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "peach",
+          "translation": "shaftoli",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "apricot",
+          "translation": "o‘rik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cherry",
+          "translation": "gilos",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "watermelon",
+          "translation": "tarvuz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "melon",
+          "translation": "qovun",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "strawberry",
+          "translation": "qulupnay",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "lemon",
+          "translation": "limon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "potato",
+          "translation": "kartoshka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tomato",
+          "translation": "pomidor",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "onion",
+          "translation": "piyoz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "carrot",
+          "translation": "sabzi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cucumber",
+          "translation": "bodring",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cabbage",
+          "translation": "karam",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pepper",
+          "translation": "qalampir",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "garlic",
+          "translation": "sarimsoq",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "wild_animals",
+      "title": "Yovvoyi hayvonlar",
+      "title_uz": "Yovvoyi hayvonlar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "lion",
+          "translation": "sher",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tiger",
+          "translation": "yo‘lbars",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "elephant",
+          "translation": "fil",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "giraffe",
+          "translation": "jirafa",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "zebra",
+          "translation": "zebra",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bear",
+          "translation": "ayiq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wolf",
+          "translation": "bo‘ri",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fox",
+          "translation": "tulki",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "deer",
+          "translation": "bug‘u",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "monkey",
+          "translation": "maymun",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "gorilla",
+          "translation": "gorilla",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rhinoceros",
+          "translation": "karkidon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hippopotamus",
+          "translation": "begemot",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "crocodile",
+          "translation": "timsoh",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "snake",
+          "translation": "ilon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "leopard",
+          "translation": "qoplon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cheetah",
+          "translation": "gepard",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "kangaroo",
+          "translation": "kenguru",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "camel",
+          "translation": "tuya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "panda",
+          "translation": "panda",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "pets",
+      "title": "Uy hayvonlari",
+      "title_uz": "Uy hayvonlari",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "dog",
+          "translation": "it",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cat",
+          "translation": "mushuk",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "puppy",
+          "translation": "kuchukcha",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "kitten",
+          "translation": "mushukcha",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rabbit",
+          "translation": "quyon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hamster",
+          "translation": "xomyak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "guinea pig",
+          "translation": "dengiz cho‘chqachasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "parrot",
+          "translation": "to‘tiqush",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "goldfish",
+          "translation": "oltin baliq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "turtle",
+          "translation": "toshbaqa",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mouse",
+          "translation": "sichqon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rat",
+          "translation": "kalamush",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "budgie",
+          "translation": "to‘lqinli to‘tiqush",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "canary",
+          "translation": "kanareyka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pony",
+          "translation": "mitti ot",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pet",
+          "translation": "uy hayvoni",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "collar",
+          "translation": "bo‘yinbog‘ (hayvon uchun)",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "leash",
+          "translation": "it yetaklagich",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cage",
+          "translation": "qafas",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "feed",
+          "translation": "ovqatlantirmoq",
+          "part_of_speech": "verb"
+        }
+      ]
+    },
+    {
+      "category": "birds",
+      "title": "Qushlar",
+      "title_uz": "Qushlar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "eagle",
+          "translation": "burgut",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "owl",
+          "translation": "boyo‘g‘li",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sparrow",
+          "translation": "chumchuq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pigeon",
+          "translation": "kabutar",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "crow",
+          "translation": "qarg‘a",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "raven",
+          "translation": "quzg‘un",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "parrot",
+          "translation": "to‘tiqush",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "peacock",
+          "translation": "tovus",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "flamingo",
+          "translation": "flamingo",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "swan",
+          "translation": "oqqush",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "duck",
+          "translation": "o‘rdak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "goose",
+          "translation": "g‘oz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hen",
+          "translation": "tovuq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rooster",
+          "translation": "xo‘roz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "chick",
+          "translation": "jo‘ja",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "woodpecker",
+          "translation": "qizilishton",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "stork",
+          "translation": "laylak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "seagull",
+          "translation": "chayka; dengiz chag‘alayi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "falcon",
+          "translation": "lochin",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "penguin",
+          "translation": "pingvin",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "insects",
+      "title": "Hasharotlar",
+      "title_uz": "Hasharotlar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "ant",
+          "translation": "chumoli",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bee",
+          "translation": "asalari",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wasp",
+          "translation": "ari",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "butterfly",
+          "translation": "kapalak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "moth",
+          "translation": "tun kapalagi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mosquito",
+          "translation": "chivin",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fly",
+          "translation": "pashsha",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "dragonfly",
+          "translation": "ninachi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "grasshopper",
+          "translation": "chigirtka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cricket",
+          "translation": "chirildoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "beetle",
+          "translation": "qo‘ng‘iz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ladybug",
+          "translation": "xonqizi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cockroach",
+          "translation": "suvarak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "termite",
+          "translation": "termit",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "flea",
+          "translation": "burga",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "louse",
+          "translation": "bit",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "spider",
+          "translation": "o‘rgimchak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tick",
+          "translation": "kana",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "centipede",
+          "translation": "qirqoyoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "caterpillar",
+          "translation": "kapalak qurti",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "flowers_plants",
+      "title": "Gullar va o‘simliklar",
+      "title_uz": "Gullar va o‘simliklar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "rose",
+          "translation": "atirgul",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tulip",
+          "translation": "lola",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sunflower",
+          "translation": "kungaboqar",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "daisy",
+          "translation": "moychechak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "lily",
+          "translation": "nilufar; liliya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "orchid",
+          "translation": "orxideya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "jasmine",
+          "translation": "yasmin",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "lavender",
+          "translation": "lavanda",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "violet",
+          "translation": "binafsha",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "carnation",
+          "translation": "chinnigul",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tree",
+          "translation": "daraxt",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "flower",
+          "translation": "gul",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "leaf",
+          "translation": "barg",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "root",
+          "translation": "ildiz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "stem",
+          "translation": "poya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "branch",
+          "translation": "shox",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "seed",
+          "translation": "urug‘",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "grass",
+          "translation": "o‘t",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bush",
+          "translation": "buta",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cactus",
+          "translation": "kaktus",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "clothes",
+      "title": "Kiyimlar",
+      "title_uz": "Kiyimlar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "shirt",
+          "translation": "ko‘ylak (erkaklar)",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "T-shirt",
+          "translation": "futbolka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "trousers",
+          "translation": "shim",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "jeans",
+          "translation": "jinsi shim",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "dress",
+          "translation": "ko‘ylak (ayollar)",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "skirt",
+          "translation": "yubka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "jacket",
+          "translation": "kurtka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "coat",
+          "translation": "palto",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sweater",
+          "translation": "sviter",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hoodie",
+          "translation": "kapyushonli svitshot",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "socks",
+          "translation": "paypoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "shoes",
+          "translation": "oyoq kiyim",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "boots",
+          "translation": "etik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sneakers",
+          "translation": "krossovka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hat",
+          "translation": "shlyapa; bosh kiyim",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cap",
+          "translation": "kepka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "scarf",
+          "translation": "sharf",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "gloves",
+          "translation": "qo‘lqop",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "belt",
+          "translation": "kamar",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "underwear",
+          "translation": "ichki kiyim",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "body_parts",
+      "title": "Tana a'zolari",
+      "title_uz": "Tana a'zolari",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "head",
+          "translation": "bosh",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "face",
+          "translation": "yuz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hair",
+          "translation": "soch",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "eye",
+          "translation": "ko‘z",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ear",
+          "translation": "quloq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "nose",
+          "translation": "burun",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mouth",
+          "translation": "og‘iz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tooth",
+          "translation": "tish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tongue",
+          "translation": "til",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "neck",
+          "translation": "bo‘yin",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "shoulder",
+          "translation": "yelka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "arm",
+          "translation": "qo‘l (yelka-qo‘l)",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "elbow",
+          "translation": "tirsak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hand",
+          "translation": "qo‘l panjasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "finger",
+          "translation": "barmoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "chest",
+          "translation": "ko‘krak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "back",
+          "translation": "orqa",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "stomach",
+          "translation": "qorin; oshqozon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "leg",
+          "translation": "oyoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "foot",
+          "translation": "oyoq panjasi",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "health_diseases",
+      "title": "Sog‘liq va kasalliklar",
+      "title_uz": "Sog‘liq va kasalliklar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "health",
+          "translation": "sog‘liq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "disease",
+          "translation": "kasallik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "illness",
+          "translation": "betoblik; kasallik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fever",
+          "translation": "isitma",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cold",
+          "translation": "shamollash",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "flu",
+          "translation": "gripp",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cough",
+          "translation": "yo‘tal",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "headache",
+          "translation": "bosh og‘rig‘i",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "toothache",
+          "translation": "tish og‘rig‘i",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sore throat",
+          "translation": "tomoq og‘rig‘i",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "allergy",
+          "translation": "allergiya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "infection",
+          "translation": "infeksiya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pain",
+          "translation": "og‘riq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wound",
+          "translation": "yara",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "burn",
+          "translation": "kuyish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fracture",
+          "translation": "suyak sinishi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "diabetes",
+          "translation": "qandli diabet",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "asthma",
+          "translation": "astma",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "medicine",
+          "translation": "dori",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "doctor",
+          "translation": "shifokor",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "sports",
+      "title": "Sport turlari",
+      "title_uz": "Sport turlari",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "football",
+          "translation": "futbol",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "basketball",
+          "translation": "basketbol",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "volleyball",
+          "translation": "voleybol",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tennis",
+          "translation": "tennis",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "table tennis",
+          "translation": "stol tennisi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "badminton",
+          "translation": "badminton",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "swimming",
+          "translation": "suzish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "running",
+          "translation": "yugurish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cycling",
+          "translation": "velosiped haydash",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "boxing",
+          "translation": "boks",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wrestling",
+          "translation": "kurash",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "judo",
+          "translation": "dzyudo",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "karate",
+          "translation": "karate",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "gymnastics",
+          "translation": "gimnastika",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "skiing",
+          "translation": "chang‘ida uchish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ice skating",
+          "translation": "konkida uchish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "chess",
+          "translation": "shaxmat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "athletics",
+          "translation": "yengil atletika",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "weightlifting",
+          "translation": "og‘ir atletika",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cricket",
+          "translation": "kriket",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "transport",
+      "title": "Transport",
+      "title_uz": "Transport",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "car",
+          "translation": "mashina",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bus",
+          "translation": "avtobus",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "train",
+          "translation": "poyezd",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "plane",
+          "translation": "samolyot",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bicycle",
+          "translation": "velosiped",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "motorcycle",
+          "translation": "mototsikl",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "taxi",
+          "translation": "taksi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "truck",
+          "translation": "yuk mashinasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "van",
+          "translation": "furgon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ship",
+          "translation": "kema",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "boat",
+          "translation": "qayiq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "subway",
+          "translation": "metro",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tram",
+          "translation": "tramvay",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "helicopter",
+          "translation": "vertolyot",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ambulance",
+          "translation": "tez yordam mashinasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fire engine",
+          "translation": "o‘t o‘chirish mashinasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "scooter",
+          "translation": "skuter",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "traffic light",
+          "translation": "svetofor",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "road",
+          "translation": "yo‘l",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "bridge",
+          "translation": "ko‘prik",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "professions",
+      "title": "Kasblar",
+      "title_uz": "Kasblar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "teacher",
+          "translation": "o‘qituvchi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "doctor",
+          "translation": "shifokor",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "nurse",
+          "translation": "hamshira",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "engineer",
+          "translation": "muhandis",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "programmer",
+          "translation": "dasturchi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "driver",
+          "translation": "haydovchi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "police officer",
+          "translation": "politsiyachi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "firefighter",
+          "translation": "o‘t o‘chiruvchi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "farmer",
+          "translation": "fermer; dehqon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cook",
+          "translation": "oshpaz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "chef",
+          "translation": "bosh oshpaz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "waiter",
+          "translation": "ofitsiant",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "lawyer",
+          "translation": "advokat; yurist",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "judge",
+          "translation": "sudya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "accountant",
+          "translation": "hisobchi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "electrician",
+          "translation": "elektrik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "plumber",
+          "translation": "santexnik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mechanic",
+          "translation": "mexanik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "artist",
+          "translation": "rassom; san’atkor",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "journalist",
+          "translation": "jurnalist",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "school_education",
+      "title": "Maktab va ta'lim",
+      "title_uz": "Maktab va ta'lim",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "school",
+          "translation": "maktab",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "university",
+          "translation": "universitet",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "college",
+          "translation": "kollej",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "classroom",
+          "translation": "sinf xonasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "teacher",
+          "translation": "o‘qituvchi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "student",
+          "translation": "o‘quvchi; talaba",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pupil",
+          "translation": "o‘quvchi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "lesson",
+          "translation": "dars",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "subject",
+          "translation": "fan",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "textbook",
+          "translation": "darslik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "notebook",
+          "translation": "daftar",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "dictionary",
+          "translation": "lug‘at",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pen",
+          "translation": "ruchka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pencil",
+          "translation": "qalam",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "eraser",
+          "translation": "o‘chirg‘ich",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ruler",
+          "translation": "chizg‘ich",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "exam",
+          "translation": "imtihon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "homework",
+          "translation": "uy vazifasi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "library",
+          "translation": "kutubxona",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "knowledge",
+          "translation": "bilim",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "technology",
+      "title": "Texnologiya",
+      "title_uz": "Texnologiya",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "computer",
+          "translation": "kompyuter",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "laptop",
+          "translation": "noutbuk",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "smartphone",
+          "translation": "smartfon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "tablet",
+          "translation": "planshet",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "keyboard",
+          "translation": "klaviatura",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mouse",
+          "translation": "sichqoncha",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "screen",
+          "translation": "ekran",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "monitor",
+          "translation": "monitor",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "printer",
+          "translation": "printer",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "speaker",
+          "translation": "karnay; kolonka",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "headphones",
+          "translation": "quloqchin",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "charger",
+          "translation": "quvvatlagich",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "battery",
+          "translation": "batareya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "camera",
+          "translation": "kamera",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "microphone",
+          "translation": "mikrofon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "software",
+          "translation": "dasturiy ta'minot",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hardware",
+          "translation": "apparat ta'minoti",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "website",
+          "translation": "veb-sayt",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "password",
+          "translation": "parol",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "internet",
+          "translation": "internet",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "nature_weather",
+      "title": "Tabiat va ob-havo",
+      "title_uz": "Tabiat va ob-havo",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "sun",
+          "translation": "quyosh",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "moon",
+          "translation": "oy",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "star",
+          "translation": "yulduz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sky",
+          "translation": "osmon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cloud",
+          "translation": "bulut",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rain",
+          "translation": "yomg‘ir",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "snow",
+          "translation": "qor",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "wind",
+          "translation": "shamol",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "storm",
+          "translation": "bo‘ron",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "thunder",
+          "translation": "momaqaldiroq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "lightning",
+          "translation": "chaqmoq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fog",
+          "translation": "tuman",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rainbow",
+          "translation": "kamalak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "river",
+          "translation": "daryo",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "lake",
+          "translation": "ko‘l",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sea",
+          "translation": "dengiz",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "ocean",
+          "translation": "okean",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "mountain",
+          "translation": "tog‘",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "forest",
+          "translation": "o‘rmon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "desert",
+          "translation": "cho‘l",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "emotions",
+      "title": "His-tuyg‘ular",
+      "title_uz": "His-tuyg‘ular",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "happiness",
+          "translation": "baxt; xursandlik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sadness",
+          "translation": "xafalik; qayg‘u",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "anger",
+          "translation": "g‘azab",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "fear",
+          "translation": "qo‘rquv",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "surprise",
+          "translation": "hayrat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "love",
+          "translation": "sevgi",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hate",
+          "translation": "nafrat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "joy",
+          "translation": "quvonch",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hope",
+          "translation": "umid",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "jealousy",
+          "translation": "rashk; hasad",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "pride",
+          "translation": "faxr; g‘urur",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "shame",
+          "translation": "uyat; sharmandalik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "worry",
+          "translation": "tashvish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "stress",
+          "translation": "stress; zo‘riqish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "excitement",
+          "translation": "hayajon",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "loneliness",
+          "translation": "yolg‘izlik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "confidence",
+          "translation": "o‘ziga ishonch",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "disappointment",
+          "translation": "hafsalasi pir bo‘lish",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "calm",
+          "translation": "xotirjamlik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "envy",
+          "translation": "hasad",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "colors_shapes",
+      "title": "Colors & Shapes",
+      "title_uz": "Ranglar va shakllar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "red",
+          "translation": "qizil",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "blue",
+          "translation": "ko‘k",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "green",
+          "translation": "yashil",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "yellow",
+          "translation": "sariq",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "black",
+          "translation": "qora",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "white",
+          "translation": "oq",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "orange",
+          "translation": "to‘q sariq",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "purple",
+          "translation": "binafsha rang",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "pink",
+          "translation": "pushti",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "brown",
+          "translation": "jigarrang",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "grey",
+          "translation": "kulrang",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "gold",
+          "translation": "oltin rang",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "circle",
+          "translation": "doira",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "square",
+          "translation": "kvadrat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "triangle",
+          "translation": "uchburchak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "rectangle",
+          "translation": "to‘g‘ri to‘rtburchak",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "oval",
+          "translation": "oval",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "line",
+          "translation": "chiziq",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "cube",
+          "translation": "kub",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "sphere",
+          "translation": "shar",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "countries_nationalities",
+      "title": "Davlatlar va millatlar",
+      "title_uz": "Davlatlar va millatlar",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "Uzbekistan",
+          "translation": "O‘zbekiston",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Uzbek",
+          "translation": "o‘zbek; o‘zbekistonlik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "United Kingdom",
+          "translation": "Birlashgan Qirollik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "British",
+          "translation": "britaniyalik",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "United States",
+          "translation": "Amerika Qo‘shma Shtatlari",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "American",
+          "translation": "amerikalik",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "Russia",
+          "translation": "Rossiya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Russian",
+          "translation": "rus; rossiyalik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Turkey",
+          "translation": "Turkiya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Turkish",
+          "translation": "turk; turkiyalik",
+          "part_of_speech": "adjective"
+        },
+        {
+          "original": "Germany",
+          "translation": "Germaniya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "German",
+          "translation": "nemis; germaniyalik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "France",
+          "translation": "Fransiya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "French",
+          "translation": "fransuz; fransiyalik",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "China",
+          "translation": "Xitoy",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Chinese",
+          "translation": "xitoylik; xitoy tili",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Japan",
+          "translation": "Yaponiya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Japanese",
+          "translation": "yapon; yapon tili",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "South Korea",
+          "translation": "Janubiy Koreya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Korean",
+          "translation": "koreys; koreys tili",
+          "part_of_speech": "noun"
+        }
+      ]
+    },
+    {
+      "category": "time_calendar",
+      "title": "Vaqt va taqvim",
+      "title_uz": "Vaqt va taqvim",
+      "language": "en-uz",
+      "words": [
+        {
+          "original": "time",
+          "translation": "vaqt",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "second",
+          "translation": "soniya",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "minute",
+          "translation": "daqiqa",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "hour",
+          "translation": "soat",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "day",
+          "translation": "kun",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "week",
+          "translation": "hafta",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "month",
+          "translation": "oy",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "year",
+          "translation": "yil",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "today",
+          "translation": "bugun",
+          "part_of_speech": "adverb"
+        },
+        {
+          "original": "yesterday",
+          "translation": "kecha",
+          "part_of_speech": "adverb"
+        },
+        {
+          "original": "tomorrow",
+          "translation": "ertaga",
+          "part_of_speech": "adverb"
+        },
+        {
+          "original": "morning",
+          "translation": "ertalab",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "afternoon",
+          "translation": "tushdan keyin",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "evening",
+          "translation": "kechqurun",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "night",
+          "translation": "tun",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Monday",
+          "translation": "dushanba",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Tuesday",
+          "translation": "seshanba",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "Wednesday",
+          "translation": "chorshanba",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "January",
+          "translation": "yanvar",
+          "part_of_speech": "noun"
+        },
+        {
+          "original": "December",
+          "translation": "dekabr",
+          "part_of_speech": "noun"
+        }
+      ]
+    }
+  ]
+}

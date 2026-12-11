@@ -1,0 +1,109 @@
+{
+  "category": "pets",
+  "title": "Uy hayvonlari",
+  "title_uz": "Uy hayvonlari",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "собака",
+      "translation": "it",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кошка",
+      "translation": "mushuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "щенок",
+      "translation": "kuchukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "котёнок",
+      "translation": "mushukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кролик",
+      "translation": "quyon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "хомяк",
+      "translation": "xomyak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "морская свинка",
+      "translation": "dengiz cho‘chqachasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "попугай",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "золотая рыбка",
+      "translation": "oltin baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "черепаха",
+      "translation": "toshbaqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "мышь",
+      "translation": "sichqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "крыса",
+      "translation": "kalamush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "волнистый попугайчик",
+      "translation": "to‘lqinli to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "канарейка",
+      "translation": "kanareyka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "пони",
+      "translation": "mitti ot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "питомец",
+      "translation": "uy hayvoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ошейник",
+      "translation": "bo‘yinbog‘ (hayvon uchun)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "поводок",
+      "translation": "it yetaklagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "клетка",
+      "translation": "qafas",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кормить",
+      "translation": "ovqatlantirmoq",
+      "part_of_speech": "verb"
+    }
+  ]
+}

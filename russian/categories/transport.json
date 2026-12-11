@@ -1,0 +1,109 @@
+{
+  "category": "transport",
+  "title": "Transport",
+  "title_uz": "Transport",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "машина",
+      "translation": "mashina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "автобус",
+      "translation": "avtobus",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "поезд",
+      "translation": "poyezd",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "самолёт",
+      "translation": "samolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "велосипед",
+      "translation": "velosiped",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "мотоцикл",
+      "translation": "mototsikl",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "такси",
+      "translation": "taksi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "грузовик",
+      "translation": "yuk mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "фургон",
+      "translation": "furgon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "корабль",
+      "translation": "kema",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лодка",
+      "translation": "qayiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "метро",
+      "translation": "metro",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "трамвай",
+      "translation": "tramvay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "вертолёт",
+      "translation": "vertolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "скорая помощь",
+      "translation": "tez yordam mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "пожарная машина",
+      "translation": "o‘t o‘chirish mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "самокат",
+      "translation": "skuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "светофор",
+      "translation": "svetofor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дорога",
+      "translation": "yo‘l",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "мост",
+      "translation": "ko‘prik",
+      "part_of_speech": "noun"
+    }
+  ]
+}

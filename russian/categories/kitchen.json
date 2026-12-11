@@ -1,0 +1,109 @@
+{
+  "category": "kitchen",
+  "title": "Oshxona",
+  "title_uz": "Oshxona",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "кухня",
+      "translation": "oshxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "плита",
+      "translation": "gaz plitasi; pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "духовка",
+      "translation": "duхovka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "микроволновка",
+      "translation": "mikroto‘lqinli pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "холодильник",
+      "translation": "muzlatkich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "морозильник",
+      "translation": "muzxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "раковина",
+      "translation": "rakovina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кран",
+      "translation": "jo‘mrak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "чайник",
+      "translation": "choynak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кастрюля",
+      "translation": "qozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сковорода",
+      "translation": "tova",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "тарелка",
+      "translation": "likopcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "пиала; миска",
+      "translation": "kosa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "чашка",
+      "translation": "piyola; finjon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стакан",
+      "translation": "stakan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "вилка",
+      "translation": "sanchqi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "нож",
+      "translation": "pichoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ложка",
+      "translation": "qoshiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "разделочная доска",
+      "translation": "kesish taxtasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "посудомоечная машина",
+      "translation": "idish yuvish mashinasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "fruits_vegetables",
+  "title": "Meva va sabzavotlar",
+  "title_uz": "Meva va sabzavotlar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "apple",
+      "translation": "olma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "banana",
+      "translation": "banan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "orange",
+      "translation": "apelsin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "grape",
+      "translation": "uzum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pear",
+      "translation": "nok",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "peach",
+      "translation": "shaftoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "apricot",
+      "translation": "o‘rik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cherry",
+      "translation": "gilos",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "watermelon",
+      "translation": "tarvuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "melon",
+      "translation": "qovun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "strawberry",
+      "translation": "qulupnay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "lemon",
+      "translation": "limon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "potato",
+      "translation": "kartoshka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tomato",
+      "translation": "pomidor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "onion",
+      "translation": "piyoz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "carrot",
+      "translation": "sabzi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cucumber",
+      "translation": "bodring",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cabbage",
+      "translation": "karam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pepper",
+      "translation": "qalampir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "garlic",
+      "translation": "sarimsoq",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "body_parts",
+  "title": "Tana a'zolari",
+  "title_uz": "Tana a'zolari",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Kopf",
+      "translation": "bosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Gesicht",
+      "translation": "yuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Haar",
+      "translation": "soch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Auge",
+      "translation": "ko‘z",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ohr",
+      "translation": "quloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Nase",
+      "translation": "burun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Mund",
+      "translation": "og‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zahn",
+      "translation": "tish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zunge",
+      "translation": "til",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hals",
+      "translation": "bo‘yin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schulter",
+      "translation": "yelka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Arm",
+      "translation": "qo‘l (yelka-qo‘l)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ellenbogen",
+      "translation": "tirsak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hand",
+      "translation": "qo‘l panjasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Finger",
+      "translation": "barmoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Brust",
+      "translation": "ko‘krak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Rücken",
+      "translation": "orqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bauch; Magen",
+      "translation": "qorin; oshqozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bein",
+      "translation": "oyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Fuß",
+      "translation": "oyoq panjasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

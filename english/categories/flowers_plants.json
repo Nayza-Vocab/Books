@@ -1,0 +1,109 @@
+{
+  "category": "flowers_plants",
+  "title": "Gullar va o‘simliklar",
+  "title_uz": "Gullar va o‘simliklar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "rose",
+      "translation": "atirgul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tulip",
+      "translation": "lola",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sunflower",
+      "translation": "kungaboqar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "daisy",
+      "translation": "moychechak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "lily",
+      "translation": "nilufar; liliya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "orchid",
+      "translation": "orxideya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "jasmine",
+      "translation": "yasmin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "lavender",
+      "translation": "lavanda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "violet",
+      "translation": "binafsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "carnation",
+      "translation": "chinnigul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tree",
+      "translation": "daraxt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "flower",
+      "translation": "gul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "leaf",
+      "translation": "barg",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "root",
+      "translation": "ildiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "stem",
+      "translation": "poya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "branch",
+      "translation": "shox",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "seed",
+      "translation": "urug‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "grass",
+      "translation": "o‘t",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bush",
+      "translation": "buta",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cactus",
+      "translation": "kaktus",
+      "part_of_speech": "noun"
+    }
+  ]
+}

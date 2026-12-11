@@ -1,0 +1,109 @@
+{
+  "category": "kitchen",
+  "title": "Oshxona",
+  "title_uz": "Oshxona",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "مَطْبَخ",
+      "translation": "oshxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَوْقِد",
+      "translation": "gaz plitasi; pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فُرْن",
+      "translation": "duхovka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِيكْرُووِيف",
+      "translation": "mikroto‘lqinli pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ثَلَّاجَة",
+      "translation": "muzlatkich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُجَمِّد",
+      "translation": "muzxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَوْض",
+      "translation": "rakovina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "صُنْبُور",
+      "translation": "jo‘mrak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غَلَّايَة",
+      "translation": "choynak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قِدْر",
+      "translation": "qozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِقْلَاة",
+      "translation": "tova",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "صَحْن",
+      "translation": "likopcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زُبْدِيَّة",
+      "translation": "kosa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فِنْجَان",
+      "translation": "piyola; finjon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُوب",
+      "translation": "stakan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَوْكَة",
+      "translation": "sanchqi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سِكِّين",
+      "translation": "pichoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِلْعَقَة",
+      "translation": "qoshiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "لَوْح تَقْطِيع",
+      "translation": "kesish taxtasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غَسَّالَة صُحُون",
+      "translation": "idish yuvish mashinasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

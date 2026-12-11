@@ -1,0 +1,109 @@
+{
+  "category": "body_parts",
+  "title": "Tana a'zolari",
+  "title_uz": "Tana a'zolari",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "head",
+      "translation": "bosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "face",
+      "translation": "yuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hair",
+      "translation": "soch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "eye",
+      "translation": "ko‘z",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ear",
+      "translation": "quloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "nose",
+      "translation": "burun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "mouth",
+      "translation": "og‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tooth",
+      "translation": "tish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tongue",
+      "translation": "til",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "neck",
+      "translation": "bo‘yin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "shoulder",
+      "translation": "yelka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "arm",
+      "translation": "qo‘l (yelka-qo‘l)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "elbow",
+      "translation": "tirsak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hand",
+      "translation": "qo‘l panjasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "finger",
+      "translation": "barmoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "chest",
+      "translation": "ko‘krak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "back",
+      "translation": "orqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "stomach",
+      "translation": "qorin; oshqozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "leg",
+      "translation": "oyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "foot",
+      "translation": "oyoq panjasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "furniture",
+  "title": "Mebel",
+  "title_uz": "Mebel",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "table",
+      "translation": "stol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "chair",
+      "translation": "stul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sofa",
+      "translation": "divan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "armchair",
+      "translation": "kreslo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bed",
+      "translation": "karavot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "wardrobe",
+      "translation": "kiyim shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cupboard",
+      "translation": "idish yoki buyum shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bookshelf",
+      "translation": "kitob javoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "desk",
+      "translation": "yozuv stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "drawer",
+      "translation": "tortma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "shelf",
+      "translation": "tokcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "mirror",
+      "translation": "ko‘zgu",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "coffee table",
+      "translation": "jurnal stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "dining table",
+      "translation": "ovqatlanish stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "stool",
+      "translation": "taburetka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "mattress",
+      "translation": "to‘shak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pillow",
+      "translation": "yostiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "blanket",
+      "translation": "adyol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "curtain",
+      "translation": "parda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "carpet",
+      "translation": "gilam",
+      "part_of_speech": "noun"
+    }
+  ]
+}

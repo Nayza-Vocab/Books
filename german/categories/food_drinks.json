@@ -1,0 +1,109 @@
+{
+  "category": "food_drinks",
+  "title": "Oziq-ovqat va ichimliklar",
+  "title_uz": "Oziq-ovqat va ichimliklar",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Brot",
+      "translation": "non",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Reis",
+      "translation": "guruch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Fleisch",
+      "translation": "go‘sht",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hähnchen",
+      "translation": "tovuq go‘shti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Fisch",
+      "translation": "baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ei",
+      "translation": "tuxum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Käse",
+      "translation": "pishloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Milch",
+      "translation": "sut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Butter",
+      "translation": "sariyog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Joghurt",
+      "translation": "qatiq; yogurt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Suppe",
+      "translation": "sho‘rva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Salat",
+      "translation": "salat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Sandwich",
+      "translation": "sendvich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zucker",
+      "translation": "shakar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Salz",
+      "translation": "tuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wasser",
+      "translation": "suv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tee",
+      "translation": "choy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kaffee",
+      "translation": "qahva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Saft",
+      "translation": "sharbat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Honig",
+      "translation": "asal",
+      "part_of_speech": "noun"
+    }
+  ]
+}

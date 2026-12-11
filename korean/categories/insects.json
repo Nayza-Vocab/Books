@@ -1,0 +1,109 @@
+{
+  "category": "insects",
+  "title": "Hasharotlar",
+  "title_uz": "Hasharotlar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "개미",
+      "translation": "chumoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "벌",
+      "translation": "asalari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "말벌",
+      "translation": "ari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "나비",
+      "translation": "kapalak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "나방",
+      "translation": "tun kapalagi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "모기",
+      "translation": "chivin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "파리",
+      "translation": "pashsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "잠자리",
+      "translation": "ninachi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "메뚜기",
+      "translation": "chigirtka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "귀뚜라미",
+      "translation": "chirildoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "딱정벌레",
+      "translation": "qo‘ng‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "무당벌레",
+      "translation": "xonqizi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "바퀴벌레",
+      "translation": "suvarak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "흰개미",
+      "translation": "termit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "벼룩",
+      "translation": "burga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "이",
+      "translation": "bit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "거미",
+      "translation": "o‘rgimchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "진드기",
+      "translation": "kana",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "지네",
+      "translation": "qirqoyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "애벌레",
+      "translation": "kapalak qurti",
+      "part_of_speech": "noun"
+    }
+  ]
+}

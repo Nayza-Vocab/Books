@@ -1,0 +1,109 @@
+{
+  "category": "rooms_house",
+  "title": "Xonalar va uy",
+  "title_uz": "Xonalar va uy",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "дом",
+      "translation": "uy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "квартира",
+      "translation": "kvartira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "комната",
+      "translation": "xona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "гостиная",
+      "translation": "mehmonxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "спальня",
+      "translation": "yotoqxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ванная комната",
+      "translation": "hammom; vanna xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "туалет",
+      "translation": "hojatxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "прихожая",
+      "translation": "yo‘lak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "балкон",
+      "translation": "balkon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "подвал",
+      "translation": "yerto‘la",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "чердак",
+      "translation": "chordoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "крыша",
+      "translation": "tom",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стена",
+      "translation": "devor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "пол",
+      "translation": "pol; qavat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "потолок",
+      "translation": "shift",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дверь",
+      "translation": "eshik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "окно",
+      "translation": "deraza",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лестница",
+      "translation": "zinapoya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сад",
+      "translation": "bog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "гараж",
+      "translation": "garaj",
+      "part_of_speech": "noun"
+    }
+  ]
+}

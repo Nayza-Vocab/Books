@@ -1,0 +1,109 @@
+{
+  "category": "technology",
+  "title": "Texnologiya",
+  "title_uz": "Texnologiya",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "computer",
+      "translation": "kompyuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "laptop",
+      "translation": "noutbuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "smartphone",
+      "translation": "smartfon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tablet",
+      "translation": "planshet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "keyboard",
+      "translation": "klaviatura",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "mouse",
+      "translation": "sichqoncha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "screen",
+      "translation": "ekran",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "monitor",
+      "translation": "monitor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "printer",
+      "translation": "printer",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "speaker",
+      "translation": "karnay; kolonka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "headphones",
+      "translation": "quloqchin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "charger",
+      "translation": "quvvatlagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "battery",
+      "translation": "batareya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "camera",
+      "translation": "kamera",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "microphone",
+      "translation": "mikrofon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "software",
+      "translation": "dasturiy ta'minot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hardware",
+      "translation": "apparat ta'minoti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "website",
+      "translation": "veb-sayt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "password",
+      "translation": "parol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "internet",
+      "translation": "internet",
+      "part_of_speech": "noun"
+    }
+  ]
+}

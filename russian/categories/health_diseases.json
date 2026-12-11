@@ -1,0 +1,109 @@
+{
+  "category": "health_diseases",
+  "title": "Sog‘liq va kasalliklar",
+  "title_uz": "Sog‘liq va kasalliklar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "здоровье",
+      "translation": "sog‘liq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "болезнь",
+      "translation": "kasallik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "заболевание",
+      "translation": "betoblik; kasallik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "жар; температура",
+      "translation": "isitma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "простуда",
+      "translation": "shamollash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "грипп",
+      "translation": "gripp",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кашель",
+      "translation": "yo‘tal",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "головная боль",
+      "translation": "bosh og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "зубная боль",
+      "translation": "tish og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "боль в горле",
+      "translation": "tomoq og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "аллергия",
+      "translation": "allergiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "инфекция",
+      "translation": "infeksiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "боль",
+      "translation": "og‘riq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "рана",
+      "translation": "yara",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ожог",
+      "translation": "kuyish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "перелом",
+      "translation": "suyak sinishi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "диабет",
+      "translation": "qandli diabet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "астма",
+      "translation": "astma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лекарство",
+      "translation": "dori",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "врач",
+      "translation": "shifokor",
+      "part_of_speech": "noun"
+    }
+  ]
+}

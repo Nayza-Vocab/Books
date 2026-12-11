@@ -1,0 +1,109 @@
+{
+  "category": "rooms_house",
+  "title": "Xonalar va uy",
+  "title_uz": "Xonalar va uy",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Haus",
+      "translation": "uy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wohnung",
+      "translation": "kvartira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zimmer",
+      "translation": "xona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wohnzimmer",
+      "translation": "mehmonxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schlafzimmer",
+      "translation": "yotoqxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Badezimmer",
+      "translation": "hammom; vanna xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Toilette",
+      "translation": "hojatxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Flur",
+      "translation": "yo‘lak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Balkon",
+      "translation": "balkon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Keller",
+      "translation": "yerto‘la",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Dachboden",
+      "translation": "chordoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Dach",
+      "translation": "tom",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wand",
+      "translation": "devor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Boden",
+      "translation": "pol; qavat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zimmerdecke",
+      "translation": "shift",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tür",
+      "translation": "eshik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Fenster",
+      "translation": "deraza",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Treppe",
+      "translation": "zinapoya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Garten",
+      "translation": "bog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Garage",
+      "translation": "garaj",
+      "part_of_speech": "noun"
+    }
+  ]
+}

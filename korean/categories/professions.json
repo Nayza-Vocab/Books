@@ -1,0 +1,109 @@
+{
+  "category": "professions",
+  "title": "Kasblar",
+  "title_uz": "Kasblar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "교사",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "의사",
+      "translation": "shifokor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "간호사",
+      "translation": "hamshira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "엔지니어",
+      "translation": "muhandis",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "프로그래머",
+      "translation": "dasturchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "운전사",
+      "translation": "haydovchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "경찰관",
+      "translation": "politsiyachi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "소방관",
+      "translation": "o‘t o‘chiruvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "농부",
+      "translation": "fermer; dehqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "요리사",
+      "translation": "oshpaz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "주방장",
+      "translation": "bosh oshpaz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "웨이터",
+      "translation": "ofitsiant",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "변호사",
+      "translation": "advokat; yurist",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "판사",
+      "translation": "sudya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "회계사",
+      "translation": "hisobchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "전기기사",
+      "translation": "elektrik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "배관공",
+      "translation": "santexnik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "정비사",
+      "translation": "mexanik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "예술가; 화가",
+      "translation": "rassom; san’atkor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "기자",
+      "translation": "jurnalist",
+      "part_of_speech": "noun"
+    }
+  ]
+}

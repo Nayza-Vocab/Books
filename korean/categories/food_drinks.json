@@ -1,0 +1,109 @@
+{
+  "category": "food_drinks",
+  "title": "Oziq-ovqat va ichimliklar",
+  "title_uz": "Oziq-ovqat va ichimliklar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "빵",
+      "translation": "non",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "쌀; 밥",
+      "translation": "guruch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "고기",
+      "translation": "go‘sht",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "닭고기",
+      "translation": "tovuq go‘shti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "생선",
+      "translation": "baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "달걀",
+      "translation": "tuxum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "치즈",
+      "translation": "pishloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "우유",
+      "translation": "sut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "버터",
+      "translation": "sariyog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "요구르트",
+      "translation": "qatiq; yogurt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "수프; 국",
+      "translation": "sho‘rva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "샐러드",
+      "translation": "salat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "샌드위치",
+      "translation": "sendvich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "설탕",
+      "translation": "shakar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "소금",
+      "translation": "tuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "물",
+      "translation": "suv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "차",
+      "translation": "choy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "커피",
+      "translation": "qahva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "주스",
+      "translation": "sharbat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "꿀",
+      "translation": "asal",
+      "part_of_speech": "noun"
+    }
+  ]
+}

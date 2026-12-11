@@ -1,0 +1,109 @@
+{
+  "category": "rooms_house",
+  "title": "Xonalar va uy",
+  "title_uz": "Xonalar va uy",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "بَيْت",
+      "translation": "uy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَقَّة",
+      "translation": "kvartira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غُرْفَة",
+      "translation": "xona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غُرْفَة المَعِيشَة",
+      "translation": "mehmonxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غُرْفَة النَّوْم",
+      "translation": "yotoqxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَمَّام",
+      "translation": "hammom; vanna xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِرْحَاض",
+      "translation": "hojatxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَمَرّ",
+      "translation": "yo‘lak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شُرْفَة",
+      "translation": "balkon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَبْو",
+      "translation": "yerto‘la",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عُلِّيَّة",
+      "translation": "chordoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَقْف؛ سَطْح",
+      "translation": "tom",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جِدَار",
+      "translation": "devor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَرْضِيَّة",
+      "translation": "pol; qavat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَقْف",
+      "translation": "shift",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَاب",
+      "translation": "eshik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "نَافِذَة",
+      "translation": "deraza",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَرَج",
+      "translation": "zinapoya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَدِيقَة",
+      "translation": "bog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِرْآب",
+      "translation": "garaj",
+      "part_of_speech": "noun"
+    }
+  ]
+}

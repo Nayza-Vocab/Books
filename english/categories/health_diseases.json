@@ -1,0 +1,109 @@
+{
+  "category": "health_diseases",
+  "title": "Sog‘liq va kasalliklar",
+  "title_uz": "Sog‘liq va kasalliklar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "health",
+      "translation": "sog‘liq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "disease",
+      "translation": "kasallik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "illness",
+      "translation": "betoblik; kasallik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fever",
+      "translation": "isitma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cold",
+      "translation": "shamollash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "flu",
+      "translation": "gripp",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cough",
+      "translation": "yo‘tal",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "headache",
+      "translation": "bosh og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "toothache",
+      "translation": "tish og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sore throat",
+      "translation": "tomoq og‘rig‘i",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "allergy",
+      "translation": "allergiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "infection",
+      "translation": "infeksiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pain",
+      "translation": "og‘riq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "wound",
+      "translation": "yara",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "burn",
+      "translation": "kuyish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fracture",
+      "translation": "suyak sinishi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "diabetes",
+      "translation": "qandli diabet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "asthma",
+      "translation": "astma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "medicine",
+      "translation": "dori",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "doctor",
+      "translation": "shifokor",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "fruits_vegetables",
+  "title": "Meva va sabzavotlar",
+  "title_uz": "Meva va sabzavotlar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "яблоко",
+      "translation": "olma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "банан",
+      "translation": "banan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "апельсин",
+      "translation": "apelsin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "виноград",
+      "translation": "uzum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "груша",
+      "translation": "nok",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "персик",
+      "translation": "shaftoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "абрикос",
+      "translation": "o‘rik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "вишня",
+      "translation": "gilos",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "арбуз",
+      "translation": "tarvuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дыня",
+      "translation": "qovun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "клубника",
+      "translation": "qulupnay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лимон",
+      "translation": "limon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "картофель",
+      "translation": "kartoshka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "помидор",
+      "translation": "pomidor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лук",
+      "translation": "piyoz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "морковь",
+      "translation": "sabzi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "огурец",
+      "translation": "bodring",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "капуста",
+      "translation": "karam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "перец",
+      "translation": "qalampir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "чеснок",
+      "translation": "sarimsoq",
+      "part_of_speech": "noun"
+    }
+  ]
+}

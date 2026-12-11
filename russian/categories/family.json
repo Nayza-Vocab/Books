@@ -1,0 +1,109 @@
+{
+  "category": "family",
+  "title": "Oila",
+  "title_uz": "Oila",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "отец",
+      "translation": "ota",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "мать",
+      "translation": "ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "родитель",
+      "translation": "ota yoki ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сын",
+      "translation": "o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дочь",
+      "translation": "qiz farzand",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "брат",
+      "translation": "aka yoki uka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сестра",
+      "translation": "opa yoki singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "брат или сестра",
+      "translation": "aka-uka yoki opa-singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "муж",
+      "translation": "er",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "жена",
+      "translation": "xotin; turmush o‘rtoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дедушка",
+      "translation": "bobo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "бабушка",
+      "translation": "buvi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "внук",
+      "translation": "nevara o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "внучка",
+      "translation": "nevara qiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "родственник",
+      "translation": "qarindosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дядя",
+      "translation": "amaki yoki tog‘a",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "тётя",
+      "translation": "amma, xola yoki yanga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "двоюродный брат или сестра",
+      "translation": "amakivachcha, xolavachcha va boshqalar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "племянник",
+      "translation": "jiyan (o‘g‘il)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "племянница",
+      "translation": "jiyan (qiz)",
+      "part_of_speech": "noun"
+    }
+  ]
+}

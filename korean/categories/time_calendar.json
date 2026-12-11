@@ -1,0 +1,109 @@
+{
+  "category": "time_calendar",
+  "title": "Vaqt va taqvim",
+  "title_uz": "Vaqt va taqvim",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "시간",
+      "translation": "vaqt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "초",
+      "translation": "soniya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "분",
+      "translation": "daqiqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "시간",
+      "translation": "soat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "날; 일",
+      "translation": "kun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "주",
+      "translation": "hafta",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "달; 월",
+      "translation": "oy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "년",
+      "translation": "yil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "오늘",
+      "translation": "bugun",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "어제",
+      "translation": "kecha",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "내일",
+      "translation": "ertaga",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "아침",
+      "translation": "ertalab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "오후",
+      "translation": "tushdan keyin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "저녁",
+      "translation": "kechqurun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "밤",
+      "translation": "tun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "월요일",
+      "translation": "dushanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "화요일",
+      "translation": "seshanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "수요일",
+      "translation": "chorshanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "1월",
+      "translation": "yanvar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "12월",
+      "translation": "dekabr",
+      "part_of_speech": "noun"
+    }
+  ]
+}

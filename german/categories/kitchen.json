@@ -1,0 +1,109 @@
+{
+  "category": "kitchen",
+  "title": "Oshxona",
+  "title_uz": "Oshxona",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Küche",
+      "translation": "oshxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Herd",
+      "translation": "gaz plitasi; pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Backofen",
+      "translation": "duхovka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Mikrowelle",
+      "translation": "mikroto‘lqinli pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kühlschrank",
+      "translation": "muzlatkich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Gefrierschrank",
+      "translation": "muzxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Spüle",
+      "translation": "rakovina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wasserhahn",
+      "translation": "jo‘mrak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wasserkocher",
+      "translation": "choynak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Topf",
+      "translation": "qozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Pfanne",
+      "translation": "tova",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Teller",
+      "translation": "likopcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schüssel",
+      "translation": "kosa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tasse",
+      "translation": "piyola; finjon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Glas",
+      "translation": "stakan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Gabel",
+      "translation": "sanchqi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Messer",
+      "translation": "pichoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Löffel",
+      "translation": "qoshiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schneidebrett",
+      "translation": "kesish taxtasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Geschirrspüler",
+      "translation": "idish yuvish mashinasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "flowers_plants",
+  "title": "Gullar va o‘simliklar",
+  "title_uz": "Gullar va o‘simliklar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "роза",
+      "translation": "atirgul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "тюльпан",
+      "translation": "lola",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "подсолнух",
+      "translation": "kungaboqar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ромашка",
+      "translation": "moychechak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лилия",
+      "translation": "nilufar; liliya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "орхидея",
+      "translation": "orxideya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "жасмин",
+      "translation": "yasmin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лаванда",
+      "translation": "lavanda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "фиалка",
+      "translation": "binafsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "гвоздика",
+      "translation": "chinnigul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "дерево",
+      "translation": "daraxt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "цветок",
+      "translation": "gul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лист",
+      "translation": "barg",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "корень",
+      "translation": "ildiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стебель",
+      "translation": "poya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ветка",
+      "translation": "shox",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "семя",
+      "translation": "urug‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "трава",
+      "translation": "o‘t",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "куст",
+      "translation": "buta",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кактус",
+      "translation": "kaktus",
+      "part_of_speech": "noun"
+    }
+  ]
+}

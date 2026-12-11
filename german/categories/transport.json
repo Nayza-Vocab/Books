@@ -1,0 +1,109 @@
+{
+  "category": "transport",
+  "title": "Transport",
+  "title_uz": "Transport",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Auto",
+      "translation": "mashina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bus",
+      "translation": "avtobus",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zug",
+      "translation": "poyezd",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Flugzeug",
+      "translation": "samolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Fahrrad",
+      "translation": "velosiped",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Motorrad",
+      "translation": "mototsikl",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Taxi",
+      "translation": "taksi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Lastwagen",
+      "translation": "yuk mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Lieferwagen",
+      "translation": "furgon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schiff",
+      "translation": "kema",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Boot",
+      "translation": "qayiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "U-Bahn",
+      "translation": "metro",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Straßenbahn",
+      "translation": "tramvay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hubschrauber",
+      "translation": "vertolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Krankenwagen",
+      "translation": "tez yordam mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Feuerwehrauto",
+      "translation": "o‘t o‘chirish mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Roller",
+      "translation": "skuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ampel",
+      "translation": "svetofor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Straße",
+      "translation": "yo‘l",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Brücke",
+      "translation": "ko‘prik",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "nature_weather",
+  "title": "Tabiat va ob-havo",
+  "title_uz": "Tabiat va ob-havo",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "شَمْس",
+      "translation": "quyosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَمَر",
+      "translation": "oy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "نَجْم",
+      "translation": "yulduz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَمَاء",
+      "translation": "osmon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَحَابَة",
+      "translation": "bulut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَطَر",
+      "translation": "yomg‘ir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ثَلْج",
+      "translation": "qor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رِيح",
+      "translation": "shamol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَاصِفَة",
+      "translation": "bo‘ron",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رَعْد",
+      "translation": "momaqaldiroq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَرْق",
+      "translation": "chaqmoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ضَبَاب",
+      "translation": "tuman",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَوْس قُزَح",
+      "translation": "kamalak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "نَهْر",
+      "translation": "daryo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بُحَيْرَة",
+      "translation": "ko‘l",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَحْر",
+      "translation": "dengiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُحِيط",
+      "translation": "okean",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَبَل",
+      "translation": "tog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غَابَة",
+      "translation": "o‘rmon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "صَحْرَاء",
+      "translation": "cho‘l",
+      "part_of_speech": "noun"
+    }
+  ]
+}

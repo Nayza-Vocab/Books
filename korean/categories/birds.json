@@ -1,0 +1,109 @@
+{
+  "category": "birds",
+  "title": "Qushlar",
+  "title_uz": "Qushlar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "독수리",
+      "translation": "burgut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "부엉이",
+      "translation": "boyo‘g‘li",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "참새",
+      "translation": "chumchuq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "비둘기",
+      "translation": "kabutar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "까마귀",
+      "translation": "qarg‘a",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "큰까마귀",
+      "translation": "quzg‘un",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "앵무새",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "공작",
+      "translation": "tovus",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "플라밍고",
+      "translation": "flamingo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "백조",
+      "translation": "oqqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "오리",
+      "translation": "o‘rdak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "거위",
+      "translation": "g‘oz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "암탉",
+      "translation": "tovuq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "수탉",
+      "translation": "xo‘roz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "병아리",
+      "translation": "jo‘ja",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "딱따구리",
+      "translation": "qizilishton",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "황새",
+      "translation": "laylak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "갈매기",
+      "translation": "chayka; dengiz chag‘alayi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "매",
+      "translation": "lochin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "펭귄",
+      "translation": "pingvin",
+      "part_of_speech": "noun"
+    }
+  ]
+}

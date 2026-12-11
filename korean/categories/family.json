@@ -1,0 +1,109 @@
+{
+  "category": "family",
+  "title": "Oila",
+  "title_uz": "Oila",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "아버지",
+      "translation": "ota",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "어머니",
+      "translation": "ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "부모",
+      "translation": "ota yoki ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "아들",
+      "translation": "o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "딸",
+      "translation": "qiz farzand",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "형제",
+      "translation": "aka yoki uka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "자매",
+      "translation": "opa yoki singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "형제자매",
+      "translation": "aka-uka yoki opa-singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "남편",
+      "translation": "er",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "아내",
+      "translation": "xotin; turmush o‘rtoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "할아버지",
+      "translation": "bobo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "할머니",
+      "translation": "buvi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "손자",
+      "translation": "nevara o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "손녀",
+      "translation": "nevara qiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "친척",
+      "translation": "qarindosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "삼촌; 외삼촌",
+      "translation": "amaki yoki tog‘a",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "고모; 이모",
+      "translation": "amma, xola yoki yanga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "사촌",
+      "translation": "amakivachcha, xolavachcha va boshqalar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "조카 (남)",
+      "translation": "jiyan (o‘g‘il)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "조카 (여)",
+      "translation": "jiyan (qiz)",
+      "part_of_speech": "noun"
+    }
+  ]
+}

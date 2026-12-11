@@ -1,0 +1,109 @@
+{
+  "category": "countries_nationalities",
+  "title": "Davlatlar va millatlar",
+  "title_uz": "Davlatlar va millatlar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Узбекистан",
+      "translation": "O‘zbekiston",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "узбек",
+      "translation": "o‘zbek; o‘zbekistonlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Великобритания",
+      "translation": "Birlashgan Qirollik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "британец",
+      "translation": "britaniyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "США",
+      "translation": "Amerika Qo‘shma Shtatlari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "американец",
+      "translation": "amerikalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Россия",
+      "translation": "Rossiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "русский",
+      "translation": "rus; rossiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Турция",
+      "translation": "Turkiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "турок",
+      "translation": "turk; turkiyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Германия",
+      "translation": "Germaniya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "немец",
+      "translation": "nemis; germaniyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Франция",
+      "translation": "Fransiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "француз",
+      "translation": "fransuz; fransiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Китай",
+      "translation": "Xitoy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "китаец",
+      "translation": "xitoylik; xitoy tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Япония",
+      "translation": "Yaponiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "японец",
+      "translation": "yapon; yapon tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Южная Корея",
+      "translation": "Janubiy Koreya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кореец",
+      "translation": "koreys; koreys tili",
+      "part_of_speech": "noun"
+    }
+  ]
+}

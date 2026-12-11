@@ -1,0 +1,109 @@
+{
+  "category": "nature_weather",
+  "title": "Tabiat va ob-havo",
+  "title_uz": "Tabiat va ob-havo",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "태양",
+      "translation": "quyosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "달",
+      "translation": "oy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "별",
+      "translation": "yulduz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "하늘",
+      "translation": "osmon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "구름",
+      "translation": "bulut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "비",
+      "translation": "yomg‘ir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "눈",
+      "translation": "qor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "바람",
+      "translation": "shamol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "폭풍",
+      "translation": "bo‘ron",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "천둥",
+      "translation": "momaqaldiroq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "번개",
+      "translation": "chaqmoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "안개",
+      "translation": "tuman",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "무지개",
+      "translation": "kamalak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "강",
+      "translation": "daryo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "호수",
+      "translation": "ko‘l",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "바다",
+      "translation": "dengiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "대양",
+      "translation": "okean",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "산",
+      "translation": "tog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "숲",
+      "translation": "o‘rmon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "사막",
+      "translation": "cho‘l",
+      "part_of_speech": "noun"
+    }
+  ]
+}

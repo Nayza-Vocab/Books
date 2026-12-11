@@ -1,0 +1,109 @@
+{
+  "category": "insects",
+  "title": "Hasharotlar",
+  "title_uz": "Hasharotlar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "муравей",
+      "translation": "chumoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "пчела",
+      "translation": "asalari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "оса",
+      "translation": "ari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "бабочка",
+      "translation": "kapalak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "моль",
+      "translation": "tun kapalagi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "комар",
+      "translation": "chivin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "муха",
+      "translation": "pashsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стрекоза",
+      "translation": "ninachi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кузнечик",
+      "translation": "chigirtka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сверчок",
+      "translation": "chirildoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "жук",
+      "translation": "qo‘ng‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "божья коровка",
+      "translation": "xonqizi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "таракан",
+      "translation": "suvarak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "термит",
+      "translation": "termit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "блоха",
+      "translation": "burga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "вошь",
+      "translation": "bit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "паук",
+      "translation": "o‘rgimchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "клещ",
+      "translation": "kana",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сороконожка",
+      "translation": "qirqoyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "гусеница",
+      "translation": "kapalak qurti",
+      "part_of_speech": "noun"
+    }
+  ]
+}

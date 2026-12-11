@@ -1,0 +1,109 @@
+{
+  "category": "family",
+  "title": "Oila",
+  "title_uz": "Oila",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Vater",
+      "translation": "ota",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Mutter",
+      "translation": "ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Elternteil",
+      "translation": "ota yoki ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Sohn",
+      "translation": "o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tochter",
+      "translation": "qiz farzand",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bruder",
+      "translation": "aka yoki uka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schwester",
+      "translation": "opa yoki singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Geschwister",
+      "translation": "aka-uka yoki opa-singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ehemann",
+      "translation": "er",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ehefrau",
+      "translation": "xotin; turmush o‘rtoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Großvater",
+      "translation": "bobo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Großmutter",
+      "translation": "buvi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Enkel",
+      "translation": "nevara o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Enkelin",
+      "translation": "nevara qiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Verwandte",
+      "translation": "qarindosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Onkel",
+      "translation": "amaki yoki tog‘a",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tante",
+      "translation": "amma, xola yoki yanga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Cousin / Cousine",
+      "translation": "amakivachcha, xolavachcha va boshqalar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Neffe",
+      "translation": "jiyan (o‘g‘il)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Nichte",
+      "translation": "jiyan (qiz)",
+      "part_of_speech": "noun"
+    }
+  ]
+}

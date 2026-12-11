@@ -1,0 +1,109 @@
+{
+  "category": "countries_nationalities",
+  "title": "Davlatlar va millatlar",
+  "title_uz": "Davlatlar va millatlar",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "أُوزْبَكِسْتَان",
+      "translation": "O‘zbekiston",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أُوزْبَكِيّ",
+      "translation": "o‘zbek; o‘zbekistonlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "المَمْلَكَة المُتَّحِدَة",
+      "translation": "Birlashgan Qirollik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بِرِيطَانِيّ",
+      "translation": "britaniyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "الوِلَايَات المُتَّحِدَة",
+      "translation": "Amerika Qo‘shma Shtatlari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَمْرِيكِيّ",
+      "translation": "amerikalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "رُوسِيَا",
+      "translation": "Rossiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رُوسِيّ",
+      "translation": "rus; rossiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تُرْكِيَا",
+      "translation": "Turkiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تُرْكِيّ",
+      "translation": "turk; turkiyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "أَلْمَانِيَا",
+      "translation": "Germaniya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَلْمَانِيّ",
+      "translation": "nemis; germaniyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَرَنْسَا",
+      "translation": "Fransiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَرَنْسِيّ",
+      "translation": "fransuz; fransiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "الصِّين",
+      "translation": "Xitoy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "صِينِيّ",
+      "translation": "xitoylik; xitoy tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اليَابَان",
+      "translation": "Yaponiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "يَابَانِيّ",
+      "translation": "yapon; yapon tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُورِيَا الجَنُوبِيَّة",
+      "translation": "Janubiy Koreya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُورِيّ",
+      "translation": "koreys; koreys tili",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "school_education",
+  "title": "Maktab va ta'lim",
+  "title_uz": "Maktab va ta'lim",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Schule",
+      "translation": "maktab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Universität",
+      "translation": "universitet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hochschule",
+      "translation": "kollej",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Klassenzimmer",
+      "translation": "sinf xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Lehrer",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Student; Schüler",
+      "translation": "o‘quvchi; talaba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schüler",
+      "translation": "o‘quvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Unterrichtsstunde",
+      "translation": "dars",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Fach",
+      "translation": "fan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Lehrbuch",
+      "translation": "darslik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Heft",
+      "translation": "daftar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wörterbuch",
+      "translation": "lug‘at",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kugelschreiber",
+      "translation": "ruchka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bleistift",
+      "translation": "qalam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Radiergummi",
+      "translation": "o‘chirg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Lineal",
+      "translation": "chizg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Prüfung",
+      "translation": "imtihon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hausaufgabe",
+      "translation": "uy vazifasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bibliothek",
+      "translation": "kutubxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wissen",
+      "translation": "bilim",
+      "part_of_speech": "noun"
+    }
+  ]
+}

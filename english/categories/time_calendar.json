@@ -1,0 +1,109 @@
+{
+  "category": "time_calendar",
+  "title": "Vaqt va taqvim",
+  "title_uz": "Vaqt va taqvim",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "time",
+      "translation": "vaqt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "second",
+      "translation": "soniya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "minute",
+      "translation": "daqiqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hour",
+      "translation": "soat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "day",
+      "translation": "kun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "week",
+      "translation": "hafta",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "month",
+      "translation": "oy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "year",
+      "translation": "yil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "today",
+      "translation": "bugun",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "yesterday",
+      "translation": "kecha",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "tomorrow",
+      "translation": "ertaga",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "morning",
+      "translation": "ertalab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "afternoon",
+      "translation": "tushdan keyin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "evening",
+      "translation": "kechqurun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "night",
+      "translation": "tun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Monday",
+      "translation": "dushanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tuesday",
+      "translation": "seshanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wednesday",
+      "translation": "chorshanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "January",
+      "translation": "yanvar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "December",
+      "translation": "dekabr",
+      "part_of_speech": "noun"
+    }
+  ]
+}

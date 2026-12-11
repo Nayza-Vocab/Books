@@ -1,0 +1,109 @@
+{
+  "category": "flowers_plants",
+  "title": "Gullar va o‘simliklar",
+  "title_uz": "Gullar va o‘simliklar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "장미",
+      "translation": "atirgul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "튤립",
+      "translation": "lola",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "해바라기",
+      "translation": "kungaboqar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "데이지",
+      "translation": "moychechak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "백합",
+      "translation": "nilufar; liliya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "난초",
+      "translation": "orxideya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "자스민",
+      "translation": "yasmin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "라벤더",
+      "translation": "lavanda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "제비꽃",
+      "translation": "binafsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "카네이션",
+      "translation": "chinnigul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "나무",
+      "translation": "daraxt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "꽃",
+      "translation": "gul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "잎",
+      "translation": "barg",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "뿌리",
+      "translation": "ildiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "줄기",
+      "translation": "poya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "가지",
+      "translation": "shox",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "씨앗",
+      "translation": "urug‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "풀",
+      "translation": "o‘t",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "덤불",
+      "translation": "buta",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "선인장",
+      "translation": "kaktus",
+      "part_of_speech": "noun"
+    }
+  ]
+}

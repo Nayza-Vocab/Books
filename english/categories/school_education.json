@@ -1,0 +1,109 @@
+{
+  "category": "school_education",
+  "title": "Maktab va ta'lim",
+  "title_uz": "Maktab va ta'lim",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "school",
+      "translation": "maktab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "university",
+      "translation": "universitet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "college",
+      "translation": "kollej",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "classroom",
+      "translation": "sinf xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "teacher",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "student",
+      "translation": "o‘quvchi; talaba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pupil",
+      "translation": "o‘quvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "lesson",
+      "translation": "dars",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "subject",
+      "translation": "fan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "textbook",
+      "translation": "darslik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "notebook",
+      "translation": "daftar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "dictionary",
+      "translation": "lug‘at",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pen",
+      "translation": "ruchka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pencil",
+      "translation": "qalam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "eraser",
+      "translation": "o‘chirg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ruler",
+      "translation": "chizg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "exam",
+      "translation": "imtihon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "homework",
+      "translation": "uy vazifasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "library",
+      "translation": "kutubxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "knowledge",
+      "translation": "bilim",
+      "part_of_speech": "noun"
+    }
+  ]
+}

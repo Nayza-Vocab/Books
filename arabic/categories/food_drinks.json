@@ -1,0 +1,109 @@
+{
+  "category": "food_drinks",
+  "title": "Oziq-ovqat va ichimliklar",
+  "title_uz": "Oziq-ovqat va ichimliklar",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "خُبْز",
+      "translation": "non",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَرُزّ",
+      "translation": "guruch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "لَحْم",
+      "translation": "go‘sht",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَجَاج",
+      "translation": "tovuq go‘shti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَمَك",
+      "translation": "baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَيْضَة",
+      "translation": "tuxum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جُبْن",
+      "translation": "pishloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَلِيب",
+      "translation": "sut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زُبْدَة",
+      "translation": "sariyog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زَبَادِي؛ لَبَن",
+      "translation": "qatiq; yogurt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَسَاء",
+      "translation": "sho‘rva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَلَطَة",
+      "translation": "salat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَطِيرَة",
+      "translation": "sendvich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سُكَّر",
+      "translation": "shakar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِلْح",
+      "translation": "tuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَاء",
+      "translation": "suv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَاي",
+      "translation": "choy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَهْوَة",
+      "translation": "qahva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَصِير",
+      "translation": "sharbat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَسَل",
+      "translation": "asal",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "furniture",
+  "title": "Mebel",
+  "title_uz": "Mebel",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "탁자",
+      "translation": "stol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "의자",
+      "translation": "stul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "소파",
+      "translation": "divan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "안락의자",
+      "translation": "kreslo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "침대",
+      "translation": "karavot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "옷장",
+      "translation": "kiyim shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "찬장",
+      "translation": "idish yoki buyum shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "책장",
+      "translation": "kitob javoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "책상",
+      "translation": "yozuv stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "서랍",
+      "translation": "tortma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "선반",
+      "translation": "tokcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "거울",
+      "translation": "ko‘zgu",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "커피 테이블",
+      "translation": "jurnal stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "식탁",
+      "translation": "ovqatlanish stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "등받이 없는 의자",
+      "translation": "taburetka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "매트리스",
+      "translation": "to‘shak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "베개",
+      "translation": "yostiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "담요",
+      "translation": "adyol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "커튼",
+      "translation": "parda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "카펫",
+      "translation": "gilam",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "furniture",
+  "title": "Mebel",
+  "title_uz": "Mebel",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Tisch",
+      "translation": "stol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Stuhl",
+      "translation": "stul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Sofa",
+      "translation": "divan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Sessel",
+      "translation": "kreslo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bett",
+      "translation": "karavot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kleiderschrank",
+      "translation": "kiyim shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schrank",
+      "translation": "idish yoki buyum shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Bücherregal",
+      "translation": "kitob javoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schreibtisch",
+      "translation": "yozuv stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schublade",
+      "translation": "tortma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Regal",
+      "translation": "tokcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Spiegel",
+      "translation": "ko‘zgu",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Couchtisch",
+      "translation": "jurnal stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Esstisch",
+      "translation": "ovqatlanish stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hocker",
+      "translation": "taburetka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Matratze",
+      "translation": "to‘shak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kissen",
+      "translation": "yostiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Decke",
+      "translation": "adyol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Vorhang",
+      "translation": "parda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Teppich",
+      "translation": "gilam",
+      "part_of_speech": "noun"
+    }
+  ]
+}

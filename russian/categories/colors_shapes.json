@@ -1,0 +1,109 @@
+{
+  "category": "colors_shapes",
+  "title": "Colors & Shapes",
+  "title_uz": "Ranglar va shakllar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "красный",
+      "translation": "qizil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "синий",
+      "translation": "ko‘k",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "зелёный",
+      "translation": "yashil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "жёлтый",
+      "translation": "sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "чёрный",
+      "translation": "qora",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "белый",
+      "translation": "oq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "оранжевый",
+      "translation": "to‘q sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "фиолетовый",
+      "translation": "binafsha rang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "розовый",
+      "translation": "pushti",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "коричневый",
+      "translation": "jigarrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "серый",
+      "translation": "kulrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "золотой",
+      "translation": "oltin rang",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "круг",
+      "translation": "doira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "квадрат",
+      "translation": "kvadrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "треугольник",
+      "translation": "uchburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "прямоугольник",
+      "translation": "to‘g‘ri to‘rtburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "овал",
+      "translation": "oval",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "линия",
+      "translation": "chiziq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "куб",
+      "translation": "kub",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сфера; шар",
+      "translation": "shar",
+      "part_of_speech": "noun"
+    }
+  ]
+}

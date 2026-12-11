@@ -1,0 +1,109 @@
+{
+  "category": "food_drinks",
+  "title": "Oziq-ovqat va ichimliklar",
+  "title_uz": "Oziq-ovqat va ichimliklar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "хлеб",
+      "translation": "non",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "рис",
+      "translation": "guruch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "мясо",
+      "translation": "go‘sht",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "курица",
+      "translation": "tovuq go‘shti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "рыба",
+      "translation": "baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "яйцо",
+      "translation": "tuxum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сыр",
+      "translation": "pishloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "молоко",
+      "translation": "sut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сливочное масло",
+      "translation": "sariyog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "йогурт; кефир",
+      "translation": "qatiq; yogurt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "суп",
+      "translation": "sho‘rva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "салат",
+      "translation": "salat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сэндвич",
+      "translation": "sendvich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сахар",
+      "translation": "shakar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "соль",
+      "translation": "tuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "вода",
+      "translation": "suv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "чай",
+      "translation": "choy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кофе",
+      "translation": "qahva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сок",
+      "translation": "sharbat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "мёд",
+      "translation": "asal",
+      "part_of_speech": "noun"
+    }
+  ]
+}

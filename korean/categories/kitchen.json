@@ -1,0 +1,109 @@
+{
+  "category": "kitchen",
+  "title": "Oshxona",
+  "title_uz": "Oshxona",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "부엌",
+      "translation": "oshxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "가스레인지",
+      "translation": "gaz plitasi; pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "오븐",
+      "translation": "duхovka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "전자레인지",
+      "translation": "mikroto‘lqinli pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "냉장고",
+      "translation": "muzlatkich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "냉동실",
+      "translation": "muzxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "싱크대",
+      "translation": "rakovina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "수도꼭지",
+      "translation": "jo‘mrak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "주전자",
+      "translation": "choynak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "냄비",
+      "translation": "qozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "프라이팬",
+      "translation": "tova",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "접시",
+      "translation": "likopcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "그릇",
+      "translation": "kosa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "컵",
+      "translation": "piyola; finjon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "유리잔",
+      "translation": "stakan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "포크",
+      "translation": "sanchqi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "칼",
+      "translation": "pichoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "숟가락",
+      "translation": "qoshiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "도마",
+      "translation": "kesish taxtasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "식기세척기",
+      "translation": "idish yuvish mashinasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

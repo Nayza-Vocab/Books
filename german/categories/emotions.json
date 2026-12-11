@@ -1,0 +1,109 @@
+{
+  "category": "emotions",
+  "title": "His-tuyg‘ular",
+  "title_uz": "His-tuyg‘ular",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Glück",
+      "translation": "baxt; xursandlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Traurigkeit",
+      "translation": "xafalik; qayg‘u",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wut",
+      "translation": "g‘azab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Angst",
+      "translation": "qo‘rquv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Überraschung",
+      "translation": "hayrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Liebe",
+      "translation": "sevgi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hass",
+      "translation": "nafrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Freude",
+      "translation": "quvonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hoffnung",
+      "translation": "umid",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Eifersucht",
+      "translation": "rashk; hasad",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Stolz",
+      "translation": "faxr; g‘urur",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Scham",
+      "translation": "uyat; sharmandalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Sorge",
+      "translation": "tashvish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Stress",
+      "translation": "stress; zo‘riqish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Aufregung",
+      "translation": "hayajon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Einsamkeit",
+      "translation": "yolg‘izlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Selbstvertrauen",
+      "translation": "o‘ziga ishonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Enttäuschung",
+      "translation": "hafsalasi pir bo‘lish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Ruhe",
+      "translation": "xotirjamlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Neid",
+      "translation": "hasad",
+      "part_of_speech": "noun"
+    }
+  ]
+}

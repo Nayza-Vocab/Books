@@ -1,0 +1,109 @@
+{
+  "category": "countries_nationalities",
+  "title": "Davlatlar va millatlar",
+  "title_uz": "Davlatlar va millatlar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "우즈베키스탄",
+      "translation": "O‘zbekiston",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "우즈베키스탄 사람",
+      "translation": "o‘zbek; o‘zbekistonlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "영국",
+      "translation": "Birlashgan Qirollik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "영국인",
+      "translation": "britaniyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "미국",
+      "translation": "Amerika Qo‘shma Shtatlari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "미국인",
+      "translation": "amerikalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "러시아",
+      "translation": "Rossiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "러시아인",
+      "translation": "rus; rossiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "터키",
+      "translation": "Turkiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "터키인",
+      "translation": "turk; turkiyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "독일",
+      "translation": "Germaniya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "독일인",
+      "translation": "nemis; germaniyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "프랑스",
+      "translation": "Fransiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "프랑스인",
+      "translation": "fransuz; fransiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "중국",
+      "translation": "Xitoy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "중국인",
+      "translation": "xitoylik; xitoy tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "일본",
+      "translation": "Yaponiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "일본인",
+      "translation": "yapon; yapon tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "대한민국",
+      "translation": "Janubiy Koreya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "한국인",
+      "translation": "koreys; koreys tili",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "transport",
+  "title": "Transport",
+  "title_uz": "Transport",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "سَيَّارَة",
+      "translation": "mashina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَافِلَة",
+      "translation": "avtobus",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قِطَار",
+      "translation": "poyezd",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَائِرَة",
+      "translation": "samolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَرَّاجَة",
+      "translation": "velosiped",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَرَّاجَة نَارِيَّة",
+      "translation": "mototsikl",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَيَّارَة أُجْرَة",
+      "translation": "taksi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَاحِنَة",
+      "translation": "yuk mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَاحِنَة صَغِيرَة",
+      "translation": "furgon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَفِينَة",
+      "translation": "kema",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَارِب",
+      "translation": "qayiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِتْرُو",
+      "translation": "metro",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تْرَام",
+      "translation": "tramvay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِرْوَحِيَّة",
+      "translation": "vertolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَيَّارَة إِسْعَاف",
+      "translation": "tez yordam mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَيَّارَة إِطْفَاء",
+      "translation": "o‘t o‘chirish mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سْكُوتَر",
+      "translation": "skuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "إِشَارَة مُرُور",
+      "translation": "svetofor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَرِيق",
+      "translation": "yo‘l",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جِسْر",
+      "translation": "ko‘prik",
+      "part_of_speech": "noun"
+    }
+  ]
+}

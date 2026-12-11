@@ -1,0 +1,109 @@
+{
+  "category": "professions",
+  "title": "Kasblar",
+  "title_uz": "Kasblar",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "учитель",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "врач",
+      "translation": "shifokor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "медсестра",
+      "translation": "hamshira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "инженер",
+      "translation": "muhandis",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "программист",
+      "translation": "dasturchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "водитель",
+      "translation": "haydovchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "полицейский",
+      "translation": "politsiyachi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "пожарный",
+      "translation": "o‘t o‘chiruvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "фермер",
+      "translation": "fermer; dehqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "повар",
+      "translation": "oshpaz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "шеф-повар",
+      "translation": "bosh oshpaz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "официант",
+      "translation": "ofitsiant",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "адвокат; юрист",
+      "translation": "advokat; yurist",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "судья",
+      "translation": "sudya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "бухгалтер",
+      "translation": "hisobchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "электрик",
+      "translation": "elektrik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "сантехник",
+      "translation": "santexnik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "механик",
+      "translation": "mexanik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "художник",
+      "translation": "rassom; san’atkor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "журналист",
+      "translation": "jurnalist",
+      "part_of_speech": "noun"
+    }
+  ]
+}

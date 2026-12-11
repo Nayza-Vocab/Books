@@ -1,0 +1,109 @@
+{
+  "category": "emotions",
+  "title": "His-tuyg‘ular",
+  "title_uz": "His-tuyg‘ular",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "سَعَادَة",
+      "translation": "baxt; xursandlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حُزْن",
+      "translation": "xafalik; qayg‘u",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غَضَب",
+      "translation": "g‘azab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خَوْف",
+      "translation": "qo‘rquv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُفَاجَأَة",
+      "translation": "hayrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حُبّ",
+      "translation": "sevgi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُرْه",
+      "translation": "nafrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَرَح",
+      "translation": "quvonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَمَل",
+      "translation": "umid",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "غَيْرَة",
+      "translation": "rashk; hasad",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَخْر",
+      "translation": "faxr; g‘urur",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خَجَل",
+      "translation": "uyat; sharmandalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَلَق",
+      "translation": "tashvish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تَوَتُّر",
+      "translation": "stress; zo‘riqish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَمَاس",
+      "translation": "hayajon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "وَحْدَة",
+      "translation": "yolg‘izlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ثِقَة",
+      "translation": "o‘ziga ishonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خَيْبَة أَمَل",
+      "translation": "hafsalasi pir bo‘lish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "هُدُوء",
+      "translation": "xotirjamlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَسَد",
+      "translation": "hasad",
+      "part_of_speech": "noun"
+    }
+  ]
+}

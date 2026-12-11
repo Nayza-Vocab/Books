@@ -1,0 +1,109 @@
+{
+  "category": "pets",
+  "title": "Uy hayvonlari",
+  "title_uz": "Uy hayvonlari",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "كَلْب",
+      "translation": "it",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قِطَّة",
+      "translation": "mushuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَرْو",
+      "translation": "kuchukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قُطَيْطَة",
+      "translation": "mushukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَرْنَب",
+      "translation": "quyon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "هَامِسْتَر",
+      "translation": "xomyak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خِنْزِير غِينْيَا",
+      "translation": "dengiz cho‘chqachasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَبَّغَاء",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَمَكَة ذَهَبِيَّة",
+      "translation": "oltin baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سُلَحْفَاة",
+      "translation": "toshbaqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَأْر",
+      "translation": "sichqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جُرَذ",
+      "translation": "kalamush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَبَّغَاء صَغِير",
+      "translation": "to‘lqinli to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كَنَارِي",
+      "translation": "kanareyka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُهْر صَغِير",
+      "translation": "mitti ot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَيَوَان أَلِيف",
+      "translation": "uy hayvoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَوْق",
+      "translation": "bo‘yinbog‘ (hayvon uchun)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِقْوَد",
+      "translation": "it yetaklagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَفَص",
+      "translation": "qafas",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "يُطْعِمُ",
+      "translation": "ovqatlantirmoq",
+      "part_of_speech": "verb"
+    }
+  ]
+}

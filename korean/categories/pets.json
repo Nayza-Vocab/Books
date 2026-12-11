@@ -1,0 +1,109 @@
+{
+  "category": "pets",
+  "title": "Uy hayvonlari",
+  "title_uz": "Uy hayvonlari",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "개",
+      "translation": "it",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "고양이",
+      "translation": "mushuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "강아지",
+      "translation": "kuchukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "아기 고양이",
+      "translation": "mushukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "토끼",
+      "translation": "quyon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "햄스터",
+      "translation": "xomyak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "기니피그",
+      "translation": "dengiz cho‘chqachasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "앵무새",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "금붕어",
+      "translation": "oltin baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "거북이",
+      "translation": "toshbaqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "쥐",
+      "translation": "sichqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "큰 쥐",
+      "translation": "kalamush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "사랑앵무",
+      "translation": "to‘lqinli to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "카나리아",
+      "translation": "kanareyka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "조랑말",
+      "translation": "mitti ot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "반려동물",
+      "translation": "uy hayvoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "목줄",
+      "translation": "bo‘yinbog‘ (hayvon uchun)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "끈",
+      "translation": "it yetaklagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "새장; 우리",
+      "translation": "qafas",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "먹이를 주다",
+      "translation": "ovqatlantirmoq",
+      "part_of_speech": "verb"
+    }
+  ]
+}

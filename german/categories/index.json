@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "language": "de-uz",
+  "totalCategories": 24,
+  "totalWords": 480,
+  "categories": [
+    {
+      "index": 1,
+      "category": "family",
+      "title": "Oila",
+      "title_uz": "Oila",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "family.json"
+    },
+    {
+      "index": 2,
+      "category": "furniture",
+      "title": "Mebel",
+      "title_uz": "Mebel",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "furniture.json"
+    },
+    {
+      "index": 3,
+      "category": "rooms_house",
+      "title": "Xonalar va uy",
+      "title_uz": "Xonalar va uy",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "rooms_house.json"
+    },
+    {
+      "index": 4,
+      "category": "kitchen",
+      "title": "Oshxona",
+      "title_uz": "Oshxona",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "kitchen.json"
+    },
+    {
+      "index": 5,
+      "category": "food_drinks",
+      "title": "Oziq-ovqat va ichimliklar",
+      "title_uz": "Oziq-ovqat va ichimliklar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "food_drinks.json"
+    },
+    {
+      "index": 6,
+      "category": "fruits_vegetables",
+      "title": "Meva va sabzavotlar",
+      "title_uz": "Meva va sabzavotlar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "fruits_vegetables.json"
+    },
+    {
+      "index": 7,
+      "category": "wild_animals",
+      "title": "Yovvoyi hayvonlar",
+      "title_uz": "Yovvoyi hayvonlar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "wild_animals.json"
+    },
+    {
+      "index": 8,
+      "category": "pets",
+      "title": "Uy hayvonlari",
+      "title_uz": "Uy hayvonlari",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "pets.json"
+    },
+    {
+      "index": 9,
+      "category": "birds",
+      "title": "Qushlar",
+      "title_uz": "Qushlar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "birds.json"
+    },
+    {
+      "index": 10,
+      "category": "insects",
+      "title": "Hasharotlar",
+      "title_uz": "Hasharotlar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "insects.json"
+    },
+    {
+      "index": 11,
+      "category": "flowers_plants",
+      "title": "Gullar va o‘simliklar",
+      "title_uz": "Gullar va o‘simliklar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "flowers_plants.json"
+    },
+    {
+      "index": 12,
+      "category": "clothes",
+      "title": "Kiyimlar",
+      "title_uz": "Kiyimlar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "clothes.json"
+    },
+    {
+      "index": 13,
+      "category": "body_parts",
+      "title": "Tana a'zolari",
+      "title_uz": "Tana a'zolari",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "body_parts.json"
+    },
+    {
+      "index": 14,
+      "category": "health_diseases",
+      "title": "Sog‘liq va kasalliklar",
+      "title_uz": "Sog‘liq va kasalliklar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "health_diseases.json"
+    },
+    {
+      "index": 15,
+      "category": "sports",
+      "title": "Sport turlari",
+      "title_uz": "Sport turlari",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "sports.json"
+    },
+    {
+      "index": 16,
+      "category": "transport",
+      "title": "Transport",
+      "title_uz": "Transport",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "transport.json"
+    },
+    {
+      "index": 17,
+      "category": "professions",
+      "title": "Kasblar",
+      "title_uz": "Kasblar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "professions.json"
+    },
+    {
+      "index": 18,
+      "category": "school_education",
+      "title": "Maktab va ta'lim",
+      "title_uz": "Maktab va ta'lim",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "school_education.json"
+    },
+    {
+      "index": 19,
+      "category": "technology",
+      "title": "Texnologiya",
+      "title_uz": "Texnologiya",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "technology.json"
+    },
+    {
+      "index": 20,
+      "category": "nature_weather",
+      "title": "Tabiat va ob-havo",
+      "title_uz": "Tabiat va ob-havo",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "nature_weather.json"
+    },
+    {
+      "index": 21,
+      "category": "emotions",
+      "title": "His-tuyg‘ular",
+      "title_uz": "His-tuyg‘ular",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "emotions.json"
+    },
+    {
+      "index": 22,
+      "category": "colors_shapes",
+      "title": "Colors & Shapes",
+      "title_uz": "Ranglar va shakllar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "colors_shapes.json"
+    },
+    {
+      "index": 23,
+      "category": "countries_nationalities",
+      "title": "Davlatlar va millatlar",
+      "title_uz": "Davlatlar va millatlar",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "countries_nationalities.json"
+    },
+    {
+      "index": 24,
+      "category": "time_calendar",
+      "title": "Vaqt va taqvim",
+      "title_uz": "Vaqt va taqvim",
+      "language": "de-uz",
+      "wordCount": 20,
+      "file": "time_calendar.json"
+    }
+  ]
+}

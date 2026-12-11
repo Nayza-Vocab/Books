@@ -1,0 +1,109 @@
+{
+  "category": "rooms_house",
+  "title": "Xonalar va uy",
+  "title_uz": "Xonalar va uy",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "집",
+      "translation": "uy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "아파트",
+      "translation": "kvartira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "방",
+      "translation": "xona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "거실",
+      "translation": "mehmonxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "침실",
+      "translation": "yotoqxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "욕실",
+      "translation": "hammom; vanna xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "화장실",
+      "translation": "hojatxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "복도",
+      "translation": "yo‘lak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "발코니",
+      "translation": "balkon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "지하실",
+      "translation": "yerto‘la",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "다락방",
+      "translation": "chordoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "지붕",
+      "translation": "tom",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "벽",
+      "translation": "devor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "바닥",
+      "translation": "pol; qavat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "천장",
+      "translation": "shift",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "문",
+      "translation": "eshik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "창문",
+      "translation": "deraza",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "계단",
+      "translation": "zinapoya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "정원",
+      "translation": "bog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "차고",
+      "translation": "garaj",
+      "part_of_speech": "noun"
+    }
+  ]
+}

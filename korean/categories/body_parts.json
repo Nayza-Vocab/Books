@@ -1,0 +1,109 @@
+{
+  "category": "body_parts",
+  "title": "Tana a'zolari",
+  "title_uz": "Tana a'zolari",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "머리",
+      "translation": "bosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "얼굴",
+      "translation": "yuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "머리카락",
+      "translation": "soch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "눈",
+      "translation": "ko‘z",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "귀",
+      "translation": "quloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "코",
+      "translation": "burun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "입",
+      "translation": "og‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "이",
+      "translation": "tish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "혀",
+      "translation": "til",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "목",
+      "translation": "bo‘yin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "어깨",
+      "translation": "yelka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "팔",
+      "translation": "qo‘l (yelka-qo‘l)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "팔꿈치",
+      "translation": "tirsak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "손",
+      "translation": "qo‘l panjasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "손가락",
+      "translation": "barmoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "가슴",
+      "translation": "ko‘krak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "등",
+      "translation": "orqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "배; 위",
+      "translation": "qorin; oshqozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "다리",
+      "translation": "oyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "발",
+      "translation": "oyoq panjasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

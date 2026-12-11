@@ -1,0 +1,109 @@
+{
+  "category": "insects",
+  "title": "Hasharotlar",
+  "title_uz": "Hasharotlar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "ant",
+      "translation": "chumoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bee",
+      "translation": "asalari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "wasp",
+      "translation": "ari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "butterfly",
+      "translation": "kapalak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "moth",
+      "translation": "tun kapalagi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "mosquito",
+      "translation": "chivin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fly",
+      "translation": "pashsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "dragonfly",
+      "translation": "ninachi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "grasshopper",
+      "translation": "chigirtka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cricket",
+      "translation": "chirildoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "beetle",
+      "translation": "qo‘ng‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ladybug",
+      "translation": "xonqizi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cockroach",
+      "translation": "suvarak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "termite",
+      "translation": "termit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "flea",
+      "translation": "burga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "louse",
+      "translation": "bit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "spider",
+      "translation": "o‘rgimchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tick",
+      "translation": "kana",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "centipede",
+      "translation": "qirqoyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "caterpillar",
+      "translation": "kapalak qurti",
+      "part_of_speech": "noun"
+    }
+  ]
+}

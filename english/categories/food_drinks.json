@@ -1,0 +1,109 @@
+{
+  "category": "food_drinks",
+  "title": "Oziq-ovqat va ichimliklar",
+  "title_uz": "Oziq-ovqat va ichimliklar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "bread",
+      "translation": "non",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rice",
+      "translation": "guruch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "meat",
+      "translation": "go‘sht",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "chicken",
+      "translation": "tovuq go‘shti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fish",
+      "translation": "baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "egg",
+      "translation": "tuxum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cheese",
+      "translation": "pishloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "milk",
+      "translation": "sut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "butter",
+      "translation": "sariyog‘",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "yogurt",
+      "translation": "qatiq; yogurt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "soup",
+      "translation": "sho‘rva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "salad",
+      "translation": "salat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sandwich",
+      "translation": "sendvich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sugar",
+      "translation": "shakar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "salt",
+      "translation": "tuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "water",
+      "translation": "suv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tea",
+      "translation": "choy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "coffee",
+      "translation": "qahva",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "juice",
+      "translation": "sharbat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "honey",
+      "translation": "asal",
+      "part_of_speech": "noun"
+    }
+  ]
+}

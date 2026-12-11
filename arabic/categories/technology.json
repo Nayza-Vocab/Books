@@ -1,0 +1,109 @@
+{
+  "category": "technology",
+  "title": "Texnologiya",
+  "title_uz": "Texnologiya",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "حَاسُوب",
+      "translation": "kompyuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَاسُوب مَحْمُول",
+      "translation": "noutbuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "هَاتِف ذَكِيّ",
+      "translation": "smartfon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جِهَاز لَوْحِيّ",
+      "translation": "planshet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "لَوْحَة مَفَاتِيح",
+      "translation": "klaviatura",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَأْرَة الحَاسُوب",
+      "translation": "sichqoncha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَاشَة",
+      "translation": "ekran",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَاشَة عَرْض",
+      "translation": "monitor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَابِعَة",
+      "translation": "printer",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُكَبِّر صَوْت",
+      "translation": "karnay; kolonka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَمَّاعَات",
+      "translation": "quloqchin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَاحِن",
+      "translation": "quvvatlagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَطَّارِيَّة",
+      "translation": "batareya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كَامِيرَا",
+      "translation": "kamera",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِيكْرُوفُون",
+      "translation": "mikrofon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَرْمَجِيَّات",
+      "translation": "dasturiy ta'minot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَتَاد الحَاسُوب",
+      "translation": "apparat ta'minoti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَوْقِع إِلِكْتُرُونِيّ",
+      "translation": "veb-sayt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كَلِمَة المُرُور",
+      "translation": "parol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "إِنْتَرْنِت",
+      "translation": "internet",
+      "part_of_speech": "noun"
+    }
+  ]
+}

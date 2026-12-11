@@ -1,0 +1,109 @@
+{
+  "category": "birds",
+  "title": "Qushlar",
+  "title_uz": "Qushlar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "eagle",
+      "translation": "burgut",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "owl",
+      "translation": "boyo‘g‘li",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sparrow",
+      "translation": "chumchuq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pigeon",
+      "translation": "kabutar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "crow",
+      "translation": "qarg‘a",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "raven",
+      "translation": "quzg‘un",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "parrot",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "peacock",
+      "translation": "tovus",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "flamingo",
+      "translation": "flamingo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "swan",
+      "translation": "oqqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "duck",
+      "translation": "o‘rdak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "goose",
+      "translation": "g‘oz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hen",
+      "translation": "tovuq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rooster",
+      "translation": "xo‘roz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "chick",
+      "translation": "jo‘ja",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "woodpecker",
+      "translation": "qizilishton",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "stork",
+      "translation": "laylak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "seagull",
+      "translation": "chayka; dengiz chag‘alayi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "falcon",
+      "translation": "lochin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "penguin",
+      "translation": "pingvin",
+      "part_of_speech": "noun"
+    }
+  ]
+}

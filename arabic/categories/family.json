@@ -1,0 +1,109 @@
+{
+  "category": "family",
+  "title": "Oila",
+  "title_uz": "Oila",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "أَب",
+      "translation": "ota",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أُمّ",
+      "translation": "ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "وَالِد",
+      "translation": "ota yoki ona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اِبْن",
+      "translation": "o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اِبْنَة",
+      "translation": "qiz farzand",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَخ",
+      "translation": "aka yoki uka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أُخْت",
+      "translation": "opa yoki singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَقِيق",
+      "translation": "aka-uka yoki opa-singil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زَوْج",
+      "translation": "er",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "زَوْجَة",
+      "translation": "xotin; turmush o‘rtoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَدّ",
+      "translation": "bobo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَدَّة",
+      "translation": "buvi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَفِيد",
+      "translation": "nevara o‘g‘il",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "حَفِيدَة",
+      "translation": "nevara qiz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَرِيب",
+      "translation": "qarindosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَمّ؛ خَال",
+      "translation": "amaki yoki tog‘a",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عَمَّة؛ خَالَة",
+      "translation": "amma, xola yoki yanga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اِبْن العَمّ؛ اِبْن الخَال",
+      "translation": "amakivachcha, xolavachcha va boshqalar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اِبْن الأَخ؛ اِبْن الأُخْت",
+      "translation": "jiyan (o‘g‘il)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اِبْنَة الأَخ؛ اِبْنَة الأُخْت",
+      "translation": "jiyan (qiz)",
+      "part_of_speech": "noun"
+    }
+  ]
+}

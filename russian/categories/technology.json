@@ -1,0 +1,109 @@
+{
+  "category": "technology",
+  "title": "Texnologiya",
+  "title_uz": "Texnologiya",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "компьютер",
+      "translation": "kompyuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ноутбук",
+      "translation": "noutbuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "смартфон",
+      "translation": "smartfon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "планшет",
+      "translation": "planshet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "клавиатура",
+      "translation": "klaviatura",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "мышь (компьютерная)",
+      "translation": "sichqoncha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "экран",
+      "translation": "ekran",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "монитор",
+      "translation": "monitor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "принтер",
+      "translation": "printer",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "колонка; динамик",
+      "translation": "karnay; kolonka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "наушники",
+      "translation": "quloqchin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "зарядное устройство",
+      "translation": "quvvatlagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "батарея",
+      "translation": "batareya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "камера",
+      "translation": "kamera",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "микрофон",
+      "translation": "mikrofon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "программное обеспечение",
+      "translation": "dasturiy ta'minot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "аппаратное обеспечение",
+      "translation": "apparat ta'minoti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "веб-сайт",
+      "translation": "veb-sayt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "пароль",
+      "translation": "parol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "интернет",
+      "translation": "internet",
+      "part_of_speech": "noun"
+    }
+  ]
+}

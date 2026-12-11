@@ -1,0 +1,109 @@
+{
+  "category": "kitchen",
+  "title": "Oshxona",
+  "title_uz": "Oshxona",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "kitchen",
+      "translation": "oshxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "stove",
+      "translation": "gaz plitasi; pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "oven",
+      "translation": "duхovka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "microwave",
+      "translation": "mikroto‘lqinli pech",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "refrigerator",
+      "translation": "muzlatkich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "freezer",
+      "translation": "muzxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "sink",
+      "translation": "rakovina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tap",
+      "translation": "jo‘mrak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "kettle",
+      "translation": "choynak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pot",
+      "translation": "qozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pan",
+      "translation": "tova",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "plate",
+      "translation": "likopcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bowl",
+      "translation": "kosa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cup",
+      "translation": "piyola; finjon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "glass",
+      "translation": "stakan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fork",
+      "translation": "sanchqi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "knife",
+      "translation": "pichoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "spoon",
+      "translation": "qoshiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cutting board",
+      "translation": "kesish taxtasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "dishwasher",
+      "translation": "idish yuvish mashinasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

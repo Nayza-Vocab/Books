@@ -1,0 +1,109 @@
+{
+  "category": "professions",
+  "title": "Kasblar",
+  "title_uz": "Kasblar",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "مُعَلِّم",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَبِيب",
+      "translation": "shifokor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُمَرِّضَة",
+      "translation": "hamshira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُهَنْدِس",
+      "translation": "muhandis",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُبَرْمِج",
+      "translation": "dasturchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَائِق",
+      "translation": "haydovchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شُرْطِيّ",
+      "translation": "politsiyachi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رَجُل إِطْفَاء",
+      "translation": "o‘t o‘chiruvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُزَارِع",
+      "translation": "fermer; dehqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَبَّاخ",
+      "translation": "oshpaz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رَئِيس الطُّهَاة",
+      "translation": "bosh oshpaz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "نَادِل",
+      "translation": "ofitsiant",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُحَامٍ",
+      "translation": "advokat; yurist",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَاضٍ",
+      "translation": "sudya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُحَاسِب",
+      "translation": "hisobchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كَهْرَبَائِيّ",
+      "translation": "elektrik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَبَّاك",
+      "translation": "santexnik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِيكَانِيكِيّ",
+      "translation": "mexanik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَنَّان؛ رَسَّام",
+      "translation": "rassom; san’atkor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "صَحَفِيّ",
+      "translation": "jurnalist",
+      "part_of_speech": "noun"
+    }
+  ]
+}

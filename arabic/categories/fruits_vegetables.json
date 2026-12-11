@@ -1,0 +1,109 @@
+{
+  "category": "fruits_vegetables",
+  "title": "Meva va sabzavotlar",
+  "title_uz": "Meva va sabzavotlar",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "تُفَّاحَة",
+      "translation": "olma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَوْزَة",
+      "translation": "banan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بُرْتُقَالَة",
+      "translation": "apelsin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "عِنَب",
+      "translation": "uzum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُمَّثْرَى",
+      "translation": "nok",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خَوْخ",
+      "translation": "shaftoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِشْمِش",
+      "translation": "o‘rik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كَرَز",
+      "translation": "gilos",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بِطِّيخ",
+      "translation": "tarvuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَمَّام",
+      "translation": "qovun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَرَاوِلَة",
+      "translation": "qulupnay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "لَيْمُون",
+      "translation": "limon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَطَاطِس",
+      "translation": "kartoshka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَمَاطِم",
+      "translation": "pomidor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَصَل",
+      "translation": "piyoz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَزَر",
+      "translation": "sabzi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خِيَار",
+      "translation": "bodring",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَلْفُوف",
+      "translation": "karam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فُلْفُل",
+      "translation": "qalampir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ثُوم",
+      "translation": "sarimsoq",
+      "part_of_speech": "noun"
+    }
+  ]
+}

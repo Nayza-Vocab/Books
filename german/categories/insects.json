@@ -1,0 +1,109 @@
+{
+  "category": "insects",
+  "title": "Hasharotlar",
+  "title_uz": "Hasharotlar",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Ameise",
+      "translation": "chumoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Biene",
+      "translation": "asalari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wespe",
+      "translation": "ari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schmetterling",
+      "translation": "kapalak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Motte",
+      "translation": "tun kapalagi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Mücke",
+      "translation": "chivin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Fliege",
+      "translation": "pashsha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Libelle",
+      "translation": "ninachi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Grashüpfer",
+      "translation": "chigirtka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Grille",
+      "translation": "chirildoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Käfer",
+      "translation": "qo‘ng‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Marienkäfer",
+      "translation": "xonqizi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kakerlake",
+      "translation": "suvarak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Termite",
+      "translation": "termit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Floh",
+      "translation": "burga",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Laus",
+      "translation": "bit",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Spinne",
+      "translation": "o‘rgimchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zecke",
+      "translation": "kana",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tausendfüßler",
+      "translation": "qirqoyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Raupe",
+      "translation": "kapalak qurti",
+      "part_of_speech": "noun"
+    }
+  ]
+}

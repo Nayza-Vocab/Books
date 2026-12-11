@@ -1,0 +1,109 @@
+{
+  "category": "emotions",
+  "title": "His-tuyg‘ular",
+  "title_uz": "His-tuyg‘ular",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "счастье",
+      "translation": "baxt; xursandlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "грусть",
+      "translation": "xafalik; qayg‘u",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "гнев",
+      "translation": "g‘azab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "страх",
+      "translation": "qo‘rquv",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "удивление",
+      "translation": "hayrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "любовь",
+      "translation": "sevgi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ненависть",
+      "translation": "nafrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "радость",
+      "translation": "quvonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "надежда",
+      "translation": "umid",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ревность",
+      "translation": "rashk; hasad",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "гордость",
+      "translation": "faxr; g‘urur",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стыд",
+      "translation": "uyat; sharmandalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "беспокойство",
+      "translation": "tashvish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стресс",
+      "translation": "stress; zo‘riqish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "волнение",
+      "translation": "hayajon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "одиночество",
+      "translation": "yolg‘izlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "уверенность",
+      "translation": "o‘ziga ishonch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "разочарование",
+      "translation": "hafsalasi pir bo‘lish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "спокойствие",
+      "translation": "xotirjamlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "зависть",
+      "translation": "hasad",
+      "part_of_speech": "noun"
+    }
+  ]
+}

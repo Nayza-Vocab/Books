@@ -1,0 +1,109 @@
+{
+  "category": "transport",
+  "title": "Transport",
+  "title_uz": "Transport",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "car",
+      "translation": "mashina",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bus",
+      "translation": "avtobus",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "train",
+      "translation": "poyezd",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "plane",
+      "translation": "samolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bicycle",
+      "translation": "velosiped",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "motorcycle",
+      "translation": "mototsikl",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "taxi",
+      "translation": "taksi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "truck",
+      "translation": "yuk mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "van",
+      "translation": "furgon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ship",
+      "translation": "kema",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "boat",
+      "translation": "qayiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "subway",
+      "translation": "metro",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tram",
+      "translation": "tramvay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "helicopter",
+      "translation": "vertolyot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ambulance",
+      "translation": "tez yordam mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fire engine",
+      "translation": "o‘t o‘chirish mashinasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "scooter",
+      "translation": "skuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "traffic light",
+      "translation": "svetofor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "road",
+      "translation": "yo‘l",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bridge",
+      "translation": "ko‘prik",
+      "part_of_speech": "noun"
+    }
+  ]
+}

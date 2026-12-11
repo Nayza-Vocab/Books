@@ -1,0 +1,109 @@
+{
+  "category": "body_parts",
+  "title": "Tana a'zolari",
+  "title_uz": "Tana a'zolari",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "голова",
+      "translation": "bosh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "лицо",
+      "translation": "yuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "волосы",
+      "translation": "soch",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "глаз",
+      "translation": "ko‘z",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ухо",
+      "translation": "quloq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "нос",
+      "translation": "burun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "рот",
+      "translation": "og‘iz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "зуб",
+      "translation": "tish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "язык",
+      "translation": "til",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "шея",
+      "translation": "bo‘yin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "плечо",
+      "translation": "yelka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "рука",
+      "translation": "qo‘l (yelka-qo‘l)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "локоть",
+      "translation": "tirsak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кисть руки",
+      "translation": "qo‘l panjasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "палец",
+      "translation": "barmoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "грудь",
+      "translation": "ko‘krak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "спина",
+      "translation": "orqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "живот; желудок",
+      "translation": "qorin; oshqozon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "нога",
+      "translation": "oyoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стопа",
+      "translation": "oyoq panjasi",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "fruits_vegetables",
+  "title": "Meva va sabzavotlar",
+  "title_uz": "Meva va sabzavotlar",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Apfel",
+      "translation": "olma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Banane",
+      "translation": "banan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Orange",
+      "translation": "apelsin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Traube",
+      "translation": "uzum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Birne",
+      "translation": "nok",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Pfirsich",
+      "translation": "shaftoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Aprikose",
+      "translation": "o‘rik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kirsche",
+      "translation": "gilos",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Wassermelone",
+      "translation": "tarvuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Melone",
+      "translation": "qovun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Erdbeere",
+      "translation": "qulupnay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zitrone",
+      "translation": "limon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kartoffel",
+      "translation": "kartoshka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Tomate",
+      "translation": "pomidor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Zwiebel",
+      "translation": "piyoz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Karotte",
+      "translation": "sabzi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Gurke",
+      "translation": "bodring",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kohl",
+      "translation": "karam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Pfeffer; Paprika",
+      "translation": "qalampir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Knoblauch",
+      "translation": "sarimsoq",
+      "part_of_speech": "noun"
+    }
+  ]
+}

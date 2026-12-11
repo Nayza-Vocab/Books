@@ -1,0 +1,109 @@
+{
+  "category": "wild_animals",
+  "title": "Yovvoyi hayvonlar",
+  "title_uz": "Yovvoyi hayvonlar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "lion",
+      "translation": "sher",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "tiger",
+      "translation": "yo‘lbars",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "elephant",
+      "translation": "fil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "giraffe",
+      "translation": "jirafa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "zebra",
+      "translation": "zebra",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "bear",
+      "translation": "ayiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "wolf",
+      "translation": "bo‘ri",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "fox",
+      "translation": "tulki",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "deer",
+      "translation": "bug‘u",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "monkey",
+      "translation": "maymun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "gorilla",
+      "translation": "gorilla",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rhinoceros",
+      "translation": "karkidon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hippopotamus",
+      "translation": "begemot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "crocodile",
+      "translation": "timsoh",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "snake",
+      "translation": "ilon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "leopard",
+      "translation": "qoplon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cheetah",
+      "translation": "gepard",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "kangaroo",
+      "translation": "kenguru",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "camel",
+      "translation": "tuya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "panda",
+      "translation": "panda",
+      "part_of_speech": "noun"
+    }
+  ]
+}

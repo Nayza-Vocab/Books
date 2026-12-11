@@ -1,0 +1,109 @@
+{
+  "category": "time_calendar",
+  "title": "Vaqt va taqvim",
+  "title_uz": "Vaqt va taqvim",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "وَقْت",
+      "translation": "vaqt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ثَانِيَة",
+      "translation": "soniya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَقِيقَة",
+      "translation": "daqiqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَاعَة",
+      "translation": "soat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "يَوْم",
+      "translation": "kun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أُسْبُوع",
+      "translation": "hafta",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَهْر",
+      "translation": "oy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَنَة",
+      "translation": "yil",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اليَوْم",
+      "translation": "bugun",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "أَمْس",
+      "translation": "kecha",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "غَدًا",
+      "translation": "ertaga",
+      "part_of_speech": "adverb"
+    },
+    {
+      "original": "صَبَاح",
+      "translation": "ertalab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَعْد الظُّهْر",
+      "translation": "tushdan keyin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَسَاء",
+      "translation": "kechqurun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "لَيْل",
+      "translation": "tun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "الإِثْنَيْن",
+      "translation": "dushanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "الثُّلَاثَاء",
+      "translation": "seshanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "الأَرْبِعَاء",
+      "translation": "chorshanba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "يَنَايِر",
+      "translation": "yanvar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دِيسَمْبِر",
+      "translation": "dekabr",
+      "part_of_speech": "noun"
+    }
+  ]
+}

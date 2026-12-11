@@ -1,0 +1,109 @@
+{
+  "category": "sports",
+  "title": "Sport turlari",
+  "title_uz": "Sport turlari",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "كُرَة القَدَم",
+      "translation": "futbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُرَة السَّلَّة",
+      "translation": "basketbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "الكُرَة الطَّائِرَة",
+      "translation": "voleybol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تِنِس",
+      "translation": "tennis",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تِنِس الطَّاوِلَة",
+      "translation": "stol tennisi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تِنِس الرِّيشَة",
+      "translation": "badminton",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سِبَاحَة",
+      "translation": "suzish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَرْي",
+      "translation": "yugurish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رُكُوب الدَّرَّاجَات",
+      "translation": "velosiped haydash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُلَاكَمَة",
+      "translation": "boks",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُصَارَعَة",
+      "translation": "kurash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جُودُو",
+      "translation": "dzyudo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كَرَاتِيه",
+      "translation": "karate",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جُمْبَاز",
+      "translation": "gimnastika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تَزَلُّج",
+      "translation": "chang‘ida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تَزَلُّج عَلَى الجَلِيد",
+      "translation": "konkida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "شَطْرَنْج",
+      "translation": "shaxmat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَلْعَاب القُوَى",
+      "translation": "yengil atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رَفْع الأَثْقَال",
+      "translation": "og‘ir atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كْرِيكِت",
+      "translation": "kriket",
+      "part_of_speech": "noun"
+    }
+  ]
+}

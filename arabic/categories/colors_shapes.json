@@ -1,0 +1,109 @@
+{
+  "category": "colors_shapes",
+  "title": "Colors & Shapes",
+  "title_uz": "Ranglar va shakllar",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "أَحْمَر",
+      "translation": "qizil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "أَزْرَق",
+      "translation": "ko‘k",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "أَخْضَر",
+      "translation": "yashil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "أَصْفَر",
+      "translation": "sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "أَسْوَد",
+      "translation": "qora",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "أَبْيَض",
+      "translation": "oq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "بُرْتُقَالِيّ",
+      "translation": "to‘q sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "بَنَفْسَجِيّ",
+      "translation": "binafsha rang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "وَرْدِيّ",
+      "translation": "pushti",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "بُنِّيّ",
+      "translation": "jigarrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "رَمَادِيّ",
+      "translation": "kulrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "ذَهَبِيّ",
+      "translation": "oltin rang",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَائِرَة",
+      "translation": "doira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُرَبَّع",
+      "translation": "kvadrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُثَلَّث",
+      "translation": "uchburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُسْتَطِيل",
+      "translation": "to‘g‘ri to‘rtburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَيْضَاوِيّ",
+      "translation": "oval",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خَطّ",
+      "translation": "chiziq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُكَعَّب",
+      "translation": "kub",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُرَة",
+      "translation": "shar",
+      "part_of_speech": "noun"
+    }
+  ]
+}

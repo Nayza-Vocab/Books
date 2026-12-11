@@ -1,0 +1,109 @@
+{
+  "category": "colors_shapes",
+  "title": "Colors & Shapes",
+  "title_uz": "Ranglar va shakllar",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Rot",
+      "translation": "qizil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Blau",
+      "translation": "ko‘k",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Grün",
+      "translation": "yashil",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Gelb",
+      "translation": "sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Schwarz",
+      "translation": "qora",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Weiß",
+      "translation": "oq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Orange",
+      "translation": "to‘q sariq",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Lila",
+      "translation": "binafsha rang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Rosa",
+      "translation": "pushti",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Braun",
+      "translation": "jigarrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Grau",
+      "translation": "kulrang",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Gold",
+      "translation": "oltin rang",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kreis",
+      "translation": "doira",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Quadrat",
+      "translation": "kvadrat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Dreieck",
+      "translation": "uchburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Rechteck",
+      "translation": "to‘g‘ri to‘rtburchak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Oval",
+      "translation": "oval",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Linie",
+      "translation": "chiziq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Würfel",
+      "translation": "kub",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kugel",
+      "translation": "shar",
+      "part_of_speech": "noun"
+    }
+  ]
+}

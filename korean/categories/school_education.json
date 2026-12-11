@@ -1,0 +1,109 @@
+{
+  "category": "school_education",
+  "title": "Maktab va ta'lim",
+  "title_uz": "Maktab va ta'lim",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "학교",
+      "translation": "maktab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "대학교",
+      "translation": "universitet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "대학",
+      "translation": "kollej",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "교실",
+      "translation": "sinf xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "교사",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "학생",
+      "translation": "o‘quvchi; talaba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "초등학생",
+      "translation": "o‘quvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "수업",
+      "translation": "dars",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "과목",
+      "translation": "fan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "교과서",
+      "translation": "darslik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "공책",
+      "translation": "daftar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "사전",
+      "translation": "lug‘at",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "펜",
+      "translation": "ruchka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "연필",
+      "translation": "qalam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "지우개",
+      "translation": "o‘chirg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "자",
+      "translation": "chizg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "시험",
+      "translation": "imtihon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "숙제",
+      "translation": "uy vazifasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "도서관",
+      "translation": "kutubxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "지식",
+      "translation": "bilim",
+      "part_of_speech": "noun"
+    }
+  ]
+}

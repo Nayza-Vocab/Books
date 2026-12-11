@@ -1,0 +1,109 @@
+{
+  "category": "technology",
+  "title": "Texnologiya",
+  "title_uz": "Texnologiya",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "컴퓨터",
+      "translation": "kompyuter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "노트북",
+      "translation": "noutbuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "스마트폰",
+      "translation": "smartfon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "태블릿",
+      "translation": "planshet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "키보드",
+      "translation": "klaviatura",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "마우스",
+      "translation": "sichqoncha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "화면",
+      "translation": "ekran",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "모니터",
+      "translation": "monitor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "프린터",
+      "translation": "printer",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "스피커",
+      "translation": "karnay; kolonka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "헤드폰",
+      "translation": "quloqchin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "충전기",
+      "translation": "quvvatlagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "배터리",
+      "translation": "batareya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "카메라",
+      "translation": "kamera",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "마이크",
+      "translation": "mikrofon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "소프트웨어",
+      "translation": "dasturiy ta'minot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "하드웨어",
+      "translation": "apparat ta'minoti",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "웹사이트",
+      "translation": "veb-sayt",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "비밀번호",
+      "translation": "parol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "인터넷",
+      "translation": "internet",
+      "part_of_speech": "noun"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "countries_nationalities",
+  "title": "Davlatlar va millatlar",
+  "title_uz": "Davlatlar va millatlar",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Uzbekistan",
+      "translation": "O‘zbekiston",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Uzbek",
+      "translation": "o‘zbek; o‘zbekistonlik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "United Kingdom",
+      "translation": "Birlashgan Qirollik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "British",
+      "translation": "britaniyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "United States",
+      "translation": "Amerika Qo‘shma Shtatlari",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "American",
+      "translation": "amerikalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Russia",
+      "translation": "Rossiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Russian",
+      "translation": "rus; rossiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Turkey",
+      "translation": "Turkiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Turkish",
+      "translation": "turk; turkiyalik",
+      "part_of_speech": "adjective"
+    },
+    {
+      "original": "Germany",
+      "translation": "Germaniya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "German",
+      "translation": "nemis; germaniyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "France",
+      "translation": "Fransiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "French",
+      "translation": "fransuz; fransiyalik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "China",
+      "translation": "Xitoy",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Chinese",
+      "translation": "xitoylik; xitoy tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Japan",
+      "translation": "Yaponiya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Japanese",
+      "translation": "yapon; yapon tili",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "South Korea",
+      "translation": "Janubiy Koreya",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Korean",
+      "translation": "koreys; koreys tili",
+      "part_of_speech": "noun"
+    }
+  ]
+}

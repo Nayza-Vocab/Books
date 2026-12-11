@@ -1,0 +1,109 @@
+{
+  "category": "pets",
+  "title": "Uy hayvonlari",
+  "title_uz": "Uy hayvonlari",
+  "language": "en-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "dog",
+      "translation": "it",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cat",
+      "translation": "mushuk",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "puppy",
+      "translation": "kuchukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "kitten",
+      "translation": "mushukcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rabbit",
+      "translation": "quyon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "hamster",
+      "translation": "xomyak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "guinea pig",
+      "translation": "dengiz cho‘chqachasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "parrot",
+      "translation": "to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "goldfish",
+      "translation": "oltin baliq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "turtle",
+      "translation": "toshbaqa",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "mouse",
+      "translation": "sichqon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "rat",
+      "translation": "kalamush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "budgie",
+      "translation": "to‘lqinli to‘tiqush",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "canary",
+      "translation": "kanareyka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pony",
+      "translation": "mitti ot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "pet",
+      "translation": "uy hayvoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "collar",
+      "translation": "bo‘yinbog‘ (hayvon uchun)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "leash",
+      "translation": "it yetaklagich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "cage",
+      "translation": "qafas",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "feed",
+      "translation": "ovqatlantirmoq",
+      "part_of_speech": "verb"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "furniture",
+  "title": "Mebel",
+  "title_uz": "Mebel",
+  "language": "ru-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "стол",
+      "translation": "stol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "стул",
+      "translation": "stul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "диван",
+      "translation": "divan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кресло",
+      "translation": "kreslo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "кровать",
+      "translation": "karavot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "шкаф для одежды",
+      "translation": "kiyim shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "шкаф",
+      "translation": "idish yoki buyum shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "книжная полка",
+      "translation": "kitob javoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "письменный стол",
+      "translation": "yozuv stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ящик",
+      "translation": "tortma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "полка",
+      "translation": "tokcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "зеркало",
+      "translation": "ko‘zgu",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "журнальный столик",
+      "translation": "jurnal stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "обеденный стол",
+      "translation": "ovqatlanish stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "табурет",
+      "translation": "taburetka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "матрас",
+      "translation": "to‘shak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "подушка",
+      "translation": "yostiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "одеяло",
+      "translation": "adyol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "штора",
+      "translation": "parda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "ковёр",
+      "translation": "gilam",
+      "part_of_speech": "noun"
+    }
+  ]
+}

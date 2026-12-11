@@ -1,0 +1,109 @@
+{
+  "category": "sports",
+  "title": "Sport turlari",
+  "title_uz": "Sport turlari",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "축구",
+      "translation": "futbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "농구",
+      "translation": "basketbol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "배구",
+      "translation": "voleybol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "테니스",
+      "translation": "tennis",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "탁구",
+      "translation": "stol tennisi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "배드민턴",
+      "translation": "badminton",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "수영",
+      "translation": "suzish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "달리기",
+      "translation": "yugurish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "사이클",
+      "translation": "velosiped haydash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "복싱",
+      "translation": "boks",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "레슬링",
+      "translation": "kurash",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "유도",
+      "translation": "dzyudo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "가라테",
+      "translation": "karate",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "체조",
+      "translation": "gimnastika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "스키",
+      "translation": "chang‘ida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "아이스 스케이팅",
+      "translation": "konkida uchish",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "체스",
+      "translation": "shaxmat",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "육상",
+      "translation": "yengil atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "역도",
+      "translation": "og‘ir atletika",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "크리켓",
+      "translation": "kriket",
+      "part_of_speech": "noun"
+    }
+  ]
+}

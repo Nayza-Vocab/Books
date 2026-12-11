@@ -1,0 +1,109 @@
+{
+  "category": "school_education",
+  "title": "Maktab va ta'lim",
+  "title_uz": "Maktab va ta'lim",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "مَدْرَسَة",
+      "translation": "maktab",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "جَامِعَة",
+      "translation": "universitet",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُلِّيَّة",
+      "translation": "kollej",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فَصْل دِرَاسِيّ",
+      "translation": "sinf xonasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مُعَلِّم",
+      "translation": "o‘qituvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَالِب",
+      "translation": "o‘quvchi; talaba",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "تِلْمِيذ",
+      "translation": "o‘quvchi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَرْس",
+      "translation": "dars",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَادَّة دِرَاسِيَّة",
+      "translation": "fan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كِتَاب مَدْرَسِيّ",
+      "translation": "darslik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دَفْتَر",
+      "translation": "daftar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَامُوس",
+      "translation": "lug‘at",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَلَم حِبْر",
+      "translation": "ruchka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "قَلَم رَصَاص",
+      "translation": "qalam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِمْحَاة",
+      "translation": "o‘chirg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِسْطَرَة",
+      "translation": "chizg‘ich",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "اِمْتِحَان",
+      "translation": "imtihon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "وَاجِب مَنْزِلِيّ",
+      "translation": "uy vazifasi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَكْتَبَة",
+      "translation": "kutubxona",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَعْرِفَة",
+      "translation": "bilim",
+      "part_of_speech": "noun"
+    }
+  ]
+}

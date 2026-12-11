@@ -1,0 +1,109 @@
+{
+  "category": "fruits_vegetables",
+  "title": "Meva va sabzavotlar",
+  "title_uz": "Meva va sabzavotlar",
+  "language": "ko-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "사과",
+      "translation": "olma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "바나나",
+      "translation": "banan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "오렌지",
+      "translation": "apelsin",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "포도",
+      "translation": "uzum",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "배",
+      "translation": "nok",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "복숭아",
+      "translation": "shaftoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "살구",
+      "translation": "o‘rik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "체리",
+      "translation": "gilos",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "수박",
+      "translation": "tarvuz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "멜론",
+      "translation": "qovun",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "딸기",
+      "translation": "qulupnay",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "레몬",
+      "translation": "limon",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "감자",
+      "translation": "kartoshka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "토마토",
+      "translation": "pomidor",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "양파",
+      "translation": "piyoz",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "당근",
+      "translation": "sabzi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "오이",
+      "translation": "bodring",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "양배추",
+      "translation": "karam",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "고추; 후추",
+      "translation": "qalampir",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "마늘",
+      "translation": "sarimsoq",
+      "part_of_speech": "noun"
+    }
+  ]
+}

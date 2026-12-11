@@ -1,0 +1,109 @@
+{
+  "category": "clothes",
+  "title": "Kiyimlar",
+  "title_uz": "Kiyimlar",
+  "language": "de-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "Hemd",
+      "translation": "ko‘ylak (erkaklar)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "T-Shirt",
+      "translation": "futbolka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hose",
+      "translation": "shim",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Jeans",
+      "translation": "jinsi shim",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kleid",
+      "translation": "ko‘ylak (ayollar)",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Rock",
+      "translation": "yubka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Jacke",
+      "translation": "kurtka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Mantel",
+      "translation": "palto",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Pullover",
+      "translation": "sviter",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Kapuzenpullover",
+      "translation": "kapyushonli svitshot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Socken",
+      "translation": "paypoq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schuhe",
+      "translation": "oyoq kiyim",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Stiefel",
+      "translation": "etik",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Turnschuhe",
+      "translation": "krossovka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Hut",
+      "translation": "shlyapa; bosh kiyim",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Mütze",
+      "translation": "kepka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Schal",
+      "translation": "sharf",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Handschuhe",
+      "translation": "qo‘lqop",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Gürtel",
+      "translation": "kamar",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "Unterwäsche",
+      "translation": "ichki kiyim",
+      "part_of_speech": "noun"
+    }
+  ]
+}

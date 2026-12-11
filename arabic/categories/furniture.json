@@ -1,0 +1,109 @@
+{
+  "category": "furniture",
+  "title": "Mebel",
+  "title_uz": "Mebel",
+  "language": "ar-uz",
+  "wordCount": 20,
+  "words": [
+    {
+      "original": "طَاوِلَة",
+      "translation": "stol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "كُرْسِيّ",
+      "translation": "stul",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "أَرِيكَة",
+      "translation": "divan",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَقْعَد بِذِرَاعَيْن",
+      "translation": "kreslo",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَرِير",
+      "translation": "karavot",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خِزَانَة مَلَابِس",
+      "translation": "kiyim shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "خِزَانَة",
+      "translation": "idish yoki buyum shkafi",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رَفّ كُتُب",
+      "translation": "kitob javoni",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَكْتَب",
+      "translation": "yozuv stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "دُرْج",
+      "translation": "tortma",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "رَفّ",
+      "translation": "tokcha",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مِرْآة",
+      "translation": "ko‘zgu",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَاوِلَة قَهْوَة",
+      "translation": "jurnal stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "طَاوِلَة طَعَام",
+      "translation": "ovqatlanish stoli",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "مَقْعَد بِدُون ظَهْر",
+      "translation": "taburetka",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "فِرَاش",
+      "translation": "to‘shak",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "وِسَادَة",
+      "translation": "yostiq",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "بَطَّانِيَّة",
+      "translation": "adyol",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سِتَارَة",
+      "translation": "parda",
+      "part_of_speech": "noun"
+    },
+    {
+      "original": "سَجَّادَة",
+      "translation": "gilam",
+      "part_of_speech": "noun"
+    }
+  ]
+}
